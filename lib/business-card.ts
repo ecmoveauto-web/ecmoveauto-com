@@ -1,0 +1,59 @@
+export const businessCard = {
+  firstName: "Eric",
+  lastName: "Cloup",
+  name: "Eric Cloup",
+  organization: "EC MOVE AUTO",
+  email: "contact@ecmoveauto.fr",
+  phones: [
+    {
+      label: "Luxembourg",
+      display: "+352 691 398 401",
+      international: "+352691398401",
+    },
+    {
+      label: "France",
+      display: "+33 6 32 15 52 35",
+      international: "+33632155235",
+    },
+  ],
+  address: {
+    street: "59 rue de Ponthieu, Bureau 326",
+    postalCode: "75008",
+    city: "Paris",
+    country: "France",
+  },
+} as const;
+
+export function toTelHref(phoneNumber: string) {
+  return `tel:${phoneNumber}`;
+}
+
+export function toWhatsAppHref(phoneNumber: string) {
+  return `https://wa.me/${phoneNumber.replace(/\D/g, "")}`;
+}
+
+function escapeVCardValue(value: string) {
+  return value
+    .replace(/\\/g, "\\\\")
+    .replace(/;/g, "\\;")
+    .replace(/,/g, "\\,")
+    .replace(/\n/g, "\\n");
+}
+
+export function buildVCard() {
+  const { address } = businessCard;
+
+  return [
+    "BEGIN:VCARD",
+    "VERSION:3.0",
+    `N:${escapeVCardValue(businessCard.lastName)};${escapeVCardValue(businessCard.firstName)};;;`,
+    `FN:${escapeVCardValue(businessCard.name)}`,
+    `ORG:${escapeVCardValue(businessCard.organization)}`,
+    ...businessCard.phones.map(
+      (phone) => `TEL;TYPE=VOICE,CELL:${phone.international}`,
+    ),
+    `EMAIL;TYPE=WORK,INTERNET:${escapeVCardValue(businessCard.email)}`,
+    `ADR;TYPE=WORK:;;${escapeVCardValue(address.street)};${escapeVCardValue(address.city)};;${escapeVCardValue(address.postalCode)};${escapeVCardValue(address.country)}`,
+    "END:VCARD",
+  ].join("\r\n");
+}
