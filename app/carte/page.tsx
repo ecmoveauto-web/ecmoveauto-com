@@ -7,9 +7,7 @@ import {
   Globe,
   Linkedin,
   Mail,
-  MapPin,
   Phone,
-  Share2,
 } from "lucide-react";
 
 export const metadata: Metadata = {
@@ -129,22 +127,40 @@ export default function DigitalBusinessCardPage() {
               </a>
             </div>
 
-            <div className="mt-7 grid grid-cols-2 gap-3">
+            <div className="mt-7">
               <a
                 href={vcardData}
                 download="eric-cloup-ec-move-auto.vcf"
-                className="inline-flex items-center justify-center gap-2 rounded-xl bg-[#D2B36D] px-3 py-3 text-center text-sm font-semibold text-[#10131A] transition hover:bg-[#E3C77F]"
+                className="inline-flex w-full items-center justify-center gap-2 rounded-xl bg-[#D2B36D] px-4 py-3 text-center text-sm font-semibold text-[#10131A] transition hover:bg-[#E3C77F]"
               >
                 <Download className="h-4 w-4" />
-                Enregistrer le contact
+                Enregistrer dans mes contacts
               </a>
+            </div>
+
+            <div className="mt-8 rounded-2xl border border-white/10 bg-white/[0.035] p-5 text-center">
+              <p className="text-sm font-semibold text-white">
+                Partager ma carte
+              </p>
+              <p className="mt-1 text-xs leading-5 text-white/55">
+                Scannez ce QR code pour ouvrir directement ma carte de visite.
+              </p>
               <a
-                href={contact.website}
-                className="inline-flex items-center justify-center gap-2 rounded-xl border border-[#D2B36D]/50 px-3 py-3 text-center text-sm font-semibold text-[#E3C77F] transition hover:bg-[#D2B36D]/10"
+                href="https://www.ecmoveauto.com/carte"
+                aria-label="Ouvrir la carte de visite EC MOVE AUTO"
+                className="mx-auto mt-4 inline-flex rounded-xl bg-white p-3"
               >
-                <Share2 className="h-4 w-4" />
-                Site internet
+                <Image
+                  src="/images/carte/carte-qr.png"
+                  alt="QR code de la carte de visite EC MOVE AUTO"
+                  width={220}
+                  height={220}
+                  className="h-44 w-44 sm:h-52 sm:w-52"
+                />
               </a>
+              <p className="mt-3 text-xs text-[#E3C77F]">
+                www.ecmoveauto.com/carte
+              </p>
             </div>
 
             <div className="mt-8 border-t border-white/10 pt-5 text-center">
