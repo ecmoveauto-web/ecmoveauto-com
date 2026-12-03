@@ -7,22 +7,14 @@ export const businessCard = {
   // Tant que l'URL est vide, le bouton reste désactivé.
   linkedinUrl: "https://www.linkedin.com/in/ericcloup/",
   facebookUrl: "https://www.facebook.com/profile.php?id=61574843233054",
-  phones: [
-    {
-      label: "Luxembourg",
-      display: "+352 691 398 401",
-      international: "+352691398401",
-    },
-    {
-      label: "France",
-      display: "+33 6 32 15 52 35",
-      international: "+33632155235",
-    },
-  ],
-  addresses: [
+  countries: [
     {
       label: "Luxembourg",
       flag: "🇱🇺",
+      phone: {
+        display: "+352 691 398 401",
+        international: "+352691398401",
+      },
       street: "10A, rue du Puits",
       postalCode: "L-2355",
       city: "Luxembourg",
@@ -31,6 +23,10 @@ export const businessCard = {
     {
       label: "France",
       flag: "🇫🇷",
+      phone: {
+        display: "+33 6 32 15 52 35",
+        international: "+33632155235",
+      },
       street: "59 rue de Ponthieu, Bureau 326",
       postalCode: "75008",
       city: "Paris",
@@ -76,13 +72,13 @@ export function buildVCard() {
     `N:${escapeVCardValue(businessCard.lastName)};${escapeVCardValue(businessCard.firstName)};;;`,
     `FN:${escapeVCardValue(businessCard.name)}`,
     `ORG:${escapeVCardValue(businessCard.organization)}`,
-    ...businessCard.phones.map(
-      (phone) => `TEL;TYPE=VOICE,CELL:${phone.international}`,
+    ...businessCard.countries.map(
+      (country) => `TEL;TYPE=VOICE,CELL:${country.phone.international}`,
     ),
     `EMAIL;TYPE=WORK,INTERNET:${escapeVCardValue(businessCard.email)}`,
-    ...businessCard.addresses.map(
-      (address) =>
-        `ADR;TYPE=WORK:;;${escapeVCardValue(address.street)};${escapeVCardValue(address.city)};;${escapeVCardValue(address.postalCode)};${escapeVCardValue(address.country)}`,
+    ...businessCard.countries.map(
+      (country) =>
+        `ADR;TYPE=WORK:;;${escapeVCardValue(country.street)};${escapeVCardValue(country.city)};;${escapeVCardValue(country.postalCode)};${escapeVCardValue(country.country)}`,
     ),
     `URL:${publicCardUrl}`,
     "END:VCARD",

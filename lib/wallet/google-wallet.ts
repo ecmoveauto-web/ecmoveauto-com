@@ -12,8 +12,8 @@ function localized(value: string) {
 }
 
 function buildGenericObject(issuerId: string, classSuffix: string) {
-  const [headquarters] = businessCard.addresses;
-  const { email, name, phones } = businessCard;
+  const [headquarters] = businessCard.countries;
+  const { email, name } = businessCard;
 
   return {
     id: `${issuerId}.${GOOGLE_WALLET_OBJECT_SUFFIX}`,
@@ -28,10 +28,10 @@ function buildGenericObject(issuerId: string, classSuffix: string) {
     header: localized(name),
     subheader: localized("Convoyage automobile premium"),
     textModulesData: [
-      ...phones.map((phone) => ({
-        id: `telephone-${phone.label.toLowerCase()}`,
-        header: phone.label,
-        body: phone.display,
+      ...businessCard.countries.map((country) => ({
+        id: `telephone-${country.label.toLowerCase()}`,
+        header: country.label,
+        body: country.phone.display,
       })),
       { id: "email", header: "E-mail", body: email },
       {

@@ -1,16 +1,12 @@
 import Image from "next/image";
 import Link from "next/link";
-import { Mail, MapPin, MessageCircle, Phone } from "lucide-react";
+import { Mail } from "lucide-react";
 import CardActions from "@/components/carte/card-actions";
+import CountryContactCard from "@/components/carte/country-contact-card";
 import SocialLinkButton from "@/components/carte/social-link-button";
 import QrCodePanel from "@/components/carte/qr-code-panel";
 import WalletButtons from "@/components/carte/wallet-buttons";
-import {
-  businessCard,
-  formatCityLine,
-  toTelHref,
-  toWhatsAppHref,
-} from "@/lib/business-card";
+import { businessCard } from "@/lib/business-card";
 import {
   isAppleWalletConfigured,
   isGoogleWalletConfigured,
@@ -50,35 +46,8 @@ export default function BusinessCard() {
         </header>
 
         <section aria-label="Coordonnées" className="flex flex-col gap-3">
-          {businessCard.phones.map((phone) => (
-            <div
-              key={phone.international}
-              className="flex items-center gap-4 rounded-[14px] border border-[var(--border-soft)] bg-[var(--card-soft)] px-5 py-4"
-            >
-              <Phone aria-hidden="true" className="size-5 shrink-0 text-[var(--gold)]" />
-
-              <div className="flex min-w-0 flex-1 flex-col gap-1">
-                <span className="text-xs font-bold uppercase tracking-[0.18em] text-[var(--gold)]">
-                  {phone.label}
-                </span>
-                <a
-                  href={toTelHref(phone.international)}
-                  className="font-semibold text-[var(--foreground)] transition-colors hover:text-[var(--gold-light)]"
-                >
-                  {phone.display}
-                </a>
-              </div>
-
-              <a
-                href={toWhatsAppHref(phone.international)}
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label={`Écrire sur WhatsApp au ${phone.display}`}
-                className="grid size-11 shrink-0 place-items-center rounded-full border border-[var(--border)] text-[var(--gold-light)] transition-colors hover:bg-[var(--gold-soft)]"
-              >
-                <MessageCircle aria-hidden="true" className="size-5" />
-              </a>
-            </div>
+          {businessCard.countries.map((country) => (
+            <CountryContactCard key={country.label} country={country} />
           ))}
 
           <a
@@ -90,27 +59,6 @@ export default function BusinessCard() {
               {businessCard.email}
             </span>
           </a>
-
-          {businessCard.addresses.map((address) => (
-            <div
-              key={address.label}
-              className="flex items-start gap-4 rounded-[14px] border border-[var(--border-soft)] bg-[var(--card-soft)] px-5 py-4"
-            >
-              <MapPin aria-hidden="true" className="mt-0.5 size-5 shrink-0 text-[var(--gold)]" />
-              <address className="flex min-w-0 flex-1 flex-col gap-1 not-italic">
-                <span className="flex items-center gap-2 text-xs font-bold uppercase tracking-[0.18em] text-[var(--gold)]">
-                  {address.label}
-                  <span aria-hidden="true" className="text-sm leading-none tracking-normal">
-                    {address.flag}
-                  </span>
-                </span>
-                <span className="leading-relaxed text-[var(--foreground)]">{address.street}</span>
-                <span className="leading-relaxed text-[var(--foreground)]">
-                  {formatCityLine(address)}
-                </span>
-              </address>
-            </div>
-          ))}
         </section>
 
         <div className="flex flex-col gap-3">

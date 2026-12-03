@@ -29,8 +29,8 @@ export async function createApplePass(): Promise<Buffer | null> {
   }
 
   const images = await readPassImages();
-  const [headquarters] = businessCard.addresses;
-  const { email, phones } = businessCard;
+  const [headquarters] = businessCard.countries;
+  const { email } = businessCard;
 
   const pass = new PKPass(
     images,
@@ -66,8 +66,11 @@ export async function createApplePass(): Promise<Buffer | null> {
     value: "Convoyage automobile premium",
   });
   pass.auxiliaryFields.push(
-    { key: "tel-luxembourg", label: "Luxembourg", value: phones[0].display },
-    { key: "tel-france", label: "France", value: phones[1].display },
+    ...businessCard.countries.map((country) => ({
+      key: `tel-${country.label.toLowerCase()}`,
+      label: country.label,
+      value: country.phone.display,
+    })),
   );
   pass.backFields.push(
     { key: "email", label: "E-mail", value: email },
