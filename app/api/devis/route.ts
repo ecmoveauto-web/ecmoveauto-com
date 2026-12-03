@@ -37,7 +37,7 @@ export async function POST(request: Request) {
 
     const internalEmail = await resend.emails.send({
       from: "EC MOVE AUTO <contact@ecmoveauto.com>",
-      to: ["contact@ecmoveauto.fr"],
+      to: ["ecmoveauto@gmail.com"],
       replyTo: email,
       subject: `Nouvelle demande de devis - ${nom}`,
       text: `
@@ -82,7 +82,7 @@ ${message || "Aucun message complémentaire"}
     const customerEmail = await resend.emails.send({
       from: "EC MOVE AUTO <contact@ecmoveauto.com>",
       to: [email],
-      replyTo: "contact@ecmoveauto.fr",
+      replyTo: "ecmoveauto@gmail.com",
       subject: "Confirmation de votre demande de devis - EC MOVE AUTO",
       text: `
 Bonjour ${nom},
@@ -107,7 +107,7 @@ Notre équipe va étudier votre demande et reviendra vers vous prochainement.
 
 Pour toute question urgente :
 06 32 15 52 35
-contact@ecmoveauto.fr
+ecmoveauto@gmail.com
 
 Cordialement,
 

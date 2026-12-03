@@ -36,7 +36,7 @@ const content = {
       ["7. Vos droits",
        "Conformément à la réglementation applicable, vous pouvez disposer de droits d'accès, de rectification, d'effacement, de limitation ou d'opposition au traitement de vos données, sous réserve des conditions prévues par la loi."],
       ["8. Contact",
-       "Pour toute question relative à vos données personnelles, vous pouvez contacter EC MOVE AUTO à l'adresse contact@ecmoveauto.fr ou au 06 32 15 52 35."],
+       "Pour toute question relative à vos données personnelles, vous pouvez contacter EC MOVE AUTO à l'adresse ecmoveauto@gmail.com ou au 06 32 15 52 35."],
       ["9. Cookies",
        "Le site peut utiliser des cookies ou traceurs nécessaires à son fonctionnement. Les traceurs soumis au consentement feront l'objet d'une information et d'un mécanisme de consentement adaptés."]
     ],
@@ -68,7 +68,7 @@ const content = {
       ["7. Your rights",
        "Under applicable regulations, you may have rights of access, rectification, erasure, restriction or objection, subject to the legal conditions applicable to each right."],
       ["8. Contact",
-       "For questions regarding your personal data, contact EC MOVE AUTO at contact@ecmoveauto.fr or +33 6 32 15 52 35."],
+       "For questions regarding your personal data, contact EC MOVE AUTO at ecmoveauto@gmail.com or +33 6 32 15 52 35."],
       ["9. Cookies",
        "The website may use cookies or trackers necessary for its operation. Trackers requiring consent will be subject to appropriate information and consent mechanisms."]
     ],
@@ -100,7 +100,7 @@ const content = {
       ["7. Ihre Rechte",
        "Sie können nach Maßgabe der geltenden Vorschriften Rechte auf Auskunft, Berichtigung, Löschung, Einschränkung oder Widerspruch haben."],
       ["8. Kontakt",
-       "Bei Fragen zu Ihren personenbezogenen Daten können Sie EC MOVE AUTO unter contact@ecmoveauto.fr oder 06 32 15 52 35 kontaktieren."],
+       "Bei Fragen zu Ihren personenbezogenen Daten können Sie EC MOVE AUTO unter ecmoveauto@gmail.com oder 06 32 15 52 35 kontaktieren."],
       ["9. Cookies",
        "Die Website kann für den Betrieb notwendige Cookies oder Tracker verwenden. Für einwilligungspflichtige Tracker werden entsprechende Informationen und Einwilligungsmechanismen vorgesehen."]
     ],
@@ -132,7 +132,7 @@ const content = {
       ["7. Är Rechter",
        "Geméiss den applicabele Regelen kënnt Dir, ënner de jeeweilege Konditiounen, Rechter op Zougang, Korrektur, Läschen, Aschränkung oder Widdersproch hunn."],
       ["8. Kontakt",
-       "Fir Froen iwwer Är perséinlech Donnéeë kënnt Dir EC MOVE AUTO iwwer contact@ecmoveauto.fr oder 06 32 15 52 35 kontaktéieren."],
+       "Fir Froen iwwer Är perséinlech Donnéeë kënnt Dir EC MOVE AUTO iwwer ecmoveauto@gmail.com oder 06 32 15 52 35 kontaktéieren."],
       ["9. Cookies",
        "D'Websäit kann Cookies oder Tracker benotzen, déi fir de Fonctionnement néideg sinn. Tracker, déi eng Zoustëmmung erfuerderen, kréien eng passend Informatiouns- a Consent-Prozedur."]
     ],
