@@ -31,8 +31,10 @@ const contact = {
   role: "Founder & CEO",
   company: "EC MOVE AUTO SARL-S",
   email: "ecmoveauto@gmail.com",
-  phone: "+352691398401",
-  phoneDisplay: "+352 691 398 401",
+  phones: [
+    { country: "LU", flag: "🇱🇺", number: "+352691398401", display: "+352 691 398 401" },
+    { country: "FR", flag: "🇫🇷", number: "+33632155235", display: "+33 6 32 15 52 35" },
+  ],
   website: "https://www.ecmoveauto.com",
   linkedin: "https://www.linkedin.com/in/ericcloup",
   facebook: "https://www.facebook.com/profile.php?id=61574843233054",
@@ -46,7 +48,7 @@ function buildVCard() {
     `FN:${contact.fullName}`,
     `ORG:${contact.company}`,
     `TITLE:${contact.role}`,
-    `TEL;TYPE=CELL,VOICE:${contact.phone}`,
+    ...contact.phones.map((phone) => `TEL;TYPE=CELL,VOICE:${phone.number}`),
     `EMAIL;TYPE=WORK:${contact.email}`,
     `URL:${contact.website}`,
     `X-SOCIALPROFILE;TYPE=linkedin:${contact.linkedin}`,
@@ -94,13 +96,17 @@ export default function DigitalBusinessCardPage() {
             </p>
 
             <div className="mt-7 grid gap-3">
-              <a
-                href={`tel:${contact.phone}`}
-                className="flex items-center gap-3 rounded-xl border border-white/10 bg-white/[0.04] px-4 py-3 transition hover:border-[#D2B36D]/60 hover:bg-white/[0.08]"
-              >
-                <Phone className="h-5 w-5 text-[#D2B36D]" />
-                <span className="text-sm">{contact.phoneDisplay}</span>
-              </a>
+              {contact.phones.map((phone) => (
+                <a
+                  key={phone.country}
+                  href={`tel:${phone.number}`}
+                  className="flex items-center gap-3 rounded-xl border border-white/10 bg-white/[0.04] px-4 py-3 transition hover:border-[#D2B36D]/60 hover:bg-white/[0.08]"
+                >
+                  <Phone className="h-5 w-5 text-[#D2B36D]" />
+                  <span className="text-sm">{phone.flag} {phone.country}</span>
+                  <span className="ml-auto text-sm font-medium">{phone.display}</span>
+                </a>
+              ))}
               <a
                 href={`mailto:${contact.email}`}
                 className="flex items-center gap-3 rounded-xl border border-white/10 bg-white/[0.04] px-4 py-3 transition hover:border-[#D2B36D]/60 hover:bg-white/[0.08]"
