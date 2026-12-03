@@ -108,7 +108,7 @@ a {
 
 .logo img {
   display: block;
-  width: 150px;
+  width: 260px;
   height: auto;
   object-fit: contain;
 }
@@ -1386,7 +1386,7 @@ footer a:hover {
   }
 
   .logo img {
-    width: 135px;
+    width: 210px;
   }
 
   nav {
@@ -1569,7 +1569,7 @@ footer a:hover {
   }
 
   .logo img {
-    width: 145px;
+    width: 200px;
   }
 
   nav {

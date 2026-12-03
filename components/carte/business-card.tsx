@@ -28,10 +28,10 @@ export default function BusinessCard() {
           <Image
             src="/images/logo/ecmoveauto-logo-officiel.png"
             alt="EC MOVE AUTO"
-            width={420}
-            height={210}
+            width={1513}
+            height={260}
             priority
-            className="h-auto w-40"
+            className="h-auto w-64 max-w-full"
           />
 
           <div className="flex flex-col gap-2">
