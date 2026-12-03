@@ -1333,6 +1333,45 @@ footer a:hover {
 }
 
 /* =========================================================
+   BUSINESS CARD — NAVY & CHAMPAGNE (scoped to /carte)
+========================================================= */
+
+.carte-theme {
+  --background: #161f2e;
+  --card: #1c2739;
+  --card-soft: #223047;
+  --foreground: #ffffff;
+  --muted: #d3d9e3;
+
+  --gold: #c99e66;
+  --gold-light: #deba8c;
+  --gold-soft: rgba(201, 158, 102, 0.12);
+
+  --border: #33435e;
+  --border-soft: #2a3952;
+  --border-accent: rgba(201, 158, 102, 0.45);
+}
+
+.carte-theme .button-primary {
+  color: var(--background);
+  box-shadow: 0 12px 35px rgba(201, 158, 102, 0.2);
+}
+
+.carte-theme .button-primary:hover {
+  box-shadow: 0 18px 45px rgba(201, 158, 102, 0.32);
+}
+
+.carte-theme .button-secondary {
+  border-color: var(--border-accent);
+  background: rgba(22, 31, 46, 0.6);
+  color: var(--foreground);
+}
+
+.carte-theme .button-secondary:hover {
+  background: var(--gold-soft);
+}
+
+/* =========================================================
    TABLET
 ========================================================= */
 

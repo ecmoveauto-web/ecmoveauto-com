@@ -4,8 +4,8 @@ export const businessCard = {
   name: "Eric Cloup",
   organization: "EC MOVE AUTO",
   email: "contact@ecmoveauto.fr",
-  // Renseigner l'URL du profil ; tant qu'elle est vide, le bouton reste désactivé.
-  linkedinUrl: "https://www.linkedin.com/in/ericcloup",
+  // Tant que l'URL est vide, le bouton reste désactivé.
+  linkedinUrl: "https://www.linkedin.com/in/ericcloup/",
   facebookUrl: "https://www.facebook.com/profile.php?id=61574843233054",
   phones: [
     {
@@ -19,12 +19,24 @@ export const businessCard = {
       international: "+33632155235",
     },
   ],
-  address: {
-    street: "10A, rue du Puits",
-    postalCode: "",
-    city: "Luxembourg",
-    country: "",
-  },
+  addresses: [
+    {
+      label: "Luxembourg",
+      flag: "🇱🇺",
+      street: "10A, rue du Puits",
+      postalCode: "L-2355",
+      city: "Luxembourg",
+      country: "Luxembourg",
+    },
+    {
+      label: "France",
+      flag: "🇫🇷",
+      street: "59 rue de Ponthieu, Bureau 326",
+      postalCode: "75008",
+      city: "Paris",
+      country: "France",
+    },
+  ],
 } as const;
 
 export const siteUrl = "https://ecmoveauto.com";
@@ -38,6 +50,17 @@ export function toWhatsAppHref(phoneNumber: string) {
   return `https://wa.me/${phoneNumber.replace(/\D/g, "")}`;
 }
 
+export function formatCityLine(address: {
+  postalCode: string;
+  city: string;
+  country: string;
+}) {
+  const locality = [address.postalCode, address.city].filter(Boolean).join(" ");
+  return address.country && address.country !== address.city
+    ? `${locality}, ${address.country}`
+    : locality;
+}
+
 function escapeVCardValue(value: string) {
   return value
     .replace(/\\/g, "\\\\")
@@ -47,8 +70,6 @@ function escapeVCardValue(value: string) {
 }
 
 export function buildVCard() {
-  const { address } = businessCard;
-
   return [
     "BEGIN:VCARD",
     "VERSION:3.0",
@@ -59,7 +80,10 @@ export function buildVCard() {
       (phone) => `TEL;TYPE=VOICE,CELL:${phone.international}`,
     ),
     `EMAIL;TYPE=WORK,INTERNET:${escapeVCardValue(businessCard.email)}`,
-    `ADR;TYPE=WORK:;;${escapeVCardValue(address.street)};${escapeVCardValue(address.city)};;${escapeVCardValue(address.postalCode)};${escapeVCardValue(address.country)}`,
+    ...businessCard.addresses.map(
+      (address) =>
+        `ADR;TYPE=WORK:;;${escapeVCardValue(address.street)};${escapeVCardValue(address.city)};;${escapeVCardValue(address.postalCode)};${escapeVCardValue(address.country)}`,
+    ),
     `URL:${publicCardUrl}`,
     "END:VCARD",
   ].join("\r\n");

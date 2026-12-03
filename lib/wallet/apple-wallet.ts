@@ -29,7 +29,8 @@ export async function createApplePass(): Promise<Buffer | null> {
   }
 
   const images = await readPassImages();
-  const { address, email, phones } = businessCard;
+  const [headquarters] = businessCard.addresses;
+  const { email, phones } = businessCard;
 
   const pass = new PKPass(
     images,
@@ -70,7 +71,7 @@ export async function createApplePass(): Promise<Buffer | null> {
   );
   pass.backFields.push(
     { key: "email", label: "E-mail", value: email },
-    { key: "siege-social", label: "Siège social", value: `${address.street}, ${address.city}` },
+    { key: "siege-social", label: "Siège social", value: `${headquarters.street}, ${headquarters.city}` },
     { key: "carte", label: "Carte en ligne", value: publicCardUrl },
   );
 

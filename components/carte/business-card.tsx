@@ -7,6 +7,7 @@ import QrCodePanel from "@/components/carte/qr-code-panel";
 import WalletButtons from "@/components/carte/wallet-buttons";
 import {
   businessCard,
+  formatCityLine,
   toTelHref,
   toWhatsAppHref,
 } from "@/lib/business-card";
@@ -16,12 +17,11 @@ import {
 } from "@/lib/wallet/config";
 
 export default function BusinessCard() {
-  const { address } = businessCard;
   const googleWalletEnabled = isGoogleWalletConfigured();
   const appleWalletEnabled = isAppleWalletConfigured();
 
   return (
-    <article className="w-full max-w-md overflow-hidden rounded-[26px] border border-[var(--border)] bg-[radial-gradient(circle_at_85%_0%,rgba(212,175,55,0.16),transparent_45%),var(--card)] shadow-[0_24px_65px_rgba(0,0,0,0.5)]">
+    <article className="w-full max-w-md overflow-hidden rounded-[26px] border border-[var(--border)] bg-[radial-gradient(circle_at_85%_0%,rgba(201,158,102,0.14),transparent_45%),var(--card)] shadow-[0_24px_65px_rgba(0,0,0,0.5)]">
       <div
         aria-hidden="true"
         className="h-[3px] bg-gradient-to-r from-transparent via-[var(--gold)] to-transparent"
@@ -74,7 +74,7 @@ export default function BusinessCard() {
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label={`Écrire sur WhatsApp au ${phone.display}`}
-                className="grid size-11 shrink-0 place-items-center rounded-full border border-[var(--border)] text-[var(--gold-light)] transition-colors hover:bg-[rgba(212,175,55,0.08)]"
+                className="grid size-11 shrink-0 place-items-center rounded-full border border-[var(--border)] text-[var(--gold-light)] transition-colors hover:bg-[var(--gold-soft)]"
               >
                 <MessageCircle aria-hidden="true" className="size-5" />
               </a>
@@ -83,7 +83,7 @@ export default function BusinessCard() {
 
           <a
             href={`mailto:${businessCard.email}`}
-            className="flex items-center gap-4 rounded-[14px] border border-[var(--border-soft)] bg-[var(--card-soft)] px-5 py-4 transition-colors hover:border-[var(--border)]"
+            className="flex items-center gap-4 rounded-[14px] border border-[var(--border-soft)] bg-[var(--card-soft)] px-5 py-4 transition-colors hover:border-[var(--border-accent)]"
           >
             <Mail aria-hidden="true" className="size-5 shrink-0 text-[var(--gold)]" />
             <span className="min-w-0 break-all font-semibold text-[var(--foreground)]">
@@ -91,15 +91,26 @@ export default function BusinessCard() {
             </span>
           </a>
 
-          <div className="flex items-start gap-4 rounded-[14px] border border-[var(--border-soft)] bg-[var(--card-soft)] px-5 py-4">
-            <MapPin aria-hidden="true" className="mt-0.5 size-5 shrink-0 text-[var(--gold)]" />
-            <address className="not-italic leading-relaxed text-[var(--muted)]">
-              {address.street}
-              <br />
-              {[address.postalCode, address.city].filter(Boolean).join(" ")}
-              {address.country ? `, ${address.country}` : null}
-            </address>
-          </div>
+          {businessCard.addresses.map((address) => (
+            <div
+              key={address.label}
+              className="flex items-start gap-4 rounded-[14px] border border-[var(--border-soft)] bg-[var(--card-soft)] px-5 py-4"
+            >
+              <MapPin aria-hidden="true" className="mt-0.5 size-5 shrink-0 text-[var(--gold)]" />
+              <address className="flex min-w-0 flex-1 flex-col gap-1 not-italic">
+                <span className="flex items-center gap-2 text-xs font-bold uppercase tracking-[0.18em] text-[var(--gold)]">
+                  {address.label}
+                  <span aria-hidden="true" className="text-sm leading-none tracking-normal">
+                    {address.flag}
+                  </span>
+                </span>
+                <span className="leading-relaxed text-[var(--foreground)]">{address.street}</span>
+                <span className="leading-relaxed text-[var(--foreground)]">
+                  {formatCityLine(address)}
+                </span>
+              </address>
+            </div>
+          ))}
         </section>
 
         <div className="flex flex-col gap-3">

@@ -9,7 +9,7 @@ export const metadata: Metadata = {
 
 export default function CartePage() {
   return (
-    <main className="flex min-h-screen items-center justify-center bg-[var(--background)] px-5 pt-12 pb-28">
+    <main className="carte-theme flex min-h-screen items-center justify-center bg-[var(--background)] px-5 pt-12 pb-28">
       <BusinessCard />
     </main>
   );

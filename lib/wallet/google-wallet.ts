@@ -12,7 +12,8 @@ function localized(value: string) {
 }
 
 function buildGenericObject(issuerId: string, classSuffix: string) {
-  const { address, email, name, phones } = businessCard;
+  const [headquarters] = businessCard.addresses;
+  const { email, name, phones } = businessCard;
 
   return {
     id: `${issuerId}.${GOOGLE_WALLET_OBJECT_SUFFIX}`,
@@ -36,7 +37,7 @@ function buildGenericObject(issuerId: string, classSuffix: string) {
       {
         id: "siege-social",
         header: "Siège social",
-        body: `${address.street}, ${address.city}`,
+        body: `${headquarters.street}, ${headquarters.city}`,
       },
     ],
     barcode: {
