@@ -26,6 +26,9 @@ export const businessCard = {
   },
 } as const;
 
+export const siteUrl = "https://ecmoveauto.com";
+export const publicCardUrl = `${siteUrl}/carte`;
+
 export function toTelHref(phoneNumber: string) {
   return `tel:${phoneNumber}`;
 }
@@ -56,6 +59,7 @@ export function buildVCard() {
     ),
     `EMAIL;TYPE=WORK,INTERNET:${escapeVCardValue(businessCard.email)}`,
     `ADR;TYPE=WORK:;;${escapeVCardValue(address.street)};${escapeVCardValue(address.city)};;${escapeVCardValue(address.postalCode)};${escapeVCardValue(address.country)}`,
+    `URL:${publicCardUrl}`,
     "END:VCARD",
   ].join("\r\n");
 }

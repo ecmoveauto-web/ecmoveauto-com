@@ -52,14 +52,14 @@ export default function CardActions() {
 
   return (
     <>
-      <div className="grid grid-cols-2 gap-3">
+      <div className="flex flex-col gap-3">
         <button
           type="button"
           onClick={downloadContact}
           className="button button-secondary w-full gap-2"
         >
           <Download aria-hidden="true" className="size-4" />
-          Enregistrer
+          Enregistrer dans mes contacts
         </button>
 
         <button
