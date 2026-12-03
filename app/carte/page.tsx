@@ -4,6 +4,7 @@ import {
   ArrowUpRight,
   BriefcaseBusiness,
   Download,
+  Facebook,
   Globe,
   Linkedin,
   Mail,
@@ -34,6 +35,7 @@ const contact = {
   phoneDisplay: "+352 691 398 401",
   website: "https://www.ecmoveauto.com",
   linkedin: "https://www.linkedin.com/in/ericcloup",
+  facebook: "https://www.facebook.com/profile.php?id=61574843233054",
 };
 
 function buildVCard() {
@@ -48,6 +50,7 @@ function buildVCard() {
     `EMAIL;TYPE=WORK:${contact.email}`,
     `URL:${contact.website}`,
     `X-SOCIALPROFILE;TYPE=linkedin:${contact.linkedin}`,
+    `X-SOCIALPROFILE;TYPE=facebook:${contact.facebook}`,
     "END:VCARD",
   ].join("\r\n");
 }
@@ -123,6 +126,16 @@ export default function DigitalBusinessCardPage() {
               >
                 <Linkedin className="h-5 w-5 text-[#D2B36D]" />
                 <span className="text-sm">Profil LinkedIn</span>
+                <ArrowUpRight className="ml-auto h-4 w-4 text-white/45" />
+              </a>
+              <a
+                href={contact.facebook}
+                target="_blank"
+                rel="noreferrer"
+                className="flex items-center gap-3 rounded-xl border border-white/10 bg-white/[0.04] px-4 py-3 transition hover:border-[#D2B36D]/60 hover:bg-white/[0.08]"
+              >
+                <Facebook className="h-5 w-5 text-[#D2B36D]" />
+                <span className="text-sm">Page Facebook</span>
                 <ArrowUpRight className="ml-auto h-4 w-4 text-white/45" />
               </a>
             </div>
