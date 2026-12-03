@@ -4,6 +4,8 @@ export const businessCard = {
   name: "Eric Cloup",
   organization: "EC MOVE AUTO",
   email: "contact@ecmoveauto.fr",
+  // Renseigner l'URL du profil LinkedIn ; tant qu'elle est vide, le bouton reste désactivé.
+  linkedinUrl: "" as string,
   phones: [
     {
       label: "Luxembourg",
@@ -17,10 +19,10 @@ export const businessCard = {
     },
   ],
   address: {
-    street: "59 rue de Ponthieu, Bureau 326",
-    postalCode: "75008",
-    city: "Paris",
-    country: "France",
+    street: "10A, rue du Puits",
+    postalCode: "",
+    city: "Luxembourg",
+    country: "",
   },
 } as const;
 

@@ -2,6 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { Mail, MapPin, MessageCircle, Phone } from "lucide-react";
 import CardActions from "@/components/carte/card-actions";
+import LinkedInButton from "@/components/carte/linkedin-button";
 import {
   businessCard,
   toTelHref,
@@ -87,7 +88,8 @@ export default function BusinessCard() {
             <address className="not-italic leading-relaxed text-[var(--muted)]">
               {address.street}
               <br />
-              {address.postalCode} {address.city}, {address.country}
+              {[address.postalCode, address.city].filter(Boolean).join(" ")}
+              {address.country ? `, ${address.country}` : null}
             </address>
           </div>
         </section>
@@ -96,6 +98,7 @@ export default function BusinessCard() {
           <Link href="/devis" className="button button-primary w-full">
             Demander un devis
           </Link>
+          <LinkedInButton />
           <CardActions />
         </div>
       </div>
