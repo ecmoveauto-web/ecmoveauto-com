@@ -1,10 +1,12 @@
 import { Link as LinkIcon } from "lucide-react";
-import { businessCard } from "@/lib/business-card";
 
-export default function LinkedInButton() {
-  const { linkedinUrl } = businessCard;
+type SocialLinkButtonProps = {
+  label: string;
+  url: string;
+};
 
-  if (!linkedinUrl) {
+export default function SocialLinkButton({ label, url }: SocialLinkButtonProps) {
+  if (!url) {
     return (
       <button
         type="button"
@@ -12,20 +14,20 @@ export default function LinkedInButton() {
         className="button button-secondary w-full gap-2 disabled:cursor-not-allowed disabled:opacity-50"
       >
         <LinkIcon aria-hidden="true" className="size-4" />
-        LinkedIn bientôt disponible
+        {label} bientôt disponible
       </button>
     );
   }
 
   return (
     <a
-      href={linkedinUrl}
+      href={url}
       target="_blank"
       rel="noopener noreferrer"
       className="button button-secondary w-full gap-2"
     >
       <LinkIcon aria-hidden="true" className="size-4" />
-      LinkedIn
+      {label}
     </a>
   );
 }

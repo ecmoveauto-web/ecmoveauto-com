@@ -2,7 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { Mail, MapPin, MessageCircle, Phone } from "lucide-react";
 import CardActions from "@/components/carte/card-actions";
-import LinkedInButton from "@/components/carte/linkedin-button";
+import SocialLinkButton from "@/components/carte/social-link-button";
 import QrCodePanel from "@/components/carte/qr-code-panel";
 import WalletButtons from "@/components/carte/wallet-buttons";
 import {
@@ -106,7 +106,10 @@ export default function BusinessCard() {
           <Link href="/devis" className="button button-primary w-full">
             Demander un devis
           </Link>
-          <LinkedInButton />
+          <div className="grid grid-cols-2 gap-3">
+            <SocialLinkButton label="LinkedIn" url={businessCard.linkedinUrl} />
+            <SocialLinkButton label="Facebook" url={businessCard.facebookUrl} />
+          </div>
           <CardActions />
           <WalletButtons
             googleWalletEnabled={googleWalletEnabled}
