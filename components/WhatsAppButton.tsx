@@ -1,8 +1,15 @@
 "use client";
 
 import { MessageCircle } from "lucide-react";
+import { usePathname } from "next/navigation";
 
 export default function WhatsAppButton() {
+  const pathname = usePathname();
+
+  if (pathname === "/carte") {
+    return null;
+  }
+
   const phone = "33632155235";
 
   const message = encodeURIComponent(
@@ -18,7 +25,9 @@ export default function WhatsAppButton() {
       className="whatsapp-button"
     >
       <MessageCircle size={26} strokeWidth={2.2} />
-      <span>WhatsApp</span>
+      <span>
+        <span aria-hidden="true">🇫🇷</span> WhatsApp France
+      </span>
     </a>
   );
 }

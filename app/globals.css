@@ -647,6 +647,22 @@ footer a:hover {
   flex-shrink: 0;
 }
 
+.whatsapp-contact-button {
+  flex-direction: column;
+  gap: 4px;
+
+  padding: 12px 24px;
+
+  line-height: 1.2;
+}
+
+.whatsapp-contact-button small {
+  font-size: 0.8rem;
+  font-weight: 500;
+
+  opacity: 0.8;
+}
+
 /* =========================================================
    SERVICES PAGE
 ========================================================= */

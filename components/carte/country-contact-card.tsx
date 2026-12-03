@@ -1,9 +1,8 @@
-import { MapPin, MessageCircle, Phone } from "lucide-react";
+import { MapPin, Phone } from "lucide-react";
 import {
   businessCard,
   formatCityLine,
   toTelHref,
-  toWhatsAppHref,
 } from "@/lib/business-card";
 
 type Country = (typeof businessCard.countries)[number];
@@ -36,15 +35,6 @@ export default function CountryContactCard({ country }: { country: Country }) {
           className={iconButtonClassName}
         >
           <Phone aria-hidden="true" className="size-5" />
-        </a>
-        <a
-          href={toWhatsAppHref(phone.international)}
-          target="_blank"
-          rel="noopener noreferrer"
-          aria-label={`Écrire sur WhatsApp au ${phone.display}`}
-          className={iconButtonClassName}
-        >
-          <MessageCircle aria-hidden="true" className="size-5" />
         </a>
       </div>
 

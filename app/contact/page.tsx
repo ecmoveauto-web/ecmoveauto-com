@@ -3,6 +3,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { useState } from "react";
+import { businessCard, toWhatsAppHref } from "@/lib/business-card";
 
 const languages = [
   { code: "FR", name: "Français", flag: "🇫🇷" },
@@ -29,7 +30,6 @@ const translations = {
     phone: "06 32 15 52 35",
     email: "ecmoveauto@gmail.com",
     address: "59 rue de Ponthieu, Bureau 326, 75008 Paris",
-    whatsapp: "Nous contacter sur WhatsApp",
     quote: "Demander un devis",
     hoursTitle: "Disponibilité",
     hours:
@@ -57,7 +57,6 @@ const translations = {
     phone: "06 32 15 52 35",
     email: "ecmoveauto@gmail.com",
     address: "59 rue de Ponthieu, Bureau 326, 75008 Paris, France",
-    whatsapp: "Contact us on WhatsApp",
     quote: "Request a quote",
     hoursTitle: "Availability",
     hours:
@@ -85,7 +84,6 @@ const translations = {
     phone: "06 32 15 52 35",
     email: "ecmoveauto@gmail.com",
     address: "59 rue de Ponthieu, Bureau 326, 75008 Paris, Frankreich",
-    whatsapp: "Kontakt über WhatsApp",
     quote: "Angebot anfordern",
     hoursTitle: "Verfügbarkeit",
     hours:
@@ -113,7 +111,6 @@ const translations = {
     phone: "06 32 15 52 35",
     email: "ecmoveauto@gmail.com",
     address: "59 rue de Ponthieu, Bureau 326, 75008 Paris, Frankräich",
-    whatsapp: "Iwwer WhatsApp kontaktéieren",
     quote: "En Devis ufroen",
     hoursTitle: "Disponibilitéit",
     hours:
@@ -181,14 +178,21 @@ export default function ContactPage() {
               {t.quote}
             </Link>
 
-            <a
-              href="https://wa.me/33632155235"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="button button-secondary"
-            >
-              {t.whatsapp}
-            </a>
+            {businessCard.countries.map((country) => (
+              <a
+                key={country.label}
+                href={toWhatsAppHref(country.phone.international)}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="button button-secondary whatsapp-contact-button"
+              >
+                <span>
+                  <span aria-hidden="true">{country.flag}</span> WhatsApp{" "}
+                  {country.label}
+                </span>
+                <small>{country.phone.display}</small>
+              </a>
+            ))}
           </div>
         </div>
 
