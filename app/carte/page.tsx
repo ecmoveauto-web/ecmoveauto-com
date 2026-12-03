@@ -6,7 +6,6 @@ import {
   Download,
   Facebook,
   Globe,
-  Linkedin,
   Mail,
   Phone,
 } from "lucide-react";
@@ -130,7 +129,7 @@ export default function DigitalBusinessCardPage() {
                 rel="noreferrer"
                 className="flex items-center gap-3 rounded-xl border border-white/10 bg-white/[0.04] px-4 py-3 transition hover:border-[#D2B36D]/60 hover:bg-white/[0.08]"
               >
-                <Linkedin className="h-5 w-5 text-[#D2B36D]" />
+                <ArrowUpRight className="h-5 w-5 text-[#D2B36D]" />
                 <span className="text-sm">Profil LinkedIn</span>
                 <ArrowUpRight className="ml-auto h-4 w-4 text-white/45" />
               </a>
