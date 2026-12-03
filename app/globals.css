@@ -5,20 +5,20 @@
 ========================================================= */
 
 :root {
-  --background: #090a0d;
-  --foreground: #f2f0ec;
+  --background: #0f1b2e;
+  --foreground: #e6e8ec;
 
-  --gold: #d4af37;
-  --gold-light: #f2cd58;
-  --gold-dark: #8f7220;
+  --gold: #c9a46a;
+  --gold-light: #d6b47f;
+  --gold-dark: #a88650;
 
-  --card: #121316;
-  --card-soft: #17181c;
+  --card: #16243a;
+  --card-soft: #1d2e47;
 
-  --muted: #b8b0a5;
-  --muted-dark: #8f8a82;
+  --muted: #b6bfcd;
+  --muted-dark: #8a96aa;
 
-  --border: rgba(212, 175, 55, 0.28);
+  --border: rgba(201, 164, 106, 0.28);
   --border-soft: rgba(255, 255, 255, 0.08);
 
   --max-width: 1440px;
@@ -67,8 +67,8 @@ a {
 }
 
 ::selection {
-  background: rgba(212, 175, 55, 0.3);
-  color: #fff;
+  background: rgba(201, 164, 106, 0.3);
+  color: var(--foreground);
 }
 
 /* =========================================================
@@ -90,11 +90,11 @@ a {
 
   padding: 12px clamp(20px, 6vw, 90px);
 
-  background: rgba(8, 9, 12, 0.94);
+  background: rgba(15, 27, 46, 0.94);
   backdrop-filter: blur(18px);
   -webkit-backdrop-filter: blur(18px);
 
-  border-bottom: 1px solid rgba(212, 175, 55, 0.2);
+  border-bottom: 1px solid rgba(201, 164, 106, 0.2);
 }
 
 .logo {
@@ -123,7 +123,7 @@ nav {
 
 nav a {
   white-space: nowrap;
-  color: #e7e1d8;
+  color: var(--foreground);
   font-size: 0.95rem;
   font-weight: 600;
   transition: color 0.2s ease, transform 0.2s ease;
@@ -149,8 +149,8 @@ nav a:hover {
   border: 1px solid rgba(255, 255, 255, 0.25);
   border-radius: 10px;
 
-  background: #151619;
-  color: #fff;
+  background: var(--card);
+  color: var(--foreground);
 
   cursor: pointer;
   outline: none;
@@ -194,25 +194,25 @@ nav a:hover {
     var(--gold)
   );
 
-  color: #17130a;
+  color: var(--background);
 
   box-shadow:
-    0 12px 35px rgba(212, 175, 55, 0.18);
+    0 12px 35px rgba(201, 164, 106, 0.18);
 }
 
 .button-primary:hover {
   box-shadow:
-    0 18px 45px rgba(212, 175, 55, 0.32);
+    0 18px 45px rgba(201, 164, 106, 0.32);
 }
 
 .button-secondary {
-  border: 1px solid rgba(212, 175, 55, 0.4);
-  background: rgba(8, 9, 12, 0.5);
+  border: 1px solid rgba(201, 164, 106, 0.4);
+  background: rgba(15, 27, 46, 0.5);
   color: var(--foreground);
 }
 
 .button-secondary:hover {
-  background: rgba(212, 175, 55, 0.08);
+  background: rgba(201, 164, 106, 0.08);
 }
 
 /* =========================================================
@@ -279,10 +279,10 @@ nav a:hover {
   background:
     linear-gradient(
       90deg,
-      rgba(8, 9, 12, 0.97) 0%,
-      rgba(8, 9, 12, 0.88) 36%,
-      rgba(8, 9, 12, 0.5) 66%,
-      rgba(8, 9, 12, 0.22) 100%
+      rgba(15, 27, 46, 0.97) 0%,
+      rgba(15, 27, 46, 0.88) 36%,
+      rgba(15, 27, 46, 0.5) 66%,
+      rgba(15, 27, 46, 0.22) 100%
     );
 }
 
@@ -296,8 +296,8 @@ nav a:hover {
   background:
     linear-gradient(
       180deg,
-      rgba(8, 9, 12, 0.08),
-      rgba(8, 9, 12, 0.7)
+      rgba(15, 27, 46, 0.08),
+      rgba(15, 27, 46, 0.7)
     );
 }
 
@@ -344,10 +344,10 @@ nav a:hover {
   background:
     radial-gradient(
       circle at 50% 0%,
-      rgba(212, 175, 55, 0.07),
+      rgba(201, 164, 106, 0.07),
       transparent 35%
     ),
-    #0b0c0f;
+    var(--background);
 }
 
 .section-title {
@@ -391,7 +391,7 @@ nav a:hover {
 
   overflow: hidden;
 
-  border: 1px solid rgba(212, 175, 55, 0.24);
+  border: 1px solid rgba(201, 164, 106, 0.24);
   border-radius: 22px;
 
   background:
@@ -410,11 +410,11 @@ nav a:hover {
 .service-card:hover {
   transform: translateY(-8px);
 
-  border-color: rgba(212, 175, 55, 0.65);
+  border-color: rgba(201, 164, 106, 0.65);
 
   box-shadow:
     0 24px 65px rgba(0, 0, 0, 0.5),
-    0 0 35px rgba(212, 175, 55, 0.08);
+    0 0 35px rgba(201, 164, 106, 0.08);
 }
 
 .service-card::before {
@@ -453,7 +453,7 @@ nav a:hover {
 
   margin-left: 14px;
 
-  background: rgba(212, 175, 55, 0.5);
+  background: rgba(201, 164, 106, 0.5);
 }
 
 .service-card h3 {
@@ -527,10 +527,10 @@ nav a:hover {
   background:
     radial-gradient(
       circle at 85% 50%,
-      rgba(212, 175, 55, 0.18),
+      rgba(201, 164, 106, 0.18),
       transparent 40%
     ),
-    #121316;
+    var(--card);
 }
 
 .quote h2 {
@@ -558,8 +558,8 @@ footer {
   align-items: center;
   gap: 35px;
 
-  background: #07080a;
-  border-top: 1px solid rgba(212, 175, 55, 0.18);
+  background: var(--background);
+  border-top: 1px solid rgba(201, 164, 106, 0.18);
 }
 
 footer strong {
@@ -569,7 +569,7 @@ footer strong {
 
 footer p {
   margin: 8px 0 0;
-  color: #918b82;
+  color: var(--muted-dark);
   line-height: 1.6;
 }
 
@@ -589,7 +589,7 @@ footer a:hover {
 }
 
 .footer-links a {
-  color: #b8b0a5;
+  color: var(--muted);
   font-size: 0.92rem;
 }
 
@@ -704,7 +704,7 @@ footer a:hover {
   border: 1px solid var(--border);
   border-radius: 24px;
 
-  background: #111214;
+  background: var(--card);
 }
 
 .services-visual-glow {
@@ -718,7 +718,7 @@ footer a:hover {
 
   border-radius: 50%;
 
-  background: rgba(212, 175, 55, 0.2);
+  background: rgba(201, 164, 106, 0.2);
   filter: blur(70px);
 }
 
@@ -752,7 +752,7 @@ footer a:hover {
   display: grid;
   gap: 20px;
 
-  background: #0d0d0f;
+  background: var(--background);
 }
 
 .service-detail-card {
@@ -767,7 +767,7 @@ footer a:hover {
   border: 1px solid var(--border);
   border-radius: 18px;
 
-  background: #121212;
+  background: var(--card);
 }
 
 .service-detail-number {
@@ -831,7 +831,7 @@ footer a:hover {
   border: 1px solid var(--border);
   border-radius: 14px;
 
-  background: #111111;
+  background: var(--card);
 }
 
 .advantage-card span {
@@ -844,7 +844,7 @@ footer a:hover {
 .advantage-card p {
   margin: 0;
 
-  color: #ddd;
+  color: var(--muted);
 }
 
 .services-cta,
@@ -868,10 +868,10 @@ footer a:hover {
   background:
     radial-gradient(
       circle at 80% 20%,
-      rgba(212, 175, 55, 0.13),
+      rgba(201, 164, 106, 0.13),
       transparent 35%
     ),
-    #101010;
+    var(--card);
 }
 
 .services-cta h2,
@@ -957,10 +957,10 @@ footer a:hover {
   background:
     radial-gradient(
       circle at center,
-      rgba(212, 175, 55, 0.11),
+      rgba(201, 164, 106, 0.11),
       transparent 55%
     ),
-    #111111;
+    var(--card);
 }
 
 .contact-logo-card img {
@@ -982,7 +982,7 @@ footer a:hover {
 
   gap: 20px;
 
-  background: #0d0d0f;
+  background: var(--background);
 }
 
 .contact-card {
@@ -993,7 +993,7 @@ footer a:hover {
   border: 1px solid var(--border);
   border-radius: 18px;
 
-  background: #121212;
+  background: var(--card);
 }
 
 .contact-card > span {
@@ -1095,7 +1095,7 @@ footer a:hover {
   border: 1px solid var(--border);
   border-radius: 24px;
 
-  background: #111214;
+  background: var(--card);
 }
 
 .form-section-title {
@@ -1138,7 +1138,7 @@ footer a:hover {
 
   gap: 8px;
 
-  color: #ddd;
+  color: var(--muted);
 
   font-size: 0.92rem;
   font-weight: 600;
@@ -1153,8 +1153,8 @@ footer a:hover {
 
   padding: 14px 15px;
 
-  background: #0d0e10;
-  color: #fff;
+  background: var(--background);
+  color: var(--foreground);
 
   outline: none;
 
@@ -1174,7 +1174,7 @@ footer a:hover {
   border-color: var(--gold);
 
   box-shadow:
-    0 0 0 3px rgba(212, 175, 55, 0.1);
+    0 0 0 3px rgba(201, 164, 106, 0.1);
 }
 
 .full-width {
@@ -1219,7 +1219,7 @@ footer a:hover {
   border: 1px solid var(--border);
   border-radius: 24px;
 
-  background: #111214;
+  background: var(--card);
 
   text-align: center;
 }
@@ -1301,7 +1301,7 @@ footer a:hover {
 }
 
 .legal-section p {
-  color: #c3beb5;
+  color: var(--muted);
 
   line-height: 1.85;
 }
@@ -1319,7 +1319,7 @@ footer a:hover {
 
   border-radius: 12px;
 
-  background: rgba(212, 175, 55, 0.05);
+  background: rgba(201, 164, 106, 0.05);
 }
 
 .legal-navigation {
@@ -1337,33 +1337,33 @@ footer a:hover {
 ========================================================= */
 
 .carte-theme {
-  --background: #161f2e;
-  --card: #1c2739;
-  --card-soft: #223047;
-  --foreground: #ffffff;
-  --muted: #d3d9e3;
+  --background: #0f1b2e;
+  --card: #16243a;
+  --card-soft: #1d2e47;
+  --foreground: #e6e8ec;
+  --muted: #b6bfcd;
 
-  --gold: #c99e66;
-  --gold-light: #deba8c;
-  --gold-soft: rgba(201, 158, 102, 0.12);
+  --gold: #c9a46a;
+  --gold-light: #d6b47f;
+  --gold-soft: rgba(201, 164, 106, 0.12);
 
   --border: #33435e;
   --border-soft: #2a3952;
-  --border-accent: rgba(201, 158, 102, 0.45);
+  --border-accent: rgba(201, 164, 106, 0.45);
 }
 
 .carte-theme .button-primary {
   color: var(--background);
-  box-shadow: 0 12px 35px rgba(201, 158, 102, 0.2);
+  box-shadow: 0 12px 35px rgba(201, 164, 106, 0.2);
 }
 
 .carte-theme .button-primary:hover {
-  box-shadow: 0 18px 45px rgba(201, 158, 102, 0.32);
+  box-shadow: 0 18px 45px rgba(201, 164, 106, 0.32);
 }
 
 .carte-theme .button-secondary {
   border-color: var(--border-accent);
-  background: rgba(22, 31, 46, 0.6);
+  background: rgba(15, 27, 46, 0.6);
   color: var(--foreground);
 }
 
@@ -1482,8 +1482,8 @@ footer a:hover {
     background:
       linear-gradient(
         180deg,
-        rgba(8, 9, 12, 0.85),
-        rgba(8, 9, 12, 0.72)
+        rgba(15, 27, 46, 0.85),
+        rgba(15, 27, 46, 0.72)
       );
   }
 
