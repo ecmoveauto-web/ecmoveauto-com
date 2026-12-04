@@ -307,6 +307,51 @@ nav a:hover {
   width: min(100%, 760px);
 }
 
+.hero-reassurance {
+  display: grid;
+  gap: 1rem;
+  margin: clamp(2rem, 4vw, 3rem) 0 0;
+  padding: 1.25rem 0 0;
+  border-top: 1px solid var(--border);
+  list-style: none;
+}
+
+@media (min-width: 640px) {
+  .hero-reassurance {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.5rem;
+  }
+}
+
+.hero-reassurance li {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+}
+
+.hero-reassurance svg {
+  flex-shrink: 0;
+  margin-top: 0.125rem;
+  color: var(--gold);
+}
+
+.hero-reassurance strong {
+  display: block;
+  font-size: 0.875rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--foreground);
+}
+
+.hero-reassurance span {
+  display: block;
+  margin-top: 0.25rem;
+  font-size: 0.875rem;
+  line-height: 1.5;
+  color: var(--muted);
+}
+
 .hero h1 {
   max-width: 900px;
 
