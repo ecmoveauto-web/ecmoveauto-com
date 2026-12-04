@@ -3,6 +3,7 @@
 import Image from "next/image";
 import { useState } from "react";
 import { Clock, Map as MapIcon, ShieldCheck } from "lucide-react";
+import FooterPhones from "@/components/FooterPhones";
 
 const languages = [
   { code: "FR", name: "Français", flag: "🇫🇷" },
@@ -347,15 +348,14 @@ export default function Home() {
         <div className="footer-brand">
           <strong>EC MOVE AUTO</strong>
           <p>{t.footer}</p>
-          <p>
-            📞 <a href="tel:+33632155235">06 32 15 52 35</a>
-          </p>
+          <FooterPhones />
         </div>
 
         <div className="footer-links">
           <a href="/mentions-legales">Mentions légales</a>
           <a href="/confidentialite">Confidentialité</a>
           <a href="/cgv">CGV</a>
+          <a href="/faq">FAQ</a>
         </div>
 
         <p className="footer-rights">

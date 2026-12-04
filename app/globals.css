@@ -642,6 +642,26 @@ footer a:hover {
   text-align: right;
 }
 
+.footer-phones {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+
+  margin: 12px 0 0;
+  padding: 0;
+  list-style: none;
+
+  color: var(--muted-dark);
+}
+
+.footer-phones a {
+  color: var(--foreground);
+}
+
+.footer-phones a:hover {
+  color: var(--gold-light);
+}
+
 /* =========================================================
    WHATSAPP
 ========================================================= */
@@ -699,6 +719,124 @@ footer a:hover {
   padding: 12px 24px;
 
   line-height: 1.2;
+}
+
+.whatsapp-button {
+  border: 0;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+.whatsapp-panel {
+  position: fixed;
+  right: 24px;
+  bottom: 92px;
+  z-index: 9999;
+
+  width: min(330px, calc(100vw - 30px));
+  padding: 18px;
+
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45);
+}
+
+.whatsapp-panel-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+
+  margin-bottom: 14px;
+}
+
+.whatsapp-panel-title {
+  margin: 0;
+
+  color: var(--gold);
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.whatsapp-panel-close {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 36px;
+  height: 36px;
+  padding: 0;
+
+  background: transparent;
+  color: var(--muted);
+  border: 0;
+  border-radius: 50%;
+
+  cursor: pointer;
+  transition: color 0.2s ease, background-color 0.2s ease;
+}
+
+.whatsapp-panel-close:hover,
+.whatsapp-panel-close:focus-visible {
+  color: var(--foreground);
+  background: var(--card-soft);
+}
+
+.whatsapp-panel-list {
+  display: grid;
+  gap: 10px;
+
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.whatsapp-panel-option {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+
+  min-height: 60px;
+  padding: 12px 14px;
+
+  background: var(--background);
+  color: var(--foreground);
+  border: 1px solid var(--border-soft);
+  border-radius: 14px;
+
+  text-decoration: none;
+  transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.whatsapp-panel-option:hover,
+.whatsapp-panel-option:focus-visible {
+  background: var(--card-soft);
+  border-color: var(--gold);
+}
+
+.whatsapp-panel-flag {
+  font-size: 1.6rem;
+  line-height: 1;
+}
+
+.whatsapp-panel-text {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.whatsapp-panel-text strong {
+  font-size: 0.95rem;
+  font-weight: 700;
+}
+
+.whatsapp-panel-text small {
+  color: var(--muted);
+  font-size: 0.85rem;
 }
 
 .whatsapp-contact-button small {
@@ -1772,6 +1910,11 @@ footer a:hover {
 
   .whatsapp-button span {
     display: none;
+  }
+
+  .whatsapp-panel {
+    right: 15px;
+    bottom: 84px;
   }
 
   .services-hero,

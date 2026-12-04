@@ -3,6 +3,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { useState } from "react";
+import FooterPhones from "@/components/FooterPhones";
 
 const languages = [
   { code: "FR", name: "Français", flag: "🇫🇷" },
@@ -321,15 +322,14 @@ export default function ServicesPage() {
         <div>
           <strong>EC MOVE AUTO</strong>
           <p>Convoyage automobile premium</p>
-          <p>
-            📞 <a href="tel:+33632155235">06 32 15 52 35</a>
-          </p>
+          <FooterPhones />
         </div>
 
         <div className="footer-links">
           <Link href="/mentions-legales">Mentions légales</Link>
           <Link href="/confidentialite">Confidentialité</Link>
           <Link href="/cgv">CGV</Link>
+          <Link href="/faq">FAQ</Link>
         </div>
 
         <p className="footer-rights">
