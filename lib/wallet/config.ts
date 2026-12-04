@@ -1,8 +1,9 @@
 export type GoogleWalletConfig = {
-  issuerId: string; 338800000023258036
-  classSuffix: string; ecmoveauto
-  serviceAccountEmail: string; ec-move-auto-wallet@crucial-garden-516709-j7.iam.gserviceaccount.com
-  privateKey: string; 
+  issuerId: string;
+  classSuffix: string;
+  serviceAccountEmail: string;
+  privateKey: string;
+};
 
 export type AppleWalletConfig = {
   passTypeIdentifier: string;
