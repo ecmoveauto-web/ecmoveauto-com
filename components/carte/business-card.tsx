@@ -7,14 +7,10 @@ import SocialLinkButton from "@/components/carte/social-link-button";
 import QrCodePanel from "@/components/carte/qr-code-panel";
 import WalletButtons from "@/components/carte/wallet-buttons";
 import { businessCard } from "@/lib/business-card";
-import {
-  isAppleWalletConfigured,
-  isGoogleWalletConfigured,
-} from "@/lib/wallet/config";
+import { isGoogleWalletConfigured } from "@/lib/wallet/config";
 
 export default function BusinessCard() {
   const googleWalletEnabled = isGoogleWalletConfigured();
-  const appleWalletEnabled = isAppleWalletConfigured();
 
   return (
     <article className="w-full max-w-md overflow-hidden rounded-[26px] border border-[var(--border)] bg-[radial-gradient(circle_at_85%_0%,rgba(201,158,102,0.14),transparent_45%),var(--card)] shadow-[0_24px_65px_rgba(0,0,0,0.5)]">
@@ -70,10 +66,7 @@ export default function BusinessCard() {
             <SocialLinkButton label="Facebook" url={businessCard.facebookUrl} />
           </div>
           <CardActions />
-          <WalletButtons
-            googleWalletEnabled={googleWalletEnabled}
-            appleWalletEnabled={appleWalletEnabled}
-          />
+          <WalletButtons googleWalletEnabled={googleWalletEnabled} />
         </div>
 
         <QrCodePanel />
