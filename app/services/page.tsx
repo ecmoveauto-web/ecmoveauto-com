@@ -292,6 +292,19 @@ export default function ServicesPage() {
         ))}
       </section>
 
+      <section className="seo-service-links">
+        <div className="section-title">
+          <p>CONVOYAGE AUTOMOBILE AU LUXEMBOURG</p>
+          <h2>Nos prestations détaillées</h2>
+        </div>
+        <div className="seo-service-grid">
+          <Link href="/prestations/convoyage-automobile-luxembourg"><strong>Convoyage automobile au Luxembourg</strong><span>En savoir plus →</span></Link>
+          <Link href="/prestations/convoyage-vehicules-encheres"><strong>Convoyage de véhicules achetés aux enchères</strong><span>Préparer une demande →</span></Link>
+          <Link href="/prestations/livraison-voiture-domicile"><strong>Livraison de véhicule à domicile</strong><span>En savoir plus →</span></Link>
+          <Link href="/prestations/convoyage-automobile-europe"><strong>Convoyage au Luxembourg et en Europe</strong><span>Étudier un trajet →</span></Link>
+        </div>
+      </section>
+
       <section className="advantages">
         <p className="eyebrow">{t.eyebrow}</p>
         <h2>{t.advantagesTitle}</h2>
