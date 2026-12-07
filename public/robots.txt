@@ -1,4 +1,6 @@
 User-agent: *
 Allow: /
+Disallow: /api/
+Disallow: /carte/wallet/
 
-Sitemap: https://ecmoveauto.com/sitemap.xml
+Sitemap: https://www.ecmoveauto.com/sitemap.xml
