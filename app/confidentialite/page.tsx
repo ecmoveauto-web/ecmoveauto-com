@@ -23,7 +23,7 @@ const content = {
       "Cette page présente les principes appliqués par EC MOVE AUTO concernant les données personnelles transmises via le site.",
     sections: [
       ["1. Responsable du traitement",
-       "Le responsable du traitement des données collectées sur ce site est EC MOVE AUTO, société par actions simplifiée unipersonnelle (SASU), dont le siège social est situé 59 rue de Ponthieu, Bureau 326, 75008 Paris, France."],
+       "Le responsable du traitement des données collectées sur ce site est EC MOVE AUTO, société à responsabilité limitée simplifiée (SARL-S), dont le siège social est situé 10A, rue du Puits, L-2355 Luxembourg, Luxembourg."],
       ["2. Données collectées",
        "Lorsque vous utilisez le formulaire de demande de devis, peuvent être collectés notamment votre nom et prénom, société, adresse e-mail, numéro de téléphone, lieu de départ, destination, informations relatives au véhicule, date souhaitée et message."],
       ["3. Finalités",
