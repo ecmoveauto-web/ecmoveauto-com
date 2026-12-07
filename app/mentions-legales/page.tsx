@@ -32,22 +32,23 @@ const translations = {
           <>
             <strong>EC MOVE AUTO</strong>
             <br />
-            Société par actions simplifiée unipersonnelle (SASU)
+            Société à responsabilité limitée simplifiée (SARL-S)
             <br />
             Capital social : 100 €
             <br />
-            Siège social : 59 rue de Ponthieu, Bureau 326, 75008 Paris, France
+            Siège social : 10A, rue du Puits, L-2355 Luxembourg, Luxembourg
             <br />
-            RCS Paris : 104 681 283
+            RCS Luxembourg : B314392
             <br />
-            SIRET : 104 681 283 00016
+            Autorisation d’établissement : 10200054 / 0
+            <br />Numéro de TVA : en cours d’attribution
             <br />
             <br />
             <strong>Président :</strong> Eric Cloup
             <br />
             <br />
             <strong>Téléphone :</strong>{" "}
-            <a href="tel:+33632155235">06 32 15 52 35</a>
+            <a href="tel:+352691398401">+352 691 398 401</a>
             <br />
             <strong>E-mail :</strong>{" "}
             <a href="mailto:ecmoveauto@gmail.com">
@@ -156,7 +157,7 @@ const translations = {
             <br />
             <strong>EC MOVE AUTO</strong>
             <br />
-            <a href="tel:+33632155235">06 32 15 52 35</a>
+            <a href="tel:+352691398401">+352 691 398 401</a>
             <br />
             <a href="mailto:ecmoveauto@gmail.com">
               ecmoveauto@gmail.com
@@ -189,23 +190,23 @@ const translations = {
           <>
             <strong>EC MOVE AUTO</strong>
             <br />
-            Simplified joint-stock company with a sole shareholder (SASU)
+            Simplified private limited liability company (SARL-S)
             <br />
             Share capital: €100
             <br />
-            Registered office: 59 rue de Ponthieu, Bureau 326, 75008 Paris,
-            France
+            Registered office: 10A, rue du Puits, L-2355 Luxembourg, Luxembourg
             <br />
-            Paris Trade and Companies Register (RCS): 104 681 283
+            Luxembourg Trade and Companies Register (RCS): B314392
             <br />
-            SIRET: 104 681 283 00016
+            Business permit: 10200054 / 0
+            <br />VAT number: pending allocation
             <br />
             <br />
-            <strong>President:</strong> Eric Cloup
+            <strong>Managing director:</strong> Eric Cloup
             <br />
             <br />
             <strong>Phone:</strong>{" "}
-            <a href="tel:+33632155235">06 32 15 52 35</a>
+            <a href="tel:+352691398401">+352 691 398 401</a>
             <br />
             <strong>Email:</strong>{" "}
             <a href="mailto:ecmoveauto@gmail.com">
@@ -306,7 +307,7 @@ const translations = {
             <br />
             <strong>EC MOVE AUTO</strong>
             <br />
-            <a href="tel:+33632155235">06 32 15 52 35</a>
+            <a href="tel:+352691398401">+352 691 398 401</a>
             <br />
             <a href="mailto:ecmoveauto@gmail.com">
               ecmoveauto@gmail.com
@@ -339,23 +340,23 @@ const translations = {
           <>
             <strong>EC MOVE AUTO</strong>
             <br />
-            Vereinfachte Aktiengesellschaft mit einem einzigen Gesellschafter
-            (SASU)
+            Vereinfachte Gesellschaft mit beschränkter Haftung (SARL-S)
             <br />
             Stammkapital: 100 €
             <br />
-            Sitz: 59 rue de Ponthieu, Bureau 326, 75008 Paris, Frankreich
+            Sitz: 10A, rue du Puits, L-2355 Luxembourg, Luxemburg
             <br />
-            Handelsregister Paris (RCS): 104 681 283
+            Handels- und Gesellschaftsregister Luxemburg (RCS): B314392
             <br />
-            SIRET: 104 681 283 00016
+            Business permit: 10200054 / 0
+            <br />VAT number: pending allocation
             <br />
             <br />
-            <strong>Präsident:</strong> Eric Cloup
+            <strong>Geschäftsführer:</strong> Eric Cloup
             <br />
             <br />
             <strong>Telefon:</strong>{" "}
-            <a href="tel:+33632155235">06 32 15 52 35</a>
+            <a href="tel:+352691398401">+352 691 398 401</a>
             <br />
             <strong>E-Mail:</strong>{" "}
             <a href="mailto:ecmoveauto@gmail.com">
@@ -461,7 +462,7 @@ const translations = {
             <br />
             <strong>EC MOVE AUTO</strong>
             <br />
-            <a href="tel:+33632155235">06 32 15 52 35</a>
+            <a href="tel:+352691398401">+352 691 398 401</a>
             <br />
             <a href="mailto:ecmoveauto@gmail.com">
               ecmoveauto@gmail.com
@@ -494,22 +495,23 @@ const translations = {
           <>
             <strong>EC MOVE AUTO</strong>
             <br />
-            Société par actions simplifiée unipersonnelle (SASU)
+            Société à responsabilité limitée simplifiée (SARL-S)
             <br />
             Kapital: 100 €
             <br />
-            Sëtz: 59 rue de Ponthieu, Bureau 326, 75008 Paris, Frankräich
+            Sëtz: 10A, rue du Puits, L-2355 Luxembourg, Lëtzebuerg
             <br />
-            RCS Paris: 104 681 283
+            RCS Luxemburg: B314392
             <br />
-            SIRET: 104 681 283 00016
+            Business permit: 10200054 / 0
+            <br />VAT number: pending allocation
             <br />
             <br />
-            <strong>President:</strong> Eric Cloup
+            <strong>Managing director:</strong> Eric Cloup
             <br />
             <br />
             <strong>Telefon:</strong>{" "}
-            <a href="tel:+33632155235">06 32 15 52 35</a>
+            <a href="tel:+352691398401">+352 691 398 401</a>
             <br />
             <strong>E-Mail:</strong>{" "}
             <a href="mailto:ecmoveauto@gmail.com">
@@ -615,7 +617,7 @@ const translations = {
             <br />
             <strong>EC MOVE AUTO</strong>
             <br />
-            <a href="tel:+33632155235">06 32 15 52 35</a>
+            <a href="tel:+352691398401">+352 691 398 401</a>
             <br />
             <a href="mailto:ecmoveauto@gmail.com">
               ecmoveauto@gmail.com
