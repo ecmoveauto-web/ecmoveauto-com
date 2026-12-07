@@ -2,10 +2,10 @@ import type { Metadata } from "next";
 import ServiceLandingPage from "@/components/seo/ServiceLandingPage";
 
 export const metadata: Metadata = {
-  title: "Convoyage de véhicules achetés aux enchères | EC MOVE AUTO",
+  title: "Convoyage de véhicules achetés aux enchères",
   description: "Vous avez acheté un véhicule aux enchères ? EC MOVE AUTO peut étudier votre projet de convoyage par conducteur au Luxembourg, en France ou en Europe.",
   alternates: { canonical: "https://www.ecmoveauto.com/prestations/convoyage-vehicules-encheres" },
-  openGraph: { title: "Convoyage de véhicules achetés aux enchères | EC MOVE AUTO", description: "Présentez votre besoin de déplacement d’un véhicule acheté aux enchères pour une étude personnalisée.", url: "https://www.ecmoveauto.com/prestations/convoyage-vehicules-encheres", type: "article" }
+  openGraph: { title: "Convoyage de véhicules achetés aux enchères", description: "Présentez votre besoin de déplacement d’un véhicule acheté aux enchères pour une étude personnalisée.", url: "https://www.ecmoveauto.com/prestations/convoyage-vehicules-encheres", type: "article" }
 };
 
 export default function ConvoyageVehiculesEncheresPage() {
