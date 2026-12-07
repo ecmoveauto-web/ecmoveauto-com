@@ -51,8 +51,8 @@ const translations = {
             <a href="tel:+352691398401">+352 691 398 401</a>
             <br />
             <strong>E-mail :</strong>{" "}
-            <a href="mailto:ecmoveauto@gmail.com">
-              ecmoveauto@gmail.com
+            <a href="mailto:eric.cloup@ecmoveauto.com">
+              eric.cloup@ecmoveauto.com
             </a>
           </>
         ),
@@ -159,8 +159,8 @@ const translations = {
             <br />
             <a href="tel:+352691398401">+352 691 398 401</a>
             <br />
-            <a href="mailto:ecmoveauto@gmail.com">
-              ecmoveauto@gmail.com
+            <a href="mailto:eric.cloup@ecmoveauto.com">
+              eric.cloup@ecmoveauto.com
             </a>
           </>
         ),
@@ -198,8 +198,8 @@ const translations = {
             <br />
             Luxembourg Trade and Companies Register (RCS): B314392
             <br />
-            Business permit: 10200054 / 0
-            <br />VAT number: pending allocation
+            Niederlassungsgenehmigung: 10200054 / 0
+            <br />Umsatzsteuer-Identifikationsnummer: wird beantragt
             <br />
             <br />
             <strong>Managing director:</strong> Eric Cloup
@@ -209,8 +209,8 @@ const translations = {
             <a href="tel:+352691398401">+352 691 398 401</a>
             <br />
             <strong>Email:</strong>{" "}
-            <a href="mailto:ecmoveauto@gmail.com">
-              ecmoveauto@gmail.com
+            <a href="mailto:eric.cloup@ecmoveauto.com">
+              eric.cloup@ecmoveauto.com
             </a>
           </>
         ),
@@ -309,8 +309,8 @@ const translations = {
             <br />
             <a href="tel:+352691398401">+352 691 398 401</a>
             <br />
-            <a href="mailto:ecmoveauto@gmail.com">
-              ecmoveauto@gmail.com
+            <a href="mailto:eric.cloup@ecmoveauto.com">
+              eric.cloup@ecmoveauto.com
             </a>
           </>
         ),
@@ -348,8 +348,8 @@ const translations = {
             <br />
             Handels- und Gesellschaftsregister Luxemburg (RCS): B314392
             <br />
-            Business permit: 10200054 / 0
-            <br />VAT number: pending allocation
+            Niederlassungsgenehmigung: 10200054 / 0
+            <br />Umsatzsteuer-Identifikationsnummer: wird beantragt
             <br />
             <br />
             <strong>Geschäftsführer:</strong> Eric Cloup
@@ -359,8 +359,8 @@ const translations = {
             <a href="tel:+352691398401">+352 691 398 401</a>
             <br />
             <strong>E-Mail:</strong>{" "}
-            <a href="mailto:ecmoveauto@gmail.com">
-              ecmoveauto@gmail.com
+            <a href="mailto:eric.cloup@ecmoveauto.com">
+              eric.cloup@ecmoveauto.com
             </a>
           </>
         ),
@@ -464,8 +464,8 @@ const translations = {
             <br />
             <a href="tel:+352691398401">+352 691 398 401</a>
             <br />
-            <a href="mailto:ecmoveauto@gmail.com">
-              ecmoveauto@gmail.com
+            <a href="mailto:eric.cloup@ecmoveauto.com">
+              eric.cloup@ecmoveauto.com
             </a>
           </>
         ),
@@ -503,8 +503,8 @@ const translations = {
             <br />
             RCS Luxemburg: B314392
             <br />
-            Business permit: 10200054 / 0
-            <br />VAT number: pending allocation
+            Niederlassungsgenehmigung: 10200054 / 0
+            <br />Umsatzsteuer-Identifikationsnummer: wird beantragt
             <br />
             <br />
             <strong>Managing director:</strong> Eric Cloup
@@ -514,8 +514,8 @@ const translations = {
             <a href="tel:+352691398401">+352 691 398 401</a>
             <br />
             <strong>E-Mail:</strong>{" "}
-            <a href="mailto:ecmoveauto@gmail.com">
-              ecmoveauto@gmail.com
+            <a href="mailto:eric.cloup@ecmoveauto.com">
+              eric.cloup@ecmoveauto.com
             </a>
           </>
         ),
@@ -619,8 +619,8 @@ const translations = {
             <br />
             <a href="tel:+352691398401">+352 691 398 401</a>
             <br />
-            <a href="mailto:ecmoveauto@gmail.com">
-              ecmoveauto@gmail.com
+            <a href="mailto:eric.cloup@ecmoveauto.com">
+              eric.cloup@ecmoveauto.com
             </a>
           </>
         ),
