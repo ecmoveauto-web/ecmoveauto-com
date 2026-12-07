@@ -263,6 +263,7 @@ export default function Home() {
           <h1>{t.title}</h1>
 
           <p className="hero-text">{t.description}</p>
+          <p className="brand-tagline">On déplace vos véhicules, pas vos problèmes.</p>
 
           <div className="hero-buttons">
             <a href="/devis" className="button button-primary">
