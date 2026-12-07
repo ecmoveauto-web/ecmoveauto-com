@@ -61,7 +61,7 @@ const content: Record<Language, {
         { question: "Est-il possible d'organiser plusieurs convoyages ?", answer: "Oui, vous pouvez décrire un besoin ponctuel ou récurrent dans votre demande. Précisez le nombre de véhicules, les trajets, la fréquence et les contraintes de planning afin d'étudier une organisation adaptée." },
       ]},
       { title: "Contact", items: [
-        { question: "Comment contacter EC MOVE AUTO ?", answer: "Vous pouvez utiliser le formulaire de contact ou de devis du site, écrire à ecmoveauto@gmail.com ou appeler le numéro correspondant à votre pays depuis les coordonnées affichées sur le site." },
+        { question: "Comment contacter EC MOVE AUTO ?", answer: "Vous pouvez utiliser le formulaire de contact ou de devis du site, écrire à contact@ecmoveauto.com ou appeler le numéro correspondant à votre pays depuis les coordonnées affichées sur le site." },
         { question: "Comment obtenir une réponse à une demande spécifique ?", answer: "Transmettez les détails de votre besoin via le formulaire ou par téléphone. Une réponse personnalisée pourra être apportée après examen de l'itinéraire, du véhicule, de la date et des conditions de réalisation." },
       ]},
     ],
@@ -71,7 +71,7 @@ const content: Record<Language, {
   EN: {
     home: "Home", services: "Services", quote: "Quote", contact: "Contact",
     eyebrow: "HELP", title: "Frequently asked questions",
-    intro: "Need to move a vehicle? Find answers to common questions about vehicle convoying, mission planning and quote requests with EC MOVE AUTO.",
+    intro: "EC MOVE AUTO is preparing its vehicle convoying service. You may submit a quote request or suggest a date; no mission can be confirmed until the required insurance cover and operating conditions have been validated.",
     groups: [
       { title: "Understanding vehicle convoying", items: [
         { question: "What is vehicle convoying?", answer: "Vehicle convoying means moving a vehicle from an agreed collection point to a destination by driving it on the road." },
@@ -109,7 +109,7 @@ const content: Record<Language, {
         { question: "Can I arrange several vehicle movements?", answer: "You may describe a one-off or recurring requirement. Please specify vehicle numbers, routes, frequency and scheduling constraints." },
       ]},
       { title: "Contact", items: [
-        { question: "How can I contact EC MOVE AUTO?", answer: "Use the website contact or quote form, email ecmoveauto@gmail.com, or call the country-specific number displayed on the website." },
+        { question: "How can I contact EC MOVE AUTO?", answer: "Use the website contact or quote form, email contact@ecmoveauto.com, or call the country-specific number displayed on the website." },
         { question: "How can I get an answer to a specific request?", answer: "Send the details through the form or by phone. A tailored response can be provided after reviewing the route, vehicle, date and operating conditions." },
       ]},
     ],
@@ -119,7 +119,7 @@ const content: Record<Language, {
   DE: {
     home: "Startseite", services: "Leistungen", quote: "Angebot", contact: "Kontakt",
     eyebrow: "HILFE", title: "Häufig gestellte Fragen",
-    intro: "Sie möchten ein Fahrzeug überführen lassen? Hier finden Sie Antworten zu Fahrzeugüberführungen, Auftragsplanung und Angebotsanfragen bei EC MOVE AUTO.",
+    intro: "EC MOVE AUTO bereitet seinen Fahrzeugüberführungsservice vor. Sie können bereits eine Angebotsanfrage senden oder einen Wunschtermin vorschlagen. Ein Auftrag kann erst bestätigt werden, wenn der erforderliche Versicherungsschutz und die betrieblichen Bedingungen geprüft und freigegeben wurden.",
     groups: [
       { title: "Fahrzeugüberführung verstehen", items: [
         { question: "Was bedeutet Fahrzeugüberführung?", answer: "Bei einer Fahrzeugüberführung wird ein Fahrzeug von einem vereinbarten Abholort zum Zielort gefahren." },
@@ -157,7 +157,7 @@ const content: Record<Language, {
         { question: "Können mehrere Fahrzeugüberführungen organisiert werden?", answer: "Sie können einen einmaligen oder regelmäßigen Bedarf beschreiben. Bitte nennen Sie Anzahl der Fahrzeuge, Strecken, Häufigkeit und zeitliche Anforderungen." },
       ]},
       { title: "Kontakt", items: [
-        { question: "Wie kann ich EC MOVE AUTO kontaktieren?", answer: "Nutzen Sie das Kontakt- oder Angebotsformular, schreiben Sie an ecmoveauto@gmail.com oder rufen Sie die auf der Website angegebene Telefonnummer für Ihr Land an." },
+        { question: "Wie kann ich EC MOVE AUTO kontaktieren?", answer: "Nutzen Sie das Kontakt- oder Angebotsformular, schreiben Sie an contact@ecmoveauto.com oder rufen Sie die auf der Website angegebene Telefonnummer für Ihr Land an." },
         { question: "Wie erhalte ich eine Antwort auf eine besondere Anfrage?", answer: "Übermitteln Sie die Einzelheiten über das Formular oder telefonisch. Nach Prüfung von Strecke, Fahrzeug, Termin und Bedingungen kann eine individuelle Antwort erfolgen." },
       ]},
     ],
@@ -167,7 +167,7 @@ const content: Record<Language, {
   LB: {
     home: "Accueil", services: "Servicer", quote: "Devis", contact: "Kontakt",
     eyebrow: "HËLLEF", title: "Oft gestallte Froen",
-    intro: "Dir wëllt e Gefier iwwerféiere loossen? Hei fannt Dir Äntwerten op heefeg Froen iwwer Autoconvoyage, d'Organisatioun an d'Devisufro bei EC MOVE AUTO.",
+    intro: "EC MOVE AUTO preparéiert säin Autoconvoyage-Service. Dir kënnt schonn eng Devisufro schécken oder e Wonschdatum virschloen. Eng Missioun gëtt eréischt confirméiert, nodeems déi néideg Versécherungsgarantien an déi operationell Bedéngunge validéiert goufen.",
     groups: [
       { title: "Autoconvoyage verstoen", items: [
         { question: "Wat ass Autoconvoyage?", answer: "Beim Autoconvoyage gëtt e Gefier vun engem ofgemaachten Ausgangspunkt bis bei d'Destinatioun gefuer." },
@@ -205,7 +205,7 @@ const content: Record<Language, {
         { question: "Kënne verschidde Gefierer iwwergefouert ginn?", answer: "Dir kënnt eng eemoleg oder reegelméisseg Ufro beschreiwen. Gitt w.e.g. d'Zuel vun de Gefierer, d'Strecken, d'Frequenz an d'Zäitbedéngungen un." },
       ]},
       { title: "Kontakt", items: [
-        { question: "Wéi kann ech EC MOVE AUTO kontaktéieren?", answer: "Benotzt de Kontakt- oder Devisformulaire, schreift un ecmoveauto@gmail.com oder rufft d'Telefonsnummer fir Äert Land un, déi um Site steet." },
+        { question: "Wéi kann ech EC MOVE AUTO kontaktéieren?", answer: "Benotzt de Kontakt- oder Devisformulaire, schreift un contact@ecmoveauto.com oder rufft d'Telefonsnummer fir Äert Land un, déi um Site steet." },
         { question: "Wéi kréien ech eng Äntwert op eng speziell Ufro?", answer: "Schéckt d'Detailer iwwer de Formulaire oder per Telefon. No der Iwwerpréiwung vun der Streck, dem Gefier, dem Datum an de Konditioune kënne mir eng individuell Äntwert ginn." },
       ]},
     ],
@@ -217,9 +217,11 @@ const content: Record<Language, {
 export default function FaqPage() {
   const [language, setLanguage] = useState<Language>("FR");
   const t = content[language];
+  const faqSchema = {"@context":"https://schema.org","@type":"FAQPage",mainEntity:t.groups.flatMap((group)=>group.items.map((item)=>({"@type":"Question",name:item.question,acceptedAnswer:{"@type":"Answer",text:item.answer}})))};
 
   return (
     <main className="legal-page">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
       <header className="header">
         <div className="logo">
           <Link href="/">
