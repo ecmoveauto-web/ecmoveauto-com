@@ -35,7 +35,7 @@ export const businessCard = {
   ],
 } as const;
 
-export const siteUrl = "https://ecmoveauto.com";
+export const siteUrl = "https://www.ecmoveauto.com";
 export const publicCardUrl = `${siteUrl}/carte`;
 
 export function toTelHref(phoneNumber: string) {
