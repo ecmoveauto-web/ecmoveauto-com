@@ -660,6 +660,7 @@ export default function MentionsLegalesPage() {
         <nav>
           <Link href="/">{t.navHome}</Link>
           <Link href="/services">{t.navServices}</Link>
+          <Link href="/jobs">{language === "FR" ? "Emploi" : language === "EN" ? "Jobs" : language === "DE" ? "Karriere" : "Aarbecht"}</Link>
           <Link href="/devis">{t.navQuote}</Link>
           <Link href="/contact">{t.navContact}</Link>
         </nav>
