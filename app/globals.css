@@ -2500,3 +2500,62 @@ footer a:hover {
     min-height: 104px;
   }
 }
+
+
+/* SEO LANDING PAGE — CONVOYAGE AUTOMOBILE LUXEMBOURG */
+.seo-landing-page { background: var(--background); color: var(--foreground); }
+.seo-hero {
+  min-height: 570px; display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(260px, .85fr);
+  align-items: center; gap: 48px; padding: clamp(70px, 9vw, 120px) clamp(22px, 8vw, 110px);
+  background: radial-gradient(ellipse at 82% 35%, rgba(201,164,106,.13), transparent 34%), linear-gradient(135deg,#0f1b2e,#14243b);
+}
+.seo-hero-content { max-width: 760px; }
+.seo-hero h1 { margin: 0 0 26px; font-size: clamp(2.8rem,5.6vw,5.6rem); line-height: 1.02; letter-spacing: -.055em; font-weight: 600; }
+.seo-lead { max-width: 690px; color: var(--muted); font-size: clamp(1.05rem,1.5vw,1.2rem); line-height: 1.85; }
+.seo-status { display: inline-flex; margin: 10px 0 26px; padding: 9px 14px; border: 1px solid rgba(201,164,106,.5); border-radius: 999px; color: var(--gold-light); font-size: .85rem; }
+.seo-hero-mark { min-height: 280px; display:flex; flex-direction:column; justify-content:center; align-items:center; border:1px solid var(--border); border-radius:24px; background:linear-gradient(145deg,rgba(255,255,255,.055),rgba(255,255,255,.01)); box-shadow:0 30px 90px rgba(0,0,0,.18); }
+.seo-hero-mark span { color:var(--gold); font-size:clamp(5rem,10vw,9rem); font-weight:800; letter-spacing:-.12em; line-height:1; }
+.seo-hero-mark strong { margin-top:12px; font-size:1.5rem; letter-spacing:.12em; }
+.seo-hero-mark small { margin-top:14px; padding:0 15px; color:var(--muted); font-size:.65rem; letter-spacing:.16em; text-align:center; }
+.seo-section { padding:clamp(64px,8vw,104px) clamp(22px,8vw,110px); }
+.seo-intro-section,.seo-area { display:grid; grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr); gap:70px; align-items:start; }
+.seo-section-heading { max-width:780px; }
+.seo-section-heading h2,.seo-area h2,.seo-final-cta h2 { margin:0; font-size:clamp(2rem,4vw,3.8rem); line-height:1.1; letter-spacing:-.045em; font-weight:550; }
+.seo-section-heading > p:not(.eyebrow) { color:var(--muted); line-height:1.8; }
+.seo-copy { color:var(--muted); font-size:1.02rem; line-height:1.95; }
+.seo-copy p { margin:0 0 18px; }
+.seo-audience { background:linear-gradient(180deg,rgba(255,255,255,.018),rgba(255,255,255,.035)); }
+.seo-audience .seo-section-heading { margin-bottom:44px; }
+.seo-feature-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:18px; }
+.seo-feature-card { min-height:230px; padding:30px; border:1px solid var(--border-soft); border-radius:18px; background:var(--card); }
+.seo-feature-index { color:var(--gold); font-size:.8rem; font-weight:800; letter-spacing:.14em; }
+.seo-feature-card h3 { margin:26px 0 12px; font-size:1.3rem; }
+.seo-feature-card p { margin:0; color:var(--muted); line-height:1.8; }
+.seo-steps { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px; margin:44px 0 0; padding:0; list-style:none; }
+.seo-steps li { display:flex; gap:20px; padding:26px; border:1px solid var(--border-soft); border-radius:16px; background:var(--card); }
+.seo-steps li > span { color:var(--gold); font-weight:800; letter-spacing:.1em; }
+.seo-steps h3 { margin:0 0 8px; font-size:1.15rem; }
+.seo-steps p { margin:0; color:var(--muted); line-height:1.75; }
+.seo-area { background:rgba(255,255,255,.025); }
+.seo-question-list { display:grid; gap:10px; margin-top:38px; }
+.seo-question-list details { padding:0; border:1px solid var(--border-soft); border-radius:12px; background:var(--card); }
+.seo-question-list summary { padding:20px 24px; cursor:pointer; color:var(--foreground); font-weight:650; }
+.seo-question-list details p { margin:0; padding:0 24px 22px; color:var(--muted); line-height:1.85; }
+.seo-more-faq { margin-top:22px; color:var(--gold-light); font-weight:700; }
+.seo-final-cta { padding:clamp(64px,8vw,100px) 24px; text-align:center; background:radial-gradient(ellipse at 50% 0%,rgba(201,164,106,.12),transparent 55%),var(--card); }
+.seo-final-cta h2 { max-width:850px; margin:0 auto 18px; }
+.seo-final-cta > p:not(.eyebrow) { max-width:680px; margin:0 auto 28px; color:var(--muted); line-height:1.8; }
+.seo-footer { display:flex; flex-wrap:wrap; justify-content:space-between; gap:30px; padding:48px clamp(22px,8vw,110px); border-top:1px solid var(--border); }
+.seo-footer p { color:var(--muted); }
+.seo-footer .footer-links { display:flex; flex-wrap:wrap; gap:18px; align-items:center; }
+.seo-footer .footer-links a:hover,.seo-more-faq a:hover { color:var(--gold-light); }
+.seo-footer .footer-rights { width:100%; margin:0; font-size:.8rem; }
+@media(max-width:800px) {
+  .seo-hero { grid-template-columns:1fr; min-height:auto; }
+  .seo-hero-mark { min-height:210px; }
+  .seo-intro-section,.seo-area { grid-template-columns:1fr; gap:26px; }
+  .seo-feature-grid { grid-template-columns:1fr; }
+  .seo-feature-card { min-height:auto; }
+  .seo-steps { grid-template-columns:1fr; }
+  .seo-footer { flex-direction:column; }
+}
