@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import type { ReactNode } from "react";
 
 export const metadata: Metadata = {
   title: "FAQ – Convoyage automobile au Luxembourg",
@@ -15,3 +16,7 @@ export const metadata: Metadata = {
     type: "website"
   }
 };
+
+export default function FaqLayout({ children }: { children: ReactNode }) {
+  return children;
+}
