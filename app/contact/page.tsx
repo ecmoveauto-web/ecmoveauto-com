@@ -28,7 +28,7 @@ const translations = {
     phoneLabel: "Téléphone",
     emailLabel: "E-mail",
     addressLabel: "Siège social",
-    phone: "06 32 15 52 35",
+    phone: "+352 691 398 401",
     email: "ecmoveauto@gmail.com",
     address: "59 rue de Ponthieu, Bureau 326, 75008 Paris",
     quote: "Demander un devis",
@@ -55,9 +55,9 @@ const translations = {
     phoneLabel: "Phone",
     emailLabel: "Email",
     addressLabel: "Registered office",
-    phone: "06 32 15 52 35",
+    phone: "+352 691 398 401",
     email: "ecmoveauto@gmail.com",
-    address: "59 rue de Ponthieu, Bureau 326, 75008 Paris, France",
+    address: "10A, rue du Puits, L-2355 Luxembourg, Luxembourg",
     quote: "Request a quote",
     hoursTitle: "Availability",
     hours:
@@ -82,9 +82,9 @@ const translations = {
     phoneLabel: "Telefon",
     emailLabel: "E-Mail",
     addressLabel: "Firmensitz",
-    phone: "06 32 15 52 35",
+    phone: "+352 691 398 401",
     email: "ecmoveauto@gmail.com",
-    address: "59 rue de Ponthieu, Bureau 326, 75008 Paris, Frankreich",
+    address: "10A, rue du Puits, L-2355 Luxembourg, Luxemburg",
     quote: "Angebot anfordern",
     hoursTitle: "Verfügbarkeit",
     hours:
@@ -109,9 +109,9 @@ const translations = {
     phoneLabel: "Telefon",
     emailLabel: "E-Mail",
     addressLabel: "Sëtz vun der Gesellschaft",
-    phone: "06 32 15 52 35",
+    phone: "+352 691 398 401",
     email: "ecmoveauto@gmail.com",
-    address: "59 rue de Ponthieu, Bureau 326, 75008 Paris, Frankräich",
+    address: "10A, rue du Puits, L-2355 Luxembourg, Lëtzebuerg",
     quote: "En Devis ufroen",
     hoursTitle: "Disponibilitéit",
     hours:
@@ -211,7 +211,7 @@ export default function ContactPage() {
         <div className="contact-card">
           <span>01</span>
           <h2>{t.phoneLabel}</h2>
-          <a href="tel:+33632155235">{t.phone}</a>
+          <a href="tel:+352691398401">{t.phone}</a>
         </div>
 
         <div className="contact-card">
