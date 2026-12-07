@@ -14,16 +14,27 @@ type LandingProps = {
   questions: { question: string; answer: string }[];
 };
 
+const buildFaqSchema = (questions: LandingProps["questions"]) => ({
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: questions.map((item) => ({
+    "@type": "Question",
+    name: item.question,
+    acceptedAnswer: { "@type": "Answer", text: item.answer }
+  }))
+});
+
 export default function ServiceLandingPage(props: LandingProps) {
   return (
     <main className="seo-landing-page">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(buildFaqSchema(props.questions)) }} />
       <header className="header">
         <div className="logo"><Link href="/" aria-label="EC MOVE AUTO - Accueil">EC MOVE AUTO</Link></div>
         <nav aria-label="Navigation principale">
           <Link href="/">Accueil</Link><Link href="/services">Services</Link>
           <Link href="/jobs">Emploi</Link><Link href="/devis">Devis</Link><Link href="/contact">Contact</Link>
         </nav>
-        <div className="language-selector"><Link href="/faq">FR · EN · DE · LU</Link></div>
+        <div className="language-selector"><span>LU · FR</span></div>
       </header>
 
       <section className="seo-hero">
