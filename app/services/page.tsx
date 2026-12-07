@@ -234,6 +234,7 @@ export default function ServicesPage() {
         <nav>
           <Link href="/#accueil">{language === "FR" ? "Accueil" : language === "EN" ? "Home" : language === "DE" ? "Startseite" : "Accueil"}</Link>
           <Link href="/services">{t.eyebrow}</Link>
+          <Link href="/jobs">{language === "FR" ? "Emploi" : language === "EN" ? "Jobs" : language === "DE" ? "Karriere" : "Aarbecht"}</Link>
           <Link href="/#apropos">{language === "FR" ? "À propos" : language === "EN" ? "About us" : language === "DE" ? "Über uns" : "Iwwer eis"}</Link>
           <Link href="/#contact">{language === "FR" ? "Contact" : language === "EN" ? "Contact" : "Kontakt"}</Link>
         </nav>
