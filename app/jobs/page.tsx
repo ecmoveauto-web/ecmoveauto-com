@@ -58,7 +58,7 @@ export default function JobsPage() {
         <nav aria-label="Navigation principale">
           <Link href="/">Accueil</Link>
           <Link href="/services">Services</Link>
-          <Link href="/jobs" aria-current="page">Jobs</Link>
+          <Link href="/jobs" aria-current="page">Emploi</Link>
           <Link href="/contact">Contact</Link>
         </nav>
         <div className="language-selector">
