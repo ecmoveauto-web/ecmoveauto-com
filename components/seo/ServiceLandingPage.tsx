@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import FooterPhones from "@/components/FooterPhones";
 
@@ -29,7 +30,7 @@ export default function ServiceLandingPage(props: LandingProps) {
     <main className="seo-landing-page">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(buildFaqSchema(props.questions)) }} />
       <header className="header">
-        <div className="logo"><Link href="/" aria-label="EC MOVE AUTO - Accueil">EC MOVE AUTO</Link></div>
+        <div className="logo"><Link href="/" aria-label="EC MOVE AUTO - Accueil"><Image src="/images/logo/ecmoveauto-logo-officiel.png" alt="EC MOVE AUTO" width={260} height={130} priority /></Link></div>
         <nav aria-label="Navigation principale">
           <Link href="/">Accueil</Link><Link href="/services">Services</Link>
           <Link href="/jobs">Emploi</Link><Link href="/devis">Devis</Link><Link href="/contact">Contact</Link>
