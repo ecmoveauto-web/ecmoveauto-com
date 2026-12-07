@@ -5,7 +5,7 @@ export const metadata: Metadata = {
   title: "Livraison de voiture à domicile | EC MOVE AUTO Luxembourg",
   description: "Projet de livraison de véhicule à domicile au Luxembourg ou en France ? Présentez votre besoin à EC MOVE AUTO pour une étude personnalisée.",
   alternates: { canonical: "https://www.ecmoveauto.com/prestations/livraison-voiture-domicile" },
-  openGraph: { title: "Livraison de voiture à domicile | EC MOVE AUTO", description: "Présentez votre projet de livraison de véhicule à domicile pour une étude personnalisée.", url: "https://www.ecmoveauto.com/prestations/livraison-voiture-domicile", type: "article" }
+  openGraph: { title: "Livraison de voiture à domicile", description: "Présentez votre projet de livraison de véhicule à domicile pour une étude personnalisée.", url: "https://www.ecmoveauto.com/prestations/livraison-voiture-domicile", type: "article" }
 };
 
 export default function LivraisonVoitureDomicilePage() {
