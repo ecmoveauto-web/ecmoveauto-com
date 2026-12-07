@@ -380,7 +380,7 @@ const translations = {
         content: (
           <>
             Verantwortlicher für die Veröffentlichung ist{" "}
-            <strong>Eric Cloup</strong>, Präsident von EC MOVE AUTO.
+            <strong>Eric Cloup</strong>, Geschäftsführer von EC MOVE AUTO.
           </>
         ),
       },
@@ -535,7 +535,7 @@ const translations = {
         content: (
           <>
             Responsabel fir d'Publikatioun ass <strong>Eric Cloup</strong>,
-            President vun EC MOVE AUTO.
+            Gérant vun EC MOVE AUTO.
           </>
         ),
       },
