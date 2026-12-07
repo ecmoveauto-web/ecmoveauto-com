@@ -12,11 +12,12 @@ export default function JobsPage() {
 
   async function handleSubmit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
+    const form = event.currentTarget;
     setSending(true);
     setError("");
 
     try {
-      const formData = new FormData(event.currentTarget);
+      const formData = new FormData(form);
       const response = await fetch("/api/candidature", {
         method: "POST",
         body: formData,
@@ -27,7 +28,7 @@ export default function JobsPage() {
         throw new Error(result.error || "Impossible d'envoyer votre candidature.");
       }
 
-      event.currentTarget.reset();
+      form.reset();
       setSent(true);
     } catch (err) {
       setError(
