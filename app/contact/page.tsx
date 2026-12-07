@@ -19,6 +19,7 @@ const translations = {
   FR: {
     home: "Accueil",
     services: "Services",
+    jobs: "Jobs",
     about: "À propos",
     contact: "Contact",
     eyebrow: "CONTACT",
@@ -147,6 +148,7 @@ export default function ContactPage() {
         <nav>
           <Link href="/">{t.home}</Link>
           <Link href="/services">{t.services}</Link>
+          <Link href="/jobs">{t.jobs}</Link>
           <Link href="/#apropos">{t.about}</Link>
           <Link href="/contact">{t.contact}</Link>
         </nav>
@@ -256,6 +258,7 @@ export default function ContactPage() {
           <Link href="/confidentialite">Confidentialité</Link>
           <Link href="/cgv">CGV</Link>
           <Link href="/faq">FAQ</Link>
+          <Link href="/jobs">Jobs / Candidature</Link>
         </div>
 
         <p className="footer-rights">
