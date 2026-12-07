@@ -229,7 +229,7 @@ const translations = {
         title: "3. Publication director",
         content: (
           <>
-            The publication director is <strong>Eric Cloup</strong>, President
+            The publication director is <strong>Eric Cloup</strong>, Managing director
             of EC MOVE AUTO.
           </>
         ),
