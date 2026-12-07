@@ -2159,3 +2159,11 @@ footer a:hover {
 .service-landing-cta h2 { max-width: 750px; margin: 0 0 14px; font-size: clamp(2rem, 4vw, 3.8rem); line-height: 1.05; }
 .service-brand-mark { display: inline-flex; align-items: center; justify-content: center; width: 76px; height: 58px; border: 1px solid var(--gold); border-radius: 12px; color: var(--gold); font-size: 1.5rem; font-weight: 900; letter-spacing: -.1em; }
 @media (max-width: 760px) { .service-landing .header { display: flex; flex-wrap: wrap; justify-content: space-between; } .service-landing .header nav { order: 3; width: 100%; justify-content: flex-start; flex-wrap: wrap; } .service-landing-section { grid-template-columns: 1fr; gap: 8px; } .service-landing-cta { align-items: flex-start; flex-direction: column; } }
+
+.seo-service-links { padding: 70px clamp(20px, 8vw, 110px); background: var(--card); }
+.seo-service-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px; }
+.seo-service-grid a { display:flex; flex-direction:column; justify-content:space-between; gap:22px; min-height:150px; padding:26px; border:1px solid var(--border); border-radius:18px; background:rgba(255,255,255,.025); transition:border-color .2s,transform .2s; }
+.seo-service-grid a:hover { border-color:var(--gold); transform:translateY(-3px); }
+.seo-service-grid strong { font-size:1.15rem; line-height:1.35; }
+.seo-service-grid span { color:var(--gold); font-size:.9rem; font-weight:700; }
+@media(max-width:700px){.seo-service-grid{grid-template-columns:1fr;}}
