@@ -83,6 +83,7 @@ export default function ConvoyageAutomobileLuxembourgPage() {
         <nav aria-label="Navigation principale">
           <Link href="/">Accueil</Link>
           <Link href="/services">Services</Link>
+          <Link href="/jobs">Emploi</Link>
           <Link href="/devis">Devis</Link>
           <Link href="/contact">Contact</Link>
         </nav>
