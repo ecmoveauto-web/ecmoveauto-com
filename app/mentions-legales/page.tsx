@@ -81,14 +81,15 @@ const translations = {
         title: "4. Hébergement",
         content: (
           <>
-            Le site est destiné à être hébergé par un prestataire
-            d'hébergement professionnel.
-            <p className="legal-warning">
-              <strong>À compléter avant la mise en production :</strong>
-              <br />
-              le nom, la raison sociale, l'adresse et les coordonnées de
-              l'hébergeur devront être indiqués ici.
-            </p>
+            Le site est hébergé par <strong>Vercel Inc.</strong>
+            <br />
+            Adresse : 440 N Barranca Avenue #4133, Covina, CA 91723,
+            États-Unis.
+            <br />
+            Contact :{" "}
+            <a href="https://vercel.com/contact" target="_blank" rel="noopener noreferrer">
+              vercel.com/contact
+            </a>.
           </>
         ),
       },
@@ -238,14 +239,15 @@ const translations = {
         title: "4. Hosting",
         content: (
           <>
-            The website is intended to be hosted by a professional hosting
-            provider.
-            <p className="legal-warning">
-              <strong>To be completed before production:</strong>
-              <br />
-              the host's name, legal name, address and contact details must be
-              added here.
-            </p>
+            The website is hosted by <strong>Vercel Inc.</strong>
+            <br />
+            Address: 440 N Barranca Avenue #4133, Covina, CA 91723,
+            United States.
+            <br />
+            Contact:{" "}
+            <a href="https://vercel.com/contact" target="_blank" rel="noopener noreferrer">
+              vercel.com/contact
+            </a>.
           </>
         ),
       },
@@ -388,14 +390,15 @@ const translations = {
         title: "4. Hosting",
         content: (
           <>
-            Die Website soll bei einem professionellen Hosting-Anbieter
-            gehostet werden.
-            <p className="legal-warning">
-              <strong>Vor der Veröffentlichung zu ergänzen:</strong>
-              <br />
-              Name, Firmenbezeichnung, Anschrift und Kontaktdaten des
-              Hosting-Anbieters müssen hier angegeben werden.
-            </p>
+            Die Website wird von <strong>Vercel Inc.</strong> gehostet.
+            <br />
+            Anschrift: 440 N Barranca Avenue #4133, Covina, CA 91723,
+            Vereinigte Staaten.
+            <br />
+            Kontakt:{" "}
+            <a href="https://vercel.com/contact" target="_blank" rel="noopener noreferrer">
+              vercel.com/contact
+            </a>.
           </>
         ),
       },
@@ -543,14 +546,15 @@ const translations = {
         title: "4. Hosting",
         content: (
           <>
-            D'Websäit soll bei engem professionelle Hosting-Provider gehost
-            ginn.
-            <p className="legal-warning">
-              <strong>Virun der Verëffentlechung ze ergänzen:</strong>
-              <br />
-              Numm, Firmenbezeechnung, Adress a Kontaktdonnéeë vum
-              Hosting-Provider mussen hei uginn ginn.
-            </p>
+            D'Websäit gëtt vun <strong>Vercel Inc.</strong> gehost.
+            <br />
+            Adress: 440 N Barranca Avenue #4133, Covina, CA 91723,
+            Vereenegt Staaten.
+            <br />
+            Kontakt:{" "}
+            <a href="https://vercel.com/contact" target="_blank" rel="noopener noreferrer">
+              vercel.com/contact
+            </a>.
           </>
         ),
       },
