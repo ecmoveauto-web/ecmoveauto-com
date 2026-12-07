@@ -20,7 +20,6 @@ const translations = {
     home: "Accueil",
     services: "Services",
     jobs: "Jobs",
-    jobs: "Jobs",
     about: "À propos",
     contact: "Contact",
     eyebrow: "CONTACT",
