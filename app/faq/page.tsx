@@ -220,7 +220,7 @@ export default function FaqPage() {
   const faqSchema = {"@context":"https://schema.org","@type":"FAQPage",mainEntity:t.groups.flatMap((group)=>group.items.map((item)=>({"@type":"Question",name:item.question,acceptedAnswer:{"@type":"Answer",text:item.answer}})))};
 
   return (
-    <main className="legal-page">
+    <main className="faq-page">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
       <header className="header">
         <div className="logo">
@@ -240,10 +240,10 @@ export default function FaqPage() {
           </select>
         </div>
       </header>
-      <section className="legal-content">
+      <section className="faq-content">
         <p className="eyebrow">{t.eyebrow}</p>
         <h1>{t.title}</h1>
-        <p className="legal-intro">{t.intro}</p>
+        <p className="faq-intro">{t.intro}</p>
         <FaqList groups={t.groups} />
         <div className="legal-navigation">
           <Link href="/" className="button button-secondary">{t.back}</Link>
