@@ -23,11 +23,11 @@ const content: Record<Language, {
   FR: {
     home: "Accueil", services: "Services", quote: "Devis", contact: "Contact",
     eyebrow: "AIDE", title: "Foire aux questions",
-    intro: "Vous souhaitez faire déplacer un véhicule ? Retrouvez les réponses aux questions les plus fréquentes sur le convoyage automobile, l'organisation d'une mission et les demandes de devis auprès d'EC MOVE AUTO.",
+    intro: "EC MOVE AUTO prépare son activité de convoyage automobile. Vous pouvez dès à présent nous transmettre une demande de devis ou proposer une date ; toute mission ne pourra être confirmée qu'après validation des garanties d'assurance et des conditions opérationnelles.",
     groups: [
       { title: "Comprendre le convoyage automobile", items: [
         { question: "Qu'est-ce que le convoyage automobile ?", answer: "Le convoyage consiste à déplacer un véhicule d'un lieu de départ vers une destination convenue en le conduisant. Un convoyeur prend en charge le véhicule et effectue le trajet par la route." },
-        { question: "Quelle différence entre convoyage et transport sur plateau ?", answer: "Dans le cadre du convoyage par conduite, le véhicule est conduit directement. Le transport sur plateau est une prestation différente : il nécessite un véhicule porte-voitures ou un ensemble adapté. Cette solution n'est pas présentée ici comme une prestation actuellement disponible." },
+        { question: "Quelle différence entre convoyage et transport sur plateau ?", answer: "Dans le cadre du convoyage par conduite, le véhicule est conduit directement. Le transport sur plateau est une prestation différente : il nécessite un véhicule porte-voitures ou un ensemble adapté. Le convoyage par conduite constitue l'activité prévue au démarrage. Le transport sur plateau est envisagé dans un second temps et ne fait pas partie des prestations actuellement proposées." },
         { question: "À qui s'adressent les services d'EC MOVE AUTO ?", answer: "Les demandes peuvent émaner de particuliers comme de professionnels : garages, concessionnaires, entreprises ou autres acteurs ayant besoin de déplacer un véhicule." },
         { question: "Quels types de véhicules peuvent être convoyés ?", answer: "Indiquez la marque, le modèle, le type de motorisation et toute particularité du véhicule dans votre demande. La faisabilité est étudiée au cas par cas, notamment selon son état, son fonctionnement, ses dimensions et les conditions de la mission." },
       ]},
@@ -41,7 +41,7 @@ const content: Record<Language, {
         { question: "Quelles informations dois-je fournir ?", answer: "Pour étudier correctement la mission, indiquez au minimum les adresses ou villes de départ et d'arrivée, la marque et le modèle du véhicule, son état de fonctionnement, la date souhaitée ainsi que les contraintes d'accès ou d'horaires." },
         { question: "Quels documents et éléments doivent être remis ?", answer: "Les documents du véhicule, les clés et les informations nécessaires à sa prise en charge doivent être disponibles au moment convenu. Les éléments exacts à fournir sont confirmés lors de la préparation de la mission." },
         { question: "Comment se déroule la prise en charge et la restitution ?", answer: "Les modalités sont convenues avant le départ. Selon la mission, la prise en charge et la restitution peuvent être documentées par des photographies, un état des lieux et un relevé kilométrique, conformément aux conditions convenues." },
-        { question: "Puis-je demander une date ou un horaire précis ?", answer: "Vous pouvez indiquer votre date et vos contraintes horaires dans le formulaire. Le créneau demandé doit être confirmé dans le devis ou l'ordre de mission ; il ne constitue pas une réservation tant qu'il n'a pas été accepté." },
+        { question: "Puis-je demander une date ou un horaire précis ?", answer: "Vous pouvez soit demander un devis, soit proposer une date et un horaire dans votre demande. Le formulaire actuel permet de transmettre une date souhaitée, mais ne réserve pas automatiquement un créneau : celui-ci doit être confirmé par EC MOVE AUTO. Aucune mission ne sera acceptée avant la validation des garanties d'assurance nécessaires." },
         { question: "Que se passe-t-il si un imprévu retarde la mission ?", answer: "Les délais dépendent de l'itinéraire, des conditions de circulation et des informations disponibles au moment de la commande. En cas d'événement susceptible d'affecter la mission, EC MOVE AUTO informe le client dans la mesure du possible." },
       ]},
       { title: "Tarifs, devis et paiement", items: [
@@ -52,7 +52,7 @@ const content: Record<Language, {
       ]},
       { title: "Sécurité, responsabilité et garanties", items: [
         { question: "Un état du véhicule est-il réalisé avant et après le convoyage ?", answer: "La prise en charge et la restitution peuvent être documentées par des photographies, des observations sur l'état du véhicule et un relevé kilométrique. Les modalités sont définies pour chaque mission." },
-        { question: "Mon véhicule est-il assuré pendant le convoyage ?", answer: "Les garanties applicables à la mission doivent être confirmées par écrit avant toute acceptation. Une simple responsabilité civile professionnelle ne signifie pas automatiquement que les dommages au véhicule confié sont couverts. N'hésitez pas à demander les conditions précises de couverture avant de confier votre véhicule." },
+        { question: "Mon véhicule est-il assuré pendant le convoyage ?", answer: "Le dossier d'assurance professionnelle est actuellement en cours de finalisation. En conséquence, aucune mission ne sera confirmée ni exécutée avant que les garanties adaptées à l'activité et au véhicule confié aient été validées. Une simple responsabilité civile professionnelle ne signifie pas automatiquement que les dommages au véhicule confié sont couverts. Les conditions de couverture seront précisées avant toute prise en charge." },
         { question: "Que dois-je faire si je constate un dommage à la restitution ?", answer: "Signalez immédiatement toute réserve au moment de la restitution et demandez qu'elle soit consignée avec les éléments utiles, notamment des photographies et les observations contradictoires. Les démarches ultérieures dépendront des conditions de la mission et des garanties applicables." },
         { question: "Les effets personnels peuvent-ils rester dans le véhicule ?", answer: "Il est préférable de retirer les effets personnels et objets de valeur avant la prise en charge. Signalez au préalable tout élément qui devrait exceptionnellement rester dans le véhicule ; son acceptation doit être confirmée." },
       ]},
@@ -75,12 +75,12 @@ const content: Record<Language, {
     groups: [
       { title: "Understanding vehicle convoying", items: [
         { question: "What is vehicle convoying?", answer: "Vehicle convoying means moving a vehicle from an agreed collection point to a destination by driving it on the road." },
-        { question: "What is the difference between convoying and transport on a trailer?", answer: "With driving convoying, the vehicle is driven directly. Transport on a car carrier or trailer is a different service and is not presented here as currently available." },
+        { question: "What is the difference between convoying and transport on a trailer?", answer: "Driving convoying is the service planned for the initial launch. Transport on a car carrier or trailer is being considered for a later stage and is not currently offered." },
         { question: "Who can use EC MOVE AUTO services?", answer: "Requests may come from private customers and professionals, including garages, dealerships and businesses." },
         { question: "Which vehicles can be driven?", answer: "Please provide the make, model, engine type and any relevant details. Feasibility is assessed individually based on the vehicle's condition, operability and mission requirements." },
       ]},
       { title: "Service areas and destinations", items: [
-        { question: "Where does EC MOVE AUTO operate?", answer: "The website presents services focused on Luxembourg, France and journeys in Europe. Each route must be reviewed and confirmed before a mission is accepted." },
+        { question: "Where does EC MOVE AUTO operate?", answer: "EC MOVE AUTO is preparing its vehicle convoying activity, with a focus on Luxembourg, France and European routes. Each route will need to be reviewed before a mission can be accepted." },
         { question: "Can I request a cross-border journey?", answer: "You may submit a request with collection and delivery points in different countries. Feasibility depends on the destination, applicable rules, required documents and availability." },
         { question: "Do you provide transfers between company sites?", answer: "Inter-site transfers are among the needs EC MOVE AUTO aims to support, such as movements between dealerships, garages or company locations. Please describe locations, volume and frequency." },
       ]},
@@ -89,7 +89,7 @@ const content: Record<Language, {
         { question: "What information should I provide?", answer: "Please provide the collection and delivery towns or addresses, vehicle make and model, operating condition, preferred date, and any access or timing constraints." },
         { question: "Which documents and items are required?", answer: "Vehicle documents, keys and information needed for handover should be available at the agreed time. The exact requirements will be confirmed when the mission is prepared." },
         { question: "How do collection and handover work?", answer: "The arrangements are agreed before departure. Depending on the mission, handover may be documented with photographs, a condition report and mileage readings." },
-        { question: "Can I request a specific date or time?", answer: "You may state your preferred date and timing constraints in the form. The requested slot must be confirmed in the accepted quotation or mission order." },
+        { question: "Can I request a specific date or time?", answer: "You may request a quotation or suggest a preferred date and time. The current form collects a preferred date but does not automatically reserve a slot; EC MOVE AUTO must confirm it. No mission will be accepted until the required insurance cover has been validated." },
         { question: "What happens if an unexpected event causes a delay?", answer: "Timing depends on the route, traffic and information available when the order is placed. EC MOVE AUTO will inform the customer as far as possible of events likely to affect the mission." },
       ]},
       { title: "Pricing, quotations and payment", items: [
@@ -100,7 +100,7 @@ const content: Record<Language, {
       ]},
       { title: "Safety, liability and cover", items: [
         { question: "Is the vehicle condition recorded?", answer: "Collection and handover may be documented with photographs, condition observations and mileage readings. Arrangements are set for each mission." },
-        { question: "Is my vehicle insured during convoying?", answer: "The cover applicable to a mission must be confirmed in writing before acceptance. Professional liability insurance alone does not automatically mean that damage to a vehicle in custody is covered. Please request the specific cover terms before handing over your vehicle." },
+        { question: "Is my vehicle insured during convoying?", answer: "EC MOVE AUTO's professional insurance arrangements are currently being finalised. No mission will be confirmed or carried out until suitable cover for the activity and the vehicle entrusted has been validated. Professional liability insurance alone does not automatically mean that damage to a vehicle in custody is covered. The applicable cover will be specified before any vehicle is accepted." },
         { question: "What should I do if I notice damage at handover?", answer: "Raise the issue immediately at handover and ask for it to be recorded with relevant evidence, such as photographs and observations. Further steps depend on the mission terms and applicable cover." },
         { question: "Can personal belongings be left in the vehicle?", answer: "We recommend removing personal belongings and valuables before collection. Any item that must exceptionally remain should be disclosed in advance and expressly agreed." },
       ]},
@@ -123,7 +123,7 @@ const content: Record<Language, {
     groups: [
       { title: "Fahrzeugüberführung verstehen", items: [
         { question: "Was bedeutet Fahrzeugüberführung?", answer: "Bei einer Fahrzeugüberführung wird ein Fahrzeug von einem vereinbarten Abholort zum Zielort gefahren." },
-        { question: "Was ist der Unterschied zwischen Überführung und Transport auf einem Anhänger?", answer: "Bei der Überführung durch Fahren wird das Fahrzeug direkt gefahren. Der Transport auf einem Autotransporter oder Anhänger ist eine andere Leistung und wird hier nicht als derzeit verfügbares Angebot dargestellt." },
+        { question: "Was ist der Unterschied zwischen Überführung und Transport auf einem Anhänger?", answer: "Bei der Überführung durch Fahren wird das Fahrzeug direkt gefahren. Die Fahrzeugüberführung durch Fahren ist als anfängliche Dienstleistung vorgesehen. Der Transport auf einem Autotransporter oder Anhänger wird für eine spätere Phase geprüft und derzeit nicht angeboten." },
         { question: "Wer kann die Dienstleistungen von EC MOVE AUTO nutzen?", answer: "Anfragen können von Privatkunden und Unternehmen kommen, insbesondere von Werkstätten, Autohäusern und anderen Betrieben." },
         { question: "Welche Fahrzeuge können überführt werden?", answer: "Bitte nennen Sie Marke, Modell, Antriebsart und Besonderheiten. Die Durchführbarkeit wird je nach Zustand, Fahrbereitschaft und Auftragsbedingungen geprüft." },
       ]},
@@ -137,7 +137,7 @@ const content: Record<Language, {
         { question: "Welche Angaben werden benötigt?", answer: "Bitte nennen Sie Abhol- und Zielort, Marke und Modell, Fahrbereitschaft, Wunschtermin sowie besondere Zufahrts- oder Zeitbedingungen." },
         { question: "Welche Unterlagen und Gegenstände müssen bereitliegen?", answer: "Fahrzeugunterlagen, Schlüssel und die für die Übergabe erforderlichen Informationen sollten zum vereinbarten Zeitpunkt verfügbar sein. Die genauen Anforderungen werden bei der Auftragsvorbereitung bestätigt." },
         { question: "Wie erfolgen Abholung und Übergabe?", answer: "Die Abläufe werden vor Fahrtbeginn vereinbart. Je nach Auftrag können Fotos, Zustandsprotokoll und Kilometerstand dokumentiert werden." },
-        { question: "Kann ich einen bestimmten Termin oder eine Uhrzeit wünschen?", answer: "Sie können Ihren Wunschtermin und zeitliche Einschränkungen im Formular angeben. Der Termin gilt erst nach Bestätigung im angenommenen Angebot oder Auftrag." },
+        { question: "Kann ich einen bestimmten Termin oder eine Uhrzeit wünschen?", answer: "Sie können ein Angebot anfragen oder einen Wunschtermin angeben. Das aktuelle Formular erfasst einen Wunschtermin, reserviert aber keinen Termin automatisch. EC MOVE AUTO muss diesen bestätigen. Aufträge werden erst angenommen, wenn der erforderliche Versicherungsschutz bestätigt wurde." },
         { question: "Was passiert bei einer unvorhergesehenen Verzögerung?", answer: "Die Dauer hängt von Strecke, Verkehr und den bei Auftragserteilung verfügbaren Informationen ab. EC MOVE AUTO informiert den Kunden soweit möglich über Ereignisse, die den Auftrag beeinflussen." },
       ]},
       { title: "Preise, Angebote und Zahlung", items: [
@@ -148,7 +148,7 @@ const content: Record<Language, {
       ]},
       { title: "Sicherheit, Haftung und Versicherung", items: [
         { question: "Wird der Fahrzeugzustand dokumentiert?", answer: "Abholung und Übergabe können durch Fotos, Zustandsangaben und Kilometerstand dokumentiert werden. Die Einzelheiten werden je Auftrag vereinbart." },
-        { question: "Ist mein Fahrzeug während der Überführung versichert?", answer: "Der für einen Auftrag geltende Versicherungsschutz muss vor Annahme schriftlich bestätigt werden. Eine allgemeine Berufshaftpflicht bedeutet nicht automatisch, dass Schäden am überlassenen Fahrzeug gedeckt sind. Bitte lassen Sie sich die konkreten Bedingungen vor Übergabe bestätigen." },
+        { question: "Ist mein Fahrzeug während der Überführung versichert?", answer: "Die berufliche Versicherung von EC MOVE AUTO befindet sich derzeit in der abschließenden Klärung. Es wird kein Auftrag bestätigt oder ausgeführt, bevor ein geeigneter Schutz für die Tätigkeit und das anvertraute Fahrzeug bestätigt wurde. Eine allgemeine Berufshaftpflicht deckt nicht automatisch Schäden am überlassenen Fahrzeug. Der konkrete Versicherungsschutz wird vor jeder Fahrzeugübernahme festgelegt." },
         { question: "Was soll ich tun, wenn ich bei der Übergabe einen Schaden feststelle?", answer: "Melden Sie den Schaden sofort bei der Übergabe und lassen Sie ihn mit geeigneten Nachweisen, etwa Fotos und Zustandsangaben, dokumentieren. Das weitere Vorgehen richtet sich nach den Auftragsbedingungen und dem geltenden Versicherungsschutz." },
         { question: "Dürfen persönliche Gegenstände im Fahrzeug bleiben?", answer: "Wir empfehlen, persönliche Gegenstände und Wertsachen vor der Abholung zu entfernen. Gegenstände, die ausnahmsweise im Fahrzeug bleiben müssen, sind vorher anzugeben und ausdrücklich zu vereinbaren." },
       ]},
@@ -171,12 +171,12 @@ const content: Record<Language, {
     groups: [
       { title: "Autoconvoyage verstoen", items: [
         { question: "Wat ass Autoconvoyage?", answer: "Beim Autoconvoyage gëtt e Gefier vun engem ofgemaachten Ausgangspunkt bis bei d'Destinatioun gefuer." },
-        { question: "Wat ass den Ënnerscheed tëscht Autoconvoyage an Transport op engem Unhänger?", answer: "Beim Convoyage gëtt de Gefier selwer gefuer. Den Transport op engem Autotransporter oder Unhänger ass eng aner Leeschtung a gëtt hei net als aktuell verfügbar ugebueden." },
+        { question: "Wat ass den Ënnerscheed tëscht Autoconvoyage an Transport op engem Unhänger?", answer: "Beim Convoyage gëtt de Gefier selwer gefuer. Den Autoconvoyage duerch Fuere ass als éischt Leeschtung geplangt. Den Transport op engem Plateau oder Unhänger gëtt fir eng spéider Etapp iwwerpréift a gëtt aktuell net ugebueden." },
         { question: "Wien kann d'Déngschter vun EC MOVE AUTO notzen?", answer: "Ufroë kënne vu Privatleit a Professioneller kommen, dorënner Garagen, Autoshändler a Betriber." },
         { question: "Wéi eng Gefierer kënnen iwwergefouert ginn?", answer: "Gitt w.e.g. Mark, Modell, Motoriséierung a Besonneschkeeten un. D'Méiglechkeet gëtt jee no Zoustand, Fuerbereetschaft an Ufuerderunge gepréift." },
       ]},
       { title: "Asazgebidder an Destinatiounen", items: [
-        { question: "A wéi enge Regioune schafft EC MOVE AUTO?", answer: "D'Websäit beschreift Servicer mat Schwéierpunkt op Lëtzebuerg, Frankräich an Europa. All Streck muss virun der Akzeptanz gepréift a confirméiert ginn." },
+        { question: "A wéi enge Regioune schafft EC MOVE AUTO?", answer: "EC MOVE AUTO bereet den Autoconvoyage vir, mat Schwéierpunkt op Lëtzebuerg, Frankräich an Europa. All Streck muss virun enger méiglecher Akzeptanz gepréift ginn." },
         { question: "Kann ech eng grenziwwerschreidend Iwwerféierung ufroen?", answer: "Dir kënnt eng Ufro mat Ausgangs- an Destinatiounsplaz a verschiddene Länner schécken. D'Méiglechkeet hänkt vun der Destinatioun, de Regelen, den Dokumenter an der Disponibilitéit of." },
         { question: "Sinn Transferten tëscht verschiddene Betribsstanduerter méiglech?", answer: "Transferten tëscht Standuerter gehéieren zu de Besoinen, déi EC MOVE AUTO ënnerstëtze wëllt, zum Beispill tëscht Autoshändler, Garagen oder Betribssitten. Gitt w.e.g. Plazen, Quantitéit a Frequenz un." },
       ]},
@@ -185,7 +185,7 @@ const content: Record<Language, {
         { question: "Wéi eng Informatioune soll ech uginn?", answer: "Gitt w.e.g. Ausgangs- an Destinatiounsplaz, Mark a Modell, Fuerbereetschaft, gewënschten Datum a speziell Zougangs- oder Zäitbedéngungen un." },
         { question: "Wéi eng Dokumenter an Elementer musse prett sinn?", answer: "D'Gefierdokumenter, d'Schlësselen an d'Informatioune fir d'Iwwergab solle beim ofgemaachten Zäitpunkt disponibel sinn. Déi genee Ufuerderunge ginn bei der Virbereedung confirméiert." },
         { question: "Wéi lafen d'Iwwerhuelung an d'Iwwergab of?", answer: "D'Prozedur gëtt virum Depart ofgemaach. Je no Missioun kënnen Fotoen, e Rapport iwwer den Zoustand an de Kilometerstand dokumentéiert ginn." },
-        { question: "Kann ech e bestëmmten Datum oder eng Auerzäit ufroen?", answer: "Dir kënnt Äre Wonschdatum an Är Zäitbedéngungen am Formulaire uginn. De Rendez-vous muss am akzeptéierten Devis oder Optrag confirméiert ginn." },
+        { question: "Kann ech e bestëmmten Datum oder eng Auerzäit ufroen?", answer: "Dir kënnt en Devis ufroen oder e gewënschten Datum an eng Auerzäit uginn. Den aktuelle Formulaire sammelt de Wonschdatum, reservéiert awer net automatesch e Rendez-vous. EC MOVE AUTO muss dësen confirméieren. Eng Missioun gëtt eréischt ugeholl, wann déi néideg Versécherungsgarantien validéiert sinn." },
         { question: "Wat geschitt bei enger onerwaarter Verspéidung?", answer: "D'Dauer hänkt vun der Streck, dem Verkéier an den Informatiounen beim Optrag of. EC MOVE AUTO informéiert de Client sou wäit wéi méiglech iwwer Evenementer, déi d'Missioun beaflossen." },
       ]},
       { title: "Präisser, Devis a Bezuelung", items: [
@@ -196,7 +196,7 @@ const content: Record<Language, {
       ]},
       { title: "Sécherheet, Responsabilitéit a Versécherung", items: [
         { question: "Gëtt den Zoustand vum Gefier dokumentéiert?", answer: "D'Iwwerhuelung an d'Iwwergab kënnen duerch Fotoen, Bemierkungen zum Zoustand an de Kilometerstand dokumentéiert ginn. D'Detailer ginn jee no Missioun ofgemaach." },
-        { question: "Ass mäi Gefier wärend dem Convoyage verséchert?", answer: "De Versécherungsschutz fir eng Missioun muss virun der Akzeptanz schrëftlech confirméiert ginn. Eng allgemeng berufflech Responsabilitéitsversécherung bedeit net automatesch, datt Schied um iwwerloossene Gefier ofgedeckt sinn. Frot w.e.g. déi genee Konditioune virun der Iwwergab no." },
+        { question: "Ass mäi Gefier wärend dem Convoyage verséchert?", answer: "D'berufflech Versécherung vun EC MOVE AUTO gëtt aktuell finaliséiert. Keng Missioun gëtt confirméiert oder duerchgefouert, ier eng passend Ofdeckung fir d'Aktivitéit an dat uvertraut Gefier validéiert ass. Eng allgemeng berufflech Responsabilitéitsversécherung deckt net automatesch Schied um iwwerloossene Gefier. Déi genee Garantien ginn virun all Iwwerhuelung festgeluecht." },
         { question: "Wat maachen ech, wann ech bei der Iwwergab e Schued feststellen?", answer: "Mellt de Schued direkt bei der Iwwergab a loosst en dokumentéieren, zum Beispill mat Fotoen a Bemierkungen zum Zoustand. Déi nächst Schrëtt hänke vun de Missiounskonditiounen an dem applicabele Schutz of." },
         { question: "Dierfe perséinlech Saachen am Gefier bleiwen?", answer: "Mir recommandéieren, perséinlech Saachen a Wäertgéigestänn virun der Iwwerhuelung erauszehuelen. Saachen, déi aussergewéinlech am Gefier musse bleiwen, mussen am Viraus uginn an ausdrécklech ofgemaach ginn." },
       ]},
