@@ -4,14 +4,14 @@ import Link from "next/link";
 import FooterPhones from "@/components/FooterPhones";
 
 export const metadata: Metadata = {
-  title: "Convoyage automobile au Luxembourg | EC MOVE AUTO",
+  title: "Convoyage automobile au Luxembourg",
   description:
     "EC MOVE AUTO prépare un service de convoyage automobile par conducteur au Luxembourg. Particuliers et professionnels : présentez votre trajet et demandez une étude personnalisée.",
   alternates: {
     canonical: "https://www.ecmoveauto.com/prestations/convoyage-automobile-luxembourg"
   },
   openGraph: {
-    title: "Convoyage automobile au Luxembourg | EC MOVE AUTO",
+    title: "Convoyage automobile au Luxembourg",
     description:
       "Un projet de déplacement de véhicule au Luxembourg ? Découvrez le convoyage par conducteur et transmettez votre demande à EC MOVE AUTO.",
     url: "https://www.ecmoveauto.com/prestations/convoyage-automobile-luxembourg",
