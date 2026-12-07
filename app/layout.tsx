@@ -54,7 +54,7 @@ export default function RootLayout({
     name: "EC MOVE AUTO SARL-S",
     alternateName: "EC MOVE AUTO",
     url: siteUrl,
-    email: "eric.cloup@ecmoveauto.com",
+    email: "digital@ecmoveauto.com",
     telephone: "+352 691 398 401",
     address: {
       "@type": "PostalAddress",
