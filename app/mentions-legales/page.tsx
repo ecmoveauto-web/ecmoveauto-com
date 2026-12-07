@@ -51,8 +51,8 @@ const translations = {
             <a href="tel:+352691398401">+352 691 398 401</a>
             <br />
             <strong>E-mail :</strong>{" "}
-            <a href="mailto:digital@ecmoveauto.com">
-              digital@ecmoveauto.com
+            <a href="mailto:contact@ecmoveauto.com">
+              contact@ecmoveauto.com
             </a>
           </>
         ),
@@ -159,8 +159,8 @@ const translations = {
             <br />
             <a href="tel:+352691398401">+352 691 398 401</a>
             <br />
-            <a href="mailto:digital@ecmoveauto.com">
-              digital@ecmoveauto.com
+            <a href="mailto:contact@ecmoveauto.com">
+              contact@ecmoveauto.com
             </a>
           </>
         ),
@@ -209,8 +209,8 @@ const translations = {
             <a href="tel:+352691398401">+352 691 398 401</a>
             <br />
             <strong>Email:</strong>{" "}
-            <a href="mailto:digital@ecmoveauto.com">
-              digital@ecmoveauto.com
+            <a href="mailto:contact@ecmoveauto.com">
+              contact@ecmoveauto.com
             </a>
           </>
         ),
@@ -309,8 +309,8 @@ const translations = {
             <br />
             <a href="tel:+352691398401">+352 691 398 401</a>
             <br />
-            <a href="mailto:digital@ecmoveauto.com">
-              digital@ecmoveauto.com
+            <a href="mailto:contact@ecmoveauto.com">
+              contact@ecmoveauto.com
             </a>
           </>
         ),
@@ -359,8 +359,8 @@ const translations = {
             <a href="tel:+352691398401">+352 691 398 401</a>
             <br />
             <strong>E-Mail:</strong>{" "}
-            <a href="mailto:digital@ecmoveauto.com">
-              digital@ecmoveauto.com
+            <a href="mailto:contact@ecmoveauto.com">
+              contact@ecmoveauto.com
             </a>
           </>
         ),
@@ -464,8 +464,8 @@ const translations = {
             <br />
             <a href="tel:+352691398401">+352 691 398 401</a>
             <br />
-            <a href="mailto:digital@ecmoveauto.com">
-              digital@ecmoveauto.com
+            <a href="mailto:contact@ecmoveauto.com">
+              contact@ecmoveauto.com
             </a>
           </>
         ),
@@ -514,8 +514,8 @@ const translations = {
             <a href="tel:+352691398401">+352 691 398 401</a>
             <br />
             <strong>E-Mail:</strong>{" "}
-            <a href="mailto:digital@ecmoveauto.com">
-              digital@ecmoveauto.com
+            <a href="mailto:contact@ecmoveauto.com">
+              contact@ecmoveauto.com
             </a>
           </>
         ),
@@ -619,8 +619,8 @@ const translations = {
             <br />
             <a href="tel:+352691398401">+352 691 398 401</a>
             <br />
-            <a href="mailto:digital@ecmoveauto.com">
-              digital@ecmoveauto.com
+            <a href="mailto:contact@ecmoveauto.com">
+              contact@ecmoveauto.com
             </a>
           </>
         ),
