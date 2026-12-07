@@ -9,7 +9,7 @@
 - Adresse du siège social : 10A, rue du Puits, L-2355 Luxembourg, Luxembourg
 - Téléphone principal : +352 691 398 401
 - Site : https://www.ecmoveauto.com
-- E-mail : eric.cloup@ecmoveauto.com
+- E-mail : digital@ecmoveauto.com
 - RCS Luxembourg : B314392
 - Autorisation d'établissement : 10200054 / 0
 
