@@ -22,13 +22,13 @@ const translations = {
     eyebrow: "CONVOYAGE AUTOMOBILE PREMIUM",
     title: "Votre véhicule. Notre mission.",
     description:
-      "EC MOVE AUTO assure le convoyage de vos véhicules avec professionnalisme, sécurité et flexibilité, au Luxembourg et à travers l'Europe.",
+      "EC MOVE AUTO SARL-S prépare un service de convoyage automobile par conducteur au départ du Luxembourg, pour les particuliers et les professionnels. Chaque demande est étudiée avant confirmation.",
     quote: "Demander un devis",
     discover: "Découvrir nos services",
     reassurance1Title: "Sécurité maximale",
-    reassurance1Text: "Transport assuré et protégé",
+    reassurance1Text: "Garanties vérifiées avant chaque mission",
     reassurance2Title: "Ponctualité",
-    reassurance2Text: "Respect des délais garantis",
+    reassurance2Text: "Planning confirmé avant intervention",
     reassurance3Title: "Europe entière",
     reassurance3Text: "Luxembourg et toute l'Europe",
 
@@ -50,7 +50,7 @@ const translations = {
     aboutEyebrow: "À PROPOS",
     aboutTitle: "EC MOVE AUTO, votre partenaire de confiance.",
     aboutText:
-      "Nous plaçons la sécurité, la ponctualité et le professionnalisme au cœur de chaque mission. Notre objectif est simple : assurer le déplacement de votre véhicule avec la plus grande attention.",
+      "Notre approche place la sécurité, la ponctualité et le professionnalisme au cœur de chaque demande. Chaque mission est étudiée en amont afin de vérifier les conditions de prise en charge.",
 
     quoteEyebrow: "UN PROJET ?",
     quoteTitle: "Parlons de votre prochaine mission.",
@@ -70,13 +70,13 @@ const translations = {
     eyebrow: "PREMIUM VEHICLE DELIVERY",
     title: "Your vehicle. Our mission.",
     description:
-      "EC MOVE AUTO provides professional, secure and flexible vehicle delivery services in Luxembourg and throughout Europe.",
+      "EC MOVE AUTO SARL-S is preparing a driver-based vehicle-convoying service from Luxembourg for private and business customers. Each request is reviewed before confirmation.",
     quote: "Request a quote",
     discover: "Discover our services",
     reassurance1Title: "Maximum security",
-    reassurance1Text: "Insured and protected transport",
+    reassurance1Text: "Cover checked before each mission",
     reassurance2Title: "Punctuality",
-    reassurance2Text: "Guaranteed delivery deadlines",
+    reassurance2Text: "Schedule confirmed before service",
     reassurance3Title: "All of Europe",
     reassurance3Text: "Luxembourg and across Europe",
 
@@ -118,13 +118,13 @@ const translations = {
     eyebrow: "PREMIUM FAHRZEUGÜBERFÜHRUNG",
     title: "Ihr Fahrzeug. Unsere Mission.",
     description:
-      "EC MOVE AUTO übernimmt die professionelle, sichere und flexible Überführung Ihrer Fahrzeuge in Luxemburg und ganz Europa.",
+      "EC MOVE AUTO SARL-S bereitet einen Fahrzeugüberführungsservice mit Fahrer ab Luxemburg für Privat- und Geschäftskunden vor. Jede Anfrage wird vor einer Bestätigung geprüft.",
     quote: "Angebot anfordern",
     discover: "Unsere Leistungen entdecken",
     reassurance1Title: "Maximale Sicherheit",
-    reassurance1Text: "Versichert und geschützt transportiert",
+    reassurance1Text: "Versicherung vor jeder Mission geprüft",
     reassurance2Title: "Pünktlichkeit",
-    reassurance2Text: "Garantiert eingehaltene Termine",
+    reassurance2Text: "Termin vor dem Auftrag bestätigt",
     reassurance3Title: "Ganz Europa",
     reassurance3Text: "Luxemburg und ganz Europa",
 
@@ -166,13 +166,13 @@ const translations = {
     eyebrow: "PREMIUM AUTOCONVOYAGE",
     title: "Äert Gefier. Eis Missioun.",
     description:
-      "EC MOVE AUTO iwwerhëlt de professionellen, sécheren a flexibele Convoyage vun Äre Gefierer zu Lëtzebuerg an a ganz Europa.",
+      "EC MOVE AUTO SARL-S bereet en Autoconvoyage-Service mam Chauffer vu Lëtzebuerg aus fir Privatclienten a Betriber vir. All Ufro gëtt virun enger Bestätegung gepréift.",
     quote: "En Devis ufroen",
     discover: "Eis Servicer entdecken",
     reassurance1Title: "Maximal Sécherheet",
-    reassurance1Text: "Transport gesécheert a geschützt",
+    reassurance1Text: "Garantien virun all Missioun iwwerpréift",
     reassurance2Title: "Pünktlechkeet",
-    reassurance2Text: "Garantéiert Terminen",
+    reassurance2Text: "Zäitplang virum Asaz confirméiert",
     reassurance3Title: "Ganz Europa",
     reassurance3Text: "Lëtzebuerg an ganz Europa",
 
@@ -325,6 +325,19 @@ export default function Home() {
             <h3>{t.service3Title}</h3>
             <p>{t.service3Text}</p>
           </article>
+        </div>
+      </section>
+
+      <section className="seo-service-links" aria-labelledby="seo-services-title">
+        <div className="section-title">
+          <p>NOS EXPERTISES</p>
+          <h2 id="seo-services-title">Nos solutions de convoyage automobile</h2>
+        </div>
+        <div className="seo-service-grid">
+          <a href="/prestations/convoyage-automobile-luxembourg"><strong>Convoyage automobile au Luxembourg</strong><span>Découvrir le service →</span></a>
+          <a href="/prestations/convoyage-vehicules-encheres"><strong>Convoyage de véhicules achetés aux enchères</strong><span>Préparer une demande →</span></a>
+          <a href="/prestations/livraison-voiture-domicile"><strong>Livraison de véhicule à domicile</strong><span>Découvrir les modalités →</span></a>
+          <a href="/prestations/convoyage-automobile-europe"><strong>Convoyage au Luxembourg et en Europe</strong><span>Étudier un trajet →</span></a>
         </div>
       </section>
 
