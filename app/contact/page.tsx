@@ -20,6 +20,7 @@ const translations = {
     home: "Accueil",
     services: "Services",
     jobs: "Jobs",
+    jobs: "Jobs",
     about: "À propos",
     contact: "Contact",
     eyebrow: "CONTACT",
@@ -47,6 +48,7 @@ const translations = {
   EN: {
     home: "Home",
     services: "Services",
+    jobs: "Jobs",
     about: "About us",
     contact: "Contact",
     eyebrow: "CONTACT",
@@ -74,6 +76,7 @@ const translations = {
   DE: {
     home: "Startseite",
     services: "Leistungen",
+    jobs: "Jobs",
     about: "Über uns",
     contact: "Kontakt",
     eyebrow: "KONTAKT",
@@ -101,6 +104,7 @@ const translations = {
   LB: {
     home: "Accueil",
     services: "Servicer",
+    jobs: "Jobs",
     about: "Iwwer eis",
     contact: "Kontakt",
     eyebrow: "KONTAKT",
