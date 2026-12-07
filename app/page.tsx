@@ -18,6 +18,7 @@ const translations = {
     navServices: "Services",
     navAbout: "À propos",
     navContact: "Contact",
+    navJobs: "Jobs",
 
     eyebrow: "CONVOYAGE AUTOMOBILE PREMIUM",
     title: "Votre véhicule. Notre mission.",
@@ -66,6 +67,7 @@ const translations = {
     navServices: "Services",
     navAbout: "About us",
     navContact: "Contact",
+    navJobs: "Jobs",
 
     eyebrow: "PREMIUM VEHICLE DELIVERY",
     title: "Your vehicle. Our mission.",
@@ -114,6 +116,7 @@ const translations = {
     navServices: "Leistungen",
     navAbout: "Über uns",
     navContact: "Kontakt",
+    navJobs: "Jobs",
 
     eyebrow: "PREMIUM FAHRZEUGÜBERFÜHRUNG",
     title: "Ihr Fahrzeug. Unsere Mission.",
@@ -162,6 +165,7 @@ const translations = {
     navServices: "Servicer",
     navAbout: "Iwwer eis",
     navContact: "Kontakt",
+    navJobs: "Jobs",
 
     eyebrow: "PREMIUM AUTOCONVOYAGE",
     title: "Äert Gefier. Eis Missioun.",
@@ -226,6 +230,7 @@ export default function Home() {
         <nav>
           <a href="#accueil">{t.navHome}</a>
           <a href="#services">{t.navServices}</a>
+          <a href="/jobs">{t.navJobs}</a>
           <a href="#apropos">{t.navAbout}</a>
           <a href="#contact">{t.navContact}</a>
         </nav>
@@ -370,6 +375,7 @@ export default function Home() {
           <a href="/confidentialite">Confidentialité</a>
           <a href="/cgv">CGV</a>
           <a href="/faq">FAQ</a>
+          <a href="/jobs">Jobs / Candidature</a>
         </div>
 
         <p className="footer-rights">

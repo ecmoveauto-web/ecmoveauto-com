@@ -19,6 +19,7 @@ const translations = {
   FR: {
     home: "Accueil",
     services: "Services",
+    jobs: "Jobs",
     about: "À propos",
     contact: "Contact",
     eyebrow: "CONTACT",
@@ -46,6 +47,7 @@ const translations = {
   EN: {
     home: "Home",
     services: "Services",
+    jobs: "Jobs",
     about: "About us",
     contact: "Contact",
     eyebrow: "CONTACT",
@@ -73,6 +75,7 @@ const translations = {
   DE: {
     home: "Startseite",
     services: "Leistungen",
+    jobs: "Jobs",
     about: "Über uns",
     contact: "Kontakt",
     eyebrow: "KONTAKT",
@@ -100,6 +103,7 @@ const translations = {
   LB: {
     home: "Accueil",
     services: "Servicer",
+    jobs: "Jobs",
     about: "Iwwer eis",
     contact: "Kontakt",
     eyebrow: "KONTAKT",
@@ -147,6 +151,7 @@ export default function ContactPage() {
         <nav>
           <Link href="/">{t.home}</Link>
           <Link href="/services">{t.services}</Link>
+          <Link href="/jobs">{t.jobs}</Link>
           <Link href="/#apropos">{t.about}</Link>
           <Link href="/contact">{t.contact}</Link>
         </nav>
@@ -256,6 +261,7 @@ export default function ContactPage() {
           <Link href="/confidentialite">Confidentialité</Link>
           <Link href="/cgv">CGV</Link>
           <Link href="/faq">FAQ</Link>
+          <Link href="/jobs">Jobs / Candidature</Link>
         </div>
 
         <p className="footer-rights">
