@@ -29,23 +29,23 @@ const translations = {
     reassurance1Text: "Garanties vérifiées avant chaque mission",
     reassurance2Title: "Ponctualité",
     reassurance2Text: "Planning confirmé avant intervention",
-    reassurance3Title: "Europe entière",
-    reassurance3Text: "Luxembourg et toute l'Europe",
+    reassurance3Title: "Trajets étudiés",
+    reassurance3Text: "Selon faisabilité et destination",
 
     servicesEyebrow: "NOS SERVICES",
     servicesTitle: "Une solution adaptée à chaque mission.",
 
     service1Title: "Convoyage automobile",
     service1Text:
-      "Transport et livraison de véhicules par conducteur professionnel, en toute sécurité.",
+      "Demandes de convoyage par conducteur étudiées avant toute confirmation.",
 
     service2Title: "Livraison de véhicules",
     service2Text:
-      "Prise en charge de vos véhicules pour une livraison fiable, flexible et ponctuelle.",
+      "Étude des demandes de prise en charge et de livraison selon les conditions de chaque trajet.",
 
     service3Title: "Missions sur mesure",
     service3Text:
-      "Des solutions personnalisées pour répondre aux besoins spécifiques des professionnels et particuliers.",
+      "Analyse des besoins spécifiques des professionnels et des particuliers.",
 
     aboutEyebrow: "À PROPOS",
     aboutTitle: "EC MOVE AUTO, votre partenaire de confiance.",
@@ -137,7 +137,7 @@ const translations = {
 
     service2Title: "Fahrzeuglieferung",
     service2Text:
-      "Zuverlässige, flexible und pünktliche Abholung und Lieferung Ihrer Fahrzeuge.",
+      "Abhol- und Lieferanfragen werden je nach Strecke geprüft.",
 
     service3Title: "Individuelle Aufträge",
     service3Text:
