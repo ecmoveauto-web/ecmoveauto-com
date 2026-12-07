@@ -3,6 +3,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { useState } from "react";
+import FooterPhones from "@/components/FooterPhones";
 
 const languages = [
   { code: "FR", name: "Français", flag: "🇫🇷" },
@@ -22,7 +23,7 @@ const content = {
       "Cette page présente les principes appliqués par EC MOVE AUTO concernant les données personnelles transmises via le site.",
     sections: [
       ["1. Responsable du traitement",
-       "Le responsable du traitement des données collectées sur ce site est EC MOVE AUTO, société par actions simplifiée unipersonnelle (SASU), dont le siège social est situé 59 rue de Ponthieu, Bureau 326, 75008 Paris, France."],
+       "Le responsable du traitement des données collectées sur ce site est EC MOVE AUTO, société à responsabilité limitée simplifiée (SARL-S), dont le siège social est situé 10A, rue du Puits, L-2355 Luxembourg, Luxembourg."],
       ["2. Données collectées",
        "Lorsque vous utilisez le formulaire de demande de devis, peuvent être collectés notamment votre nom et prénom, société, adresse e-mail, numéro de téléphone, lieu de départ, destination, informations relatives au véhicule, date souhaitée et message."],
       ["3. Finalités",
@@ -36,7 +37,7 @@ const content = {
       ["7. Vos droits",
        "Conformément à la réglementation applicable, vous pouvez disposer de droits d'accès, de rectification, d'effacement, de limitation ou d'opposition au traitement de vos données, sous réserve des conditions prévues par la loi."],
       ["8. Contact",
-       "Pour toute question relative à vos données personnelles, vous pouvez contacter EC MOVE AUTO à l'adresse contact@ecmoveauto.fr ou au 06 32 15 52 35."],
+       "Pour toute question relative à vos données personnelles, vous pouvez contacter EC MOVE AUTO à l'adresse digital@ecmoveauto.com ou au +352 691 398 401."],
       ["9. Cookies",
        "Le site peut utiliser des cookies ou traceurs nécessaires à son fonctionnement. Les traceurs soumis au consentement feront l'objet d'une information et d'un mécanisme de consentement adaptés."]
     ],
@@ -54,7 +55,7 @@ const content = {
       "This page explains the principles applied by EC MOVE AUTO regarding personal data submitted through the website.",
     sections: [
       ["1. Data controller",
-       "The data controller is EC MOVE AUTO, a simplified joint-stock company with a sole shareholder (SASU), registered at 59 rue de Ponthieu, Bureau 326, 75008 Paris, France."],
+       "The data controller is EC MOVE AUTO, a simplified private limited liability company (SARL-S), with its registered office at 10A, rue du Puits, L-2355 Luxembourg, Luxembourg."],
       ["2. Data collected",
        "When you use the quotation form, information may include your name, company, email address, telephone number, departure location, destination, vehicle details, requested date and message."],
       ["3. Purposes",
@@ -68,7 +69,7 @@ const content = {
       ["7. Your rights",
        "Under applicable regulations, you may have rights of access, rectification, erasure, restriction or objection, subject to the legal conditions applicable to each right."],
       ["8. Contact",
-       "For questions regarding your personal data, contact EC MOVE AUTO at contact@ecmoveauto.fr or +33 6 32 15 52 35."],
+       "For questions regarding your personal data, contact EC MOVE AUTO at digital@ecmoveauto.com or +352 691 398 401."],
       ["9. Cookies",
        "The website may use cookies or trackers necessary for its operation. Trackers requiring consent will be subject to appropriate information and consent mechanisms."]
     ],
@@ -86,7 +87,7 @@ const content = {
       "Diese Seite erläutert die Grundsätze von EC MOVE AUTO im Umgang mit personenbezogenen Daten, die über diese Website übermittelt werden.",
     sections: [
       ["1. Verantwortlicher",
-       "Verantwortlicher für die Verarbeitung ist EC MOVE AUTO, eine vereinfachte Aktiengesellschaft mit einem einzigen Gesellschafter (SASU), 59 rue de Ponthieu, Bureau 326, 75008 Paris, Frankreich."],
+       "Verantwortlicher für die Verarbeitung ist EC MOVE AUTO, eine vereinfachte Gesellschaft mit beschränkter Haftung (SARL-S) mit Sitz in 10A, rue du Puits, L-2355 Luxemburg, Luxemburg."],
       ["2. Erhobene Daten",
        "Über das Angebotsformular können unter anderem Name, Unternehmen, E-Mail-Adresse, Telefonnummer, Abfahrtsort, Zielort, Fahrzeugangaben, gewünschtes Datum und Nachricht erhoben werden."],
       ["3. Zwecke",
@@ -100,7 +101,7 @@ const content = {
       ["7. Ihre Rechte",
        "Sie können nach Maßgabe der geltenden Vorschriften Rechte auf Auskunft, Berichtigung, Löschung, Einschränkung oder Widerspruch haben."],
       ["8. Kontakt",
-       "Bei Fragen zu Ihren personenbezogenen Daten können Sie EC MOVE AUTO unter contact@ecmoveauto.fr oder 06 32 15 52 35 kontaktieren."],
+       "Bei Fragen zu Ihren personenbezogenen Daten können Sie EC MOVE AUTO unter digital@ecmoveauto.com oder +352 691 398 401 kontaktieren."],
       ["9. Cookies",
        "Die Website kann für den Betrieb notwendige Cookies oder Tracker verwenden. Für einwilligungspflichtige Tracker werden entsprechende Informationen und Einwilligungsmechanismen vorgesehen."]
     ],
@@ -118,7 +119,7 @@ const content = {
       "Dës Säit erkläert, wéi EC MOVE AUTO mat de perséinlechen Donnéeën ëmgeet, déi iwwer dës Websäit iwwermëttelt ginn.",
     sections: [
       ["1. Responsabel fir d'Veraarbechtung",
-       "Responsabel fir d'Veraarbechtung ass EC MOVE AUTO, eng Société par actions simplifiée unipersonnelle (SASU), 59 rue de Ponthieu, Bureau 326, 75008 Paris, Frankräich."],
+       "Responsabel fir d'Veraarbechtung ass EC MOVE AUTO, eng société à responsabilité limitée simplifiée (SARL-S), 10A, rue du Puits, L-2355 Luxembourg, Lëtzebuerg."],
       ["2. Donnéeën déi gesammelt ginn",
        "Iwwer den Devisformular kënnen ënner anerem Numm, Firma, E-Mail, Telefonsnummer, Depart, Destinatioun, Informatiounen iwwer d'Gefier, gewënschten Datum a Message gesammelt ginn."],
       ["3. Zweck",
@@ -132,7 +133,7 @@ const content = {
       ["7. Är Rechter",
        "Geméiss den applicabele Regelen kënnt Dir, ënner de jeeweilege Konditiounen, Rechter op Zougang, Korrektur, Läschen, Aschränkung oder Widdersproch hunn."],
       ["8. Kontakt",
-       "Fir Froen iwwer Är perséinlech Donnéeë kënnt Dir EC MOVE AUTO iwwer contact@ecmoveauto.fr oder 06 32 15 52 35 kontaktéieren."],
+       "Fir Froen iwwer Är perséinlech Donnéeë kënnt Dir EC MOVE AUTO iwwer digital@ecmoveauto.com oder +352 691 398 401 kontaktéieren."],
       ["9. Cookies",
        "D'Websäit kann Cookies oder Tracker benotzen, déi fir de Fonctionnement néideg sinn. Tracker, déi eng Zoustëmmung erfuerderen, kréien eng passend Informatiouns- a Consent-Prozedur."]
     ],
@@ -212,15 +213,14 @@ export default function ConfidentialitePage() {
         <div>
           <strong>EC MOVE AUTO</strong>
           <p>{t.footer}</p>
-          <p>
-            📞 <a href="tel:+33632155235">06 32 15 52 35</a>
-          </p>
+          <FooterPhones />
         </div>
 
         <div className="footer-links">
           <Link href="/mentions-legales">Mentions légales</Link>
           <Link href="/confidentialite">Confidentialité</Link>
           <Link href="/cgv">CGV</Link>
+          <Link href="/faq">FAQ</Link>
         </div>
 
         <p className="footer-rights">

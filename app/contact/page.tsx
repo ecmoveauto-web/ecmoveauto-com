@@ -3,6 +3,8 @@
 import Image from "next/image";
 import Link from "next/link";
 import { useState } from "react";
+import FooterPhones from "@/components/FooterPhones";
+import { businessCard, toWhatsAppHref } from "@/lib/business-card";
 
 const languages = [
   { code: "FR", name: "Français", flag: "🇫🇷" },
@@ -26,10 +28,9 @@ const translations = {
     phoneLabel: "Téléphone",
     emailLabel: "E-mail",
     addressLabel: "Siège social",
-    phone: "06 32 15 52 35",
-    email: "contact@ecmoveauto.fr",
-    address: "59 rue de Ponthieu, Bureau 326, 75008 Paris",
-    whatsapp: "Nous contacter sur WhatsApp",
+    phone: "+352 691 398 401",
+    email: "digital@ecmoveauto.com",
+    address: "10A, rue du Puits, L-2355 Luxembourg, Luxembourg",
     quote: "Demander un devis",
     hoursTitle: "Disponibilité",
     hours:
@@ -54,10 +55,9 @@ const translations = {
     phoneLabel: "Phone",
     emailLabel: "Email",
     addressLabel: "Registered office",
-    phone: "06 32 15 52 35",
-    email: "contact@ecmoveauto.fr",
-    address: "59 rue de Ponthieu, Bureau 326, 75008 Paris, France",
-    whatsapp: "Contact us on WhatsApp",
+    phone: "+352 691 398 401",
+    email: "digital@ecmoveauto.com",
+    address: "10A, rue du Puits, L-2355 Luxembourg, Luxembourg",
     quote: "Request a quote",
     hoursTitle: "Availability",
     hours:
@@ -82,10 +82,9 @@ const translations = {
     phoneLabel: "Telefon",
     emailLabel: "E-Mail",
     addressLabel: "Firmensitz",
-    phone: "06 32 15 52 35",
-    email: "contact@ecmoveauto.fr",
-    address: "59 rue de Ponthieu, Bureau 326, 75008 Paris, Frankreich",
-    whatsapp: "Kontakt über WhatsApp",
+    phone: "+352 691 398 401",
+    email: "digital@ecmoveauto.com",
+    address: "10A, rue du Puits, L-2355 Luxembourg, Luxemburg",
     quote: "Angebot anfordern",
     hoursTitle: "Verfügbarkeit",
     hours:
@@ -110,10 +109,9 @@ const translations = {
     phoneLabel: "Telefon",
     emailLabel: "E-Mail",
     addressLabel: "Sëtz vun der Gesellschaft",
-    phone: "06 32 15 52 35",
-    email: "contact@ecmoveauto.fr",
-    address: "59 rue de Ponthieu, Bureau 326, 75008 Paris, Frankräich",
-    whatsapp: "Iwwer WhatsApp kontaktéieren",
+    phone: "+352 691 398 401",
+    email: "digital@ecmoveauto.com",
+    address: "10A, rue du Puits, L-2355 Luxembourg, Lëtzebuerg",
     quote: "En Devis ufroen",
     hoursTitle: "Disponibilitéit",
     hours:
@@ -181,14 +179,21 @@ export default function ContactPage() {
               {t.quote}
             </Link>
 
-            <a
-              href="https://wa.me/33632155235"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="button button-secondary"
-            >
-              {t.whatsapp}
-            </a>
+            {businessCard.countries.map((country) => (
+              <a
+                key={country.label}
+                href={toWhatsAppHref(country.phone.international)}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="button button-secondary whatsapp-contact-button"
+              >
+                <span>
+                  <span aria-hidden="true">{country.flag}</span> WhatsApp{" "}
+                  {country.label}
+                </span>
+                <small>{country.phone.display}</small>
+              </a>
+            ))}
           </div>
         </div>
 
@@ -206,7 +211,7 @@ export default function ContactPage() {
         <div className="contact-card">
           <span>01</span>
           <h2>{t.phoneLabel}</h2>
-          <a href="tel:+33632155235">{t.phone}</a>
+          <a href="tel:+352691398401">{t.phone}</a>
         </div>
 
         <div className="contact-card">
@@ -243,15 +248,14 @@ export default function ContactPage() {
         <div>
           <strong>EC MOVE AUTO</strong>
           <p>{t.footer}</p>
-          <p>
-            📞 <a href="tel:+33632155235">06 32 15 52 35</a>
-          </p>
+          <FooterPhones />
         </div>
 
         <div className="footer-links">
           <Link href="/mentions-legales">Mentions légales</Link>
           <Link href="/confidentialite">Confidentialité</Link>
           <Link href="/cgv">CGV</Link>
+          <Link href="/faq">FAQ</Link>
         </div>
 
         <p className="footer-rights">

@@ -3,6 +3,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { useState } from "react";
+import FooterPhones from "@/components/FooterPhones";
 
 const languages = [
   { code: "FR", name: "Français", flag: "🇫🇷" },
@@ -29,7 +30,7 @@ const content = {
       ["9. Responsabilité", "La responsabilité d'EC MOVE AUTO est appréciée conformément aux dispositions légales applicables et aux garanties d'assurance souscrites pour l'activité concernée."],
       ["10. Annulation", "Les conditions d'annulation ou de modification d'une mission sont précisées dans le devis ou l'ordre de mission lorsqu'elles sont applicables."],
       ["11. Données personnelles", "Les données personnelles sont traitées conformément à la politique de confidentialité disponible sur le site."],
-      ["12. Droit applicable", "Les présentes conditions sont soumises au droit français, sous réserve des dispositions impératives applicables."]
+      ["12. Droit applicable", "Les présentes conditions sont soumises au droit luxembourgeois, sous réserve des dispositions impératives applicables."]
     ],
     back: "Retour à l'accueil", quoteButton: "Demander un devis",
     footer: "Convoyage automobile premium", rights: "Tous droits réservés."
@@ -50,7 +51,7 @@ const content = {
       ["9. Liability", "EC MOVE AUTO's liability is determined in accordance with applicable law and the insurance cover subscribed for the relevant activity."],
       ["10. Cancellation", "Cancellation or modification conditions are specified in the quotation or mission order where applicable."],
       ["11. Personal data", "Personal data is processed in accordance with the privacy policy available on the website."],
-      ["12. Governing law", "These terms are governed by French law, subject to any mandatory provisions that may apply."]
+      ["12. Governing law", "These terms are governed by Luxembourg law, subject to any mandatory provisions that may apply."]
     ],
     back: "Back to home", quoteButton: "Request a quote",
     footer: "Premium vehicle delivery", rights: "All rights reserved."
@@ -71,7 +72,7 @@ const content = {
       ["9. Haftung", "Die Haftung von EC MOVE AUTO richtet sich nach dem geltenden Recht und den für die betreffende Tätigkeit abgeschlossenen Versicherungen."],
       ["10. Stornierung", "Bedingungen für Stornierung oder Änderung einer Mission werden gegebenenfalls im Angebot oder Auftrag angegeben."],
       ["11. Personenbezogene Daten", "Personenbezogene Daten werden gemäß der auf der Website verfügbaren Datenschutzerklärung verarbeitet."],
-      ["12. Anwendbares Recht", "Diese Bedingungen unterliegen französischem Recht, vorbehaltlich zwingender gesetzlicher Vorschriften."]
+      ["12. Anwendbares Recht", "Diese Bedingungen unterliegen luxemburgischem Recht, vorbehaltlich zwingender gesetzlicher Vorschriften."]
     ],
     back: "Zur Startseite", quoteButton: "Angebot anfordern",
     footer: "Premium-Fahrzeugüberführung", rights: "Alle Rechte vorbehalten."
@@ -92,7 +93,7 @@ const content = {
       ["9. Responsabilitéit", "D'Responsabilitéit vun EC MOVE AUTO bestëmmt sech no dem applicabele Recht an de Versécherungen, déi fir déi betraffe Aktivitéit ofgeschloss goufen."],
       ["10. Annulatioun", "Konditioune fir eng Annulatioun oder Ännerung vun enger Missioun ginn, wann néideg, am Devis oder am Optrag festgehalen."],
       ["11. Perséinlech Donnéeën", "Perséinlech Donnéeë ginn no der Dateschutzpolitik vun der Websäit behandelt."],
-      ["12. Applicabel Recht", "Dës Konditioune ënnerleien dem franséische Recht, ënner Virbehalt vun den obligatoresche gesetzleche Bestëmmungen."]
+      ["12. Applicabel Recht", "Dës Konditioune ënnerleien dem lëtzebuergesche Recht, ënner Virbehalt vun den obligatoresche gesetzleche Bestëmmungen."]
     ],
     back: "Zréck op d'Accueil", quoteButton: "En Devis ufroen",
     footer: "Premium Autoconvoyage", rights: "All Rechter reservéiert."
@@ -167,15 +168,14 @@ export default function CgvPage() {
         <div>
           <strong>EC MOVE AUTO</strong>
           <p>{t.footer}</p>
-          <p>
-            📞 <a href="tel:+33632155235">06 32 15 52 35</a>
-          </p>
+          <FooterPhones />
         </div>
 
         <div className="footer-links">
           <Link href="/mentions-legales">Mentions légales</Link>
           <Link href="/confidentialite">Confidentialité</Link>
           <Link href="/cgv">CGV</Link>
+          <Link href="/faq">FAQ</Link>
         </div>
 
         <p className="footer-rights">
