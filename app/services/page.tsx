@@ -19,7 +19,7 @@ const translations = {
     eyebrow: "NOS SERVICES",
     title: "Une solution adaptée à chaque mission.",
     intro:
-      "EC MOVE AUTO accompagne professionnels et particuliers pour leurs besoins de convoyage, de transfert et de livraison de véhicules.",
+      "EC MOVE AUTO étudie les demandes de convoyage par conducteur pour les particuliers et les professionnels. Chaque mission reste soumise à une étude préalable et à la validation des garanties d’assurance et des conditions opérationnelles.",
     back: "Retour à l'accueil",
     quote: "Demander un devis",
 
@@ -28,19 +28,19 @@ const translations = {
         number: "01",
         title: "Convoyage automobile",
         text:
-          "Prise en charge et conduite de véhicules d'un point à un autre par un convoyeur professionnel.",
+          "Demandes de déplacement de véhicules par conducteur, étudiées au cas par cas avant toute confirmation.",
       },
       {
         number: "02",
         title: "Transfert inter-sites",
         text:
-          "Déplacement de véhicules entre concessions, garages, centres logistiques ou différents sites d'une entreprise.",
+          "Étude des besoins de transfert entre concessions, garages, centres logistiques ou sites d’entreprise.",
       },
       {
         number: "03",
         title: "Livraison de véhicules",
         text:
-          "Livraison de véhicules neufs ou d'occasion à destination des professionnels ou des particuliers.",
+          "Étude des demandes de livraison de véhicules neufs ou d’occasion, selon le trajet et les conditions de prise en charge.",
       },
       {
         number: "04",
@@ -68,7 +68,7 @@ const translations = {
     eyebrow: "OUR SERVICES",
     title: "A solution tailored to every mission.",
     intro:
-      "EC MOVE AUTO supports professionals and private customers with vehicle delivery, transfer and convoying services.",
+      "EC MOVE AUTO reviews driver-based vehicle-convoying requests from private and business customers. Each mission remains subject to prior review and validation of suitable insurance and operating conditions.",
     back: "Back to home",
     quote: "Request a quote",
 
@@ -77,19 +77,19 @@ const translations = {
         number: "01",
         title: "Vehicle convoying",
         text:
-          "Professional driving and transfer of vehicles from one location to another.",
+          "Requests for driver-based vehicle transfers, reviewed individually before any confirmation.",
       },
       {
         number: "02",
         title: "Inter-site transfers",
         text:
-          "Vehicle transfers between dealerships, garages, logistics centres or company sites.",
+          "Review of transfer requirements between dealerships, garages, logistics centres or company sites.",
       },
       {
         number: "03",
         title: "Vehicle delivery",
         text:
-          "Delivery of new or used vehicles to professionals or private customers.",
+          "Review of new or used vehicle delivery requests, subject to route and handover conditions.",
       },
       {
         number: "04",
@@ -117,7 +117,7 @@ const translations = {
     eyebrow: "UNSERE LEISTUNGEN",
     title: "Die passende Lösung für jeden Auftrag.",
     intro:
-      "EC MOVE AUTO unterstützt Unternehmen und Privatkunden bei Fahrzeugüberführungen, Transfers und Lieferungen.",
+      "EC MOVE AUTO prüft Anfragen zur Fahrzeugüberführung durch einen Fahrer für Privat- und Geschäftskunden. Jeder Auftrag setzt eine vorherige Prüfung und die Bestätigung des passenden Versicherungsschutzes und der betrieblichen Voraussetzungen voraus.",
     back: "Zurück zur Startseite",
     quote: "Angebot anfordern",
 
@@ -126,25 +126,25 @@ const translations = {
         number: "01",
         title: "Fahrzeugüberführung",
         text:
-          "Professionelle Überführung von Fahrzeugen von einem Standort zu einem anderen.",
+          "Anfragen zur Überführung durch einen Fahrer werden vor einer Bestätigung einzeln geprüft.",
       },
       {
         number: "02",
         title: "Standortüberführungen",
         text:
-          "Transport von Fahrzeugen zwischen Autohäusern, Werkstätten, Logistikzentren oder Unternehmensstandorten.",
+          "Prüfung von Überführungsanfragen zwischen Autohäusern, Werkstätten, Logistikzentren und Unternehmensstandorten.",
       },
       {
         number: "03",
         title: "Fahrzeuglieferung",
         text:
-          "Lieferung von Neu- und Gebrauchtfahrzeugen an Unternehmen oder Privatkunden.",
+          "Prüfung von Anfragen zur Lieferung von Neu- und Gebrauchtfahrzeugen nach Strecke und Übergabebedingungen.",
       },
       {
         number: "04",
         title: "Individuelle Aufträge",
         text:
-          "Flexible Überführungslösungen angepasst an Standort, Terminplanung und Anforderungen.",
+          "Prüfung der örtlichen, zeitlichen und betrieblichen Anforderungen jeder Anfrage.",
       },
     ],
 
@@ -166,7 +166,7 @@ const translations = {
     eyebrow: "EIS SERVICER",
     title: "Déi richteg Léisung fir all Missioun.",
     intro:
-      "EC MOVE AUTO ënnerstëtzt Professioneller a Privatclienten bei Autoconvoyage, Transferten a Liwwerunge vu Gefierer.",
+      "EC MOVE AUTO iwwerpréift Ufroe fir Autoconvoyage mam Chauffer fir Privatclienten a Betriber. All Missioun setzt eng viregt Iwwerpréiwung an d’Validatioun vun de passende Versécherungsgarantien an operationelle Konditioune viraus.",
     back: "Zréck op d'Accueil",
     quote: "En Devis ufroen",
 
