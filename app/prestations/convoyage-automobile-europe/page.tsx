@@ -2,10 +2,10 @@ import type { Metadata } from "next";
 import ServiceLandingPage from "@/components/seo/ServiceLandingPage";
 
 export const metadata: Metadata = {
-  title: "Convoyage automobile Luxembourg, France et Europe | EC MOVE AUTO",
+  title: "Convoyage automobile Luxembourg, France et Europe",
   description: "Projet de convoyage automobile entre le Luxembourg, la France et l’Europe ? EC MOVE AUTO étudie les demandes de transfert par conducteur.",
   alternates: { canonical: "https://www.ecmoveauto.com/prestations/convoyage-automobile-europe" },
-  openGraph: { title: "Convoyage automobile en Europe | EC MOVE AUTO", description: "Présentez votre projet de convoyage transfrontalier pour une étude personnalisée.", url: "https://www.ecmoveauto.com/prestations/convoyage-automobile-europe", type: "article" }
+  openGraph: { title: "Convoyage automobile en Europe", description: "Présentez votre projet de convoyage transfrontalier pour une étude personnalisée.", url: "https://www.ecmoveauto.com/prestations/convoyage-automobile-europe", type: "article" }
 };
 
 export default function ConvoyageAutomobileEuropePage() {
