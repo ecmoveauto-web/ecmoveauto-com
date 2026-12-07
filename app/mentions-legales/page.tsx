@@ -44,15 +44,15 @@ const translations = {
             <br />Numéro de TVA : en cours d’attribution
             <br />
             <br />
-            <strong>Président :</strong> Eric Cloup
+            <strong>Gérant :</strong> Eric Cloup
             <br />
             <br />
             <strong>Téléphone :</strong>{" "}
             <a href="tel:+352691398401">+352 691 398 401</a>
             <br />
             <strong>E-mail :</strong>{" "}
-            <a href="mailto:eric.cloup@ecmoveauto.com">
-              eric.cloup@ecmoveauto.com
+            <a href="mailto:digital@ecmoveauto.com">
+              digital@ecmoveauto.com
             </a>
           </>
         ),
@@ -73,7 +73,7 @@ const translations = {
         content: (
           <>
             Le directeur de la publication est <strong>Eric Cloup</strong>,
-            Président de EC MOVE AUTO.
+            Gérant de EC MOVE AUTO.
           </>
         ),
       },
@@ -159,8 +159,8 @@ const translations = {
             <br />
             <a href="tel:+352691398401">+352 691 398 401</a>
             <br />
-            <a href="mailto:eric.cloup@ecmoveauto.com">
-              eric.cloup@ecmoveauto.com
+            <a href="mailto:digital@ecmoveauto.com">
+              digital@ecmoveauto.com
             </a>
           </>
         ),
@@ -209,8 +209,8 @@ const translations = {
             <a href="tel:+352691398401">+352 691 398 401</a>
             <br />
             <strong>Email:</strong>{" "}
-            <a href="mailto:eric.cloup@ecmoveauto.com">
-              eric.cloup@ecmoveauto.com
+            <a href="mailto:digital@ecmoveauto.com">
+              digital@ecmoveauto.com
             </a>
           </>
         ),
@@ -309,8 +309,8 @@ const translations = {
             <br />
             <a href="tel:+352691398401">+352 691 398 401</a>
             <br />
-            <a href="mailto:eric.cloup@ecmoveauto.com">
-              eric.cloup@ecmoveauto.com
+            <a href="mailto:digital@ecmoveauto.com">
+              digital@ecmoveauto.com
             </a>
           </>
         ),
@@ -359,8 +359,8 @@ const translations = {
             <a href="tel:+352691398401">+352 691 398 401</a>
             <br />
             <strong>E-Mail:</strong>{" "}
-            <a href="mailto:eric.cloup@ecmoveauto.com">
-              eric.cloup@ecmoveauto.com
+            <a href="mailto:digital@ecmoveauto.com">
+              digital@ecmoveauto.com
             </a>
           </>
         ),
@@ -464,8 +464,8 @@ const translations = {
             <br />
             <a href="tel:+352691398401">+352 691 398 401</a>
             <br />
-            <a href="mailto:eric.cloup@ecmoveauto.com">
-              eric.cloup@ecmoveauto.com
+            <a href="mailto:digital@ecmoveauto.com">
+              digital@ecmoveauto.com
             </a>
           </>
         ),
@@ -514,8 +514,8 @@ const translations = {
             <a href="tel:+352691398401">+352 691 398 401</a>
             <br />
             <strong>E-Mail:</strong>{" "}
-            <a href="mailto:eric.cloup@ecmoveauto.com">
-              eric.cloup@ecmoveauto.com
+            <a href="mailto:digital@ecmoveauto.com">
+              digital@ecmoveauto.com
             </a>
           </>
         ),
@@ -619,8 +619,8 @@ const translations = {
             <br />
             <a href="tel:+352691398401">+352 691 398 401</a>
             <br />
-            <a href="mailto:eric.cloup@ecmoveauto.com">
-              eric.cloup@ecmoveauto.com
+            <a href="mailto:digital@ecmoveauto.com">
+              digital@ecmoveauto.com
             </a>
           </>
         ),
