@@ -231,6 +231,7 @@ export default function FaqPage() {
         <nav>
           <Link href="/">{t.home}</Link>
           <Link href="/services">{t.services}</Link>
+          <Link href="/jobs">{language === "FR" ? "Emploi" : language === "EN" ? "Jobs" : language === "DE" ? "Karriere" : "Aarbecht"}</Link>
           <Link href="/devis">{t.quote}</Link>
           <Link href="/contact">{t.contact}</Link>
         </nav>
