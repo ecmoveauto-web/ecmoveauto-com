@@ -168,11 +168,11 @@ export default function JobsPage() {
                 </label>
                 <label>
                   {tr("Domaine souhaité","Preferred area","Gewünschter Bereich","Gewënschte Beräich")}
-                  <select name="domaine" defaultValue="Convoyage automobile"Convoyage automobile","Vehicle delivery","Fahrzeugüberführung","Autoconvoyage")}">
+                  <select name="domaine" defaultValue="Convoyage automobile">
                     <option>{tr("Convoyage automobile","Vehicle delivery","Fahrzeugüberführung","Autoconvoyage")}</option>
-                    <option>Opérations et logistique</option>
-                    <option>Partenariat / prestation</option>
-                    <option>Autre / candidature libre</option>
+                    <option>{tr("Opérations et logistique","Operations and logistics","Betrieb und Logistik","Operatiounen a Logistik")}</option>
+                    <option>{tr("Partenariat / prestation","Partnership / services","Partnerschaft / Dienstleistung","Partnerschaft / Prestatioun")}</option>
+                    <option>{tr("Autre / candidature libre","Other / open application","Sonstiges / Initiativbewerbung","Aneres / spontan Bewerbung")}</option>
                   </select>
                 </label>
               </div>
@@ -185,7 +185,7 @@ export default function JobsPage() {
                   required
                   minLength={20}
                   maxLength={5000}
-                  placeholder="Parlez-nous de votre expérience et de vos disponibilités."Parlez-nous de votre expérience, de vos disponibilités et de ce que vous aimeriez apporter à EC MOVE AUTO.","Tell us about your experience, availability and what you would bring to EC MOVE AUTO.","Berichten Sie uns über Ihre Erfahrung, Verfügbarkeit und darüber, was Sie bei EC MOVE AUTO einbringen möchten.","Erzielt eis vun Ärer Erfahrung, Ärer Disponibilitéit a wat Dir bei EC MOVE AUTO abrénge wëllt.")}"
+                  placeholder={tr("Parlez-nous de votre expérience, de vos disponibilités et de ce que vous aimeriez apporter à EC MOVE AUTO.","Tell us about your experience, availability and what you would bring to EC MOVE AUTO.","Berichten Sie uns über Ihre Erfahrung, Verfügbarkeit und darüber, was Sie bei EC MOVE AUTO einbringen möchten.","Erzielt eis vun Ärer Erfahrung, Ärer Disponibilitéit a wat Dir bei EC MOVE AUTO abrénge wëllt.")}nous de votre expérience, de vos disponibilités et de ce que vous aimeriez apporter à EC MOVE AUTO.","Tell us about your experience, availability and what you would bring to EC MOVE AUTO.","Berichten Sie uns über Ihre Erfahrung, Verfügbarkeit und darüber, was Sie bei EC MOVE AUTO einbringen möchten.","Erzielt eis vun Ärer Erfahrung, Ärer Disponibilitéit a wat Dir bei EC MOVE AUTO abrénge wëllt.")}"
                 />
               </label>
 
@@ -216,7 +216,7 @@ export default function JobsPage() {
               {error && <p className="form-error" role="alert">{error}</p>}
 
               <button type="submit" className="button button-primary" disabled={sending}>
-                {sending ? "Envoi en cours..." : tr("Envoyer ma candidature","Send my application","Bewerbung senden","Bewerbung schécken")}}
+                {sending ? "Envoi en cours..." : tr("Envoyer ma candidature","Send my application","Bewerbung senden","Bewerbung schécken")}
               </button>
               <p className="jobs-form-footnote">Les champs marqués d'un * sont obligatoires.</p>
             </form>
