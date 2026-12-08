@@ -76,10 +76,7 @@ export default function JobsPage() {
           <p className="eyebrow">{tr("REJOIGNEZ EC MOVE AUTO","JOIN EC MOVE AUTO","WERDEN SIE TEIL VON EC MOVE AUTO","GITT DEEL VUN EC MOVE AUTO")}</p>
           <h1>{tr("Faites avancer votre parcours avec nous.","Move your career forward with us.","Gestalten Sie Ihren beruflichen Weg mit uns.","Entwéckelt Äre beruffleche Wee mat eis.")}</h1>
           <p>
-            Vous êtes intéressé(e) par le convoyage automobile et les métiers
-            qui accompagnent la mobilité des véhicules ? Présentez-nous votre
-            parcours : nous étudierons votre candidature spontanée selon nos
-            besoins et les missions à venir.
+            {tr("Vous êtes intéressé(e) par le convoyage automobile et les métiers qui accompagnent la mobilité des véhicules ? Présentez-nous votre parcours : nous étudierons votre candidature spontanée selon nos besoins et les missions à venir.","Interested in vehicle delivery and the work that keeps vehicles moving? Tell us about your background. We review unsolicited applications according to our needs and upcoming assignments.","Interessieren Sie sich für Fahrzeugüberführungen und die damit verbundenen Tätigkeiten? Erzählen Sie uns von Ihrem Werdegang. Wir prüfen Initiativbewerbungen entsprechend unserem Bedarf und zukünftigen Aufträgen.","Interesséiert Dir Iech fir den Autoconvoyage an déi berufflech Aktivitéiten ronderëm d'Gefiermobilitéit? Erzielt eis vun Ärem Parcours. Mir kucken eis spontan Bewerbungen no eise Besoinen an de kommende Missiounen un.")}
           </p>
           <a href="#candidature" className="button button-primary">
             {tr("Déposer ma candidature","Submit an application","Bewerbung einreichen","Bewerbung schécken")}
@@ -102,31 +99,26 @@ export default function JobsPage() {
             <span>01</span>
             <h2>{tr("Convoyage automobile","Vehicle delivery","Fahrzeugüberführung","Autoconvoyage")}</h2>
             <p>
-              Vous avez une expérience de conduite sérieuse, le sens des
-              responsabilités et le goût du travail soigné.
+              {tr("Vous avez une expérience de conduite sérieuse, le sens des responsabilités et le goût du travail soigné.","You have a solid driving record, a strong sense of responsibility and take pride in careful work.","Sie verfügen über sichere Fahrpraxis, Verantwortungsbewusstsein und arbeiten sorgfältig.","Dir hutt eng sécher Fuererfarung, Verantwortungsbewosstsinn a schafft suergfälteg.")}
             </p>
           </article>
           <article className="jobs-profile-card">
             <span>02</span>
             <h2>{tr("Opérations & logistique","Operations & logistics","Betrieb & Logistik","Operatiounen & Logistik")}</h2>
             <p>
-              Vous savez organiser, coordonner et suivre des missions avec
-              méthode, fiabilité et réactivité.
+              {tr("Vous savez organiser, coordonner et suivre des missions avec méthode, fiabilité et réactivité.","You can organise, coordinate and track assignments methodically, reliably and responsively.","Sie können Aufträge strukturiert, zuverlässig und reaktionsschnell organisieren und koordinieren.","Dir kënnt Missiounen organiséieren, koordinéieren a verlässlich suivéieren.")}
             </p>
           </article>
           <article className="jobs-profile-card">
             <span>03</span>
             <h2>{tr("Partenariats & services","Partnerships & services","Partnerschaften & Dienstleistungen","Partnerschaften & Servicer")}</h2>
             <p>
-              Vous souhaitez proposer une collaboration ou apporter une
-              compétence utile à notre activité.
+              {tr("Vous souhaitez proposer une collaboration ou apporter une compétence utile à notre activité.","You would like to collaborate or contribute skills that support our business.","Sie möchten eine Zusammenarbeit vorschlagen oder nützliche Kompetenzen einbringen.","Dir wëllt eng Zesummenaarbecht proposéieren oder nëtzlech Kompetenzen abréngen.")}
             </p>
           </article>
         </div>
         <p className="jobs-disclaimer">
-          Cette page permet de déposer une candidature spontanée. Elle ne
-          constitue pas l'annonce d'un poste actuellement ouvert ni une
-          promesse d'embauche ou de mission.
+          {tr("Cette page permet de déposer une candidature spontanée. Elle ne constitue pas l'annonce d'un poste actuellement ouvert ni une promesse d'embauche ou de mission.","This page is for unsolicited applications. It is not an advertisement for a currently open position or a promise of employment or assignments.","Diese Seite dient der Übermittlung von Initiativbewerbungen. Sie ist keine Anzeige für eine aktuell offene Stelle und kein Beschäftigungs- oder Auftragsversprechen.","Dës Säit ass fir spontan Bewerbungen. Si ass keng Annonce fir eng aktuell fräi Plaz a keng Garantie fir eng Astellung oder Missioun.")}
         </p>
       </section>
 
@@ -135,12 +127,10 @@ export default function JobsPage() {
           <p className="eyebrow">{tr("CANDIDATURE SPONTANÉE","UNSOLICITED APPLICATION","INITIATIVBEWERBUNG","SPONTAN BEWERBUNG")}</p>
           <h2>{tr("Présentez-vous.","Tell us about yourself.","Stellen Sie sich vor.","Stellt Iech vir.")}</h2>
           <p>
-            Renseignez les informations ci-dessous. Vous pouvez joindre votre
-            CV au format PDF, DOC ou DOCX. Votre candidature sera transmise à
-            notre équipe à l'adresse contact@ecmoveauto.com.
+            {tr("Renseignez les informations ci-dessous. Vous pouvez joindre votre CV au format PDF, DOC ou DOCX. Votre candidature sera transmise à notre équipe à l'adresse contact@ecmoveauto.com.","Complete the information below. You may attach your CV in PDF, DOC or DOCX format. Your application will be sent to our team at contact@ecmoveauto.com.","Füllen Sie die folgenden Angaben aus. Sie können Ihren Lebenslauf als PDF, DOC oder DOCX beifügen. Ihre Bewerbung wird an unser Team unter contact@ecmoveauto.com übermittelt.","Fëllt déi folgend Informatiounen aus. Dir kënnt Äre CV als PDF, DOC oder DOCX bäifügen. Är Bewerbung gëtt un eist Team op contact@ecmoveauto.com geschéckt.")}
           </p>
           <p className="jobs-contact-note">
-            Une question avant de postuler ? Écrivez-nous à{" "}
+            {tr("Une question avant de postuler ? Écrivez-nous à","Have a question before applying? Email us at","Noch eine Frage vor Ihrer Bewerbung? Schreiben Sie uns an","Hutt Dir eng Fro virun der Bewerbung? Schreift eis op")}{" "}
             <a href="mailto:contact@ecmoveauto.com">contact@ecmoveauto.com</a>.
           </p>
         </div>
@@ -148,12 +138,10 @@ export default function JobsPage() {
         <div className="jobs-form-card">
           {sent ? (
             <div className="quote-success" role="status">
-              <p className="eyebrow">CANDIDATURE ENVOYÉE</p>
-              <h2>Merci pour votre intérêt.</h2>
+              <p className="eyebrow">{tr("CANDIDATURE ENVOYÉE","APPLICATION SENT","BEWERBUNG GESENDET","BEWERBUNG GESCHÉCKT")}</p>
+              <h2>{tr("Merci pour votre intérêt.","Thank you for your interest.","Vielen Dank für Ihr Interesse.","Merci fir Ären Interessi.")}</h2>
               <p>
-                Votre candidature a bien été transmise à EC MOVE AUTO. Nous
-                l'examinerons en fonction de nos besoins et reviendrons vers
-                vous si votre profil correspond à une opportunité.
+                {tr("Votre candidature a bien été transmise à EC MOVE AUTO. Nous l'examinerons en fonction de nos besoins et reviendrons vers vous si votre profil correspond à une opportunité.","Your application has been sent to EC MOVE AUTO. We will review it based on our needs and contact you if your profile matches an opportunity.","Ihre Bewerbung wurde an EC MOVE AUTO übermittelt. Wir prüfen sie entsprechend unserem Bedarf und melden uns, wenn Ihr Profil zu einer Möglichkeit passt.","Är Bewerbung gouf un EC MOVE AUTO geschéckt. Mir préiwen se no eise Besoinen a melle eis, wann Äre Profil zu enger Méiglechkeet passt.")}
               </p>
               <button
                 type="button"
@@ -197,7 +185,7 @@ export default function JobsPage() {
                   required
                   minLength={20}
                   maxLength={5000}
-                  placeholder="Parlez-nous de votre expérience, de vos disponibilités et de ce que vous aimeriez apporter à EC MOVE AUTO."
+                  placeholder="{tr("Parlez-nous de votre expérience, de vos disponibilités et de ce que vous aimeriez apporter à EC MOVE AUTO.","Tell us about your experience, availability and what you would bring to EC MOVE AUTO.","Berichten Sie uns über Ihre Erfahrung, Verfügbarkeit und darüber, was Sie bei EC MOVE AUTO einbringen möchten.","Erzielt eis vun Ärer Erfahrung, Ärer Disponibilitéit a wat Dir bei EC MOVE AUTO abrénge wëllt.")}"
                 />
               </label>
 
