@@ -60,14 +60,13 @@ export default function JobsPage() {
         <nav aria-label="Navigation principale">
           <Link href="/">{tr("Accueil","Home","Startseite","Accueil")}</Link>
           <Link href="/services">{tr("Services","Services","Leistungen","Servicer")}</Link>
-          <Link href="/jobs" aria-current="page">{tr("Emploi","Careers","Karriere","Aarbecht")}</Link>
+          <Link href="/jobs" aria-current="page">{tr("Jobs","Jobs","Jobs","Jobs")}</Link>
           <Link href="/contact">{tr("Contact","Contact","Kontakt","Kontakt")}</Link>
         </nav>
         <div className="language-selector">
           <select value={language} onChange={(event) => setLanguage(event.target.value as "FR" | "EN" | "DE" | "LB")} aria-label="Choisir la langue">
             <option value="FR">🇫🇷 Français</option><option value="EN">🇬🇧 English</option><option value="DE">🇩🇪 Deutsch</option><option value="LB">🇱🇺 Lëtzebuergesch</option>
           </select>
-          <Link href="/devis" className="button button-primary">{tr("Demander un devis","Request a quote","Angebot anfordern","En Devis ufroen")}</Link>
         </div>
       </header>
 
