@@ -139,6 +139,11 @@ nav a:hover {
   justify-content: flex-end;
 }
 
+.jobs-page .language-selector select {
+  min-width: 190px;
+  width: 190px;
+}
+
 .language-selector select {
   width: 100%;
   max-width: 190px;
