@@ -185,7 +185,7 @@ export default function JobsPage() {
                   required
                   minLength={20}
                   maxLength={5000}
-                  placeholder={tr("Parlez-nous de votre expérience, de vos disponibilités et de ce que vous aimeriez apporter à EC MOVE AUTO.","Tell us about your experience, availability and what you would bring to EC MOVE AUTO.","Berichten Sie uns über Ihre Erfahrung, Verfügbarkeit und darüber, was Sie bei EC MOVE AUTO einbringen möchten.","Erzielt eis vun Ärer Erfahrung, Ärer Disponibilitéit a wat Dir bei EC MOVE AUTO abrénge wëllt.")}nous de votre expérience, de vos disponibilités et de ce que vous aimeriez apporter à EC MOVE AUTO.","Tell us about your experience, availability and what you would bring to EC MOVE AUTO.","Berichten Sie uns über Ihre Erfahrung, Verfügbarkeit und darüber, was Sie bei EC MOVE AUTO einbringen möchten.","Erzielt eis vun Ärer Erfahrung, Ärer Disponibilitéit a wat Dir bei EC MOVE AUTO abrénge wëllt.")}"
+                  placeholder={language === "EN" ? "Tell us about your experience and availability." : language === "DE" ? "Berichten Sie uns über Ihre Erfahrung und Verfügbarkeit." : language === "LB" ? "Erzielt eis vun Ärer Erfahrung an Disponibilitéit." : "Parlez-nous de votre expérience et de vos disponibilités."}
                 />
               </label>
 
