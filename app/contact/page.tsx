@@ -29,11 +29,16 @@ const translations = {
     phoneLabel: "Téléphone – Luxembourg",
     francePhoneLabel: "Téléphone – France",
     emailLabel: "E-mail",
-    addressLabel: "Siège social",
+    addressLabel: "Siège social – Luxembourg",
+    franceAddressLabel: "Adresse en France",
+    luxembourgSection: "Coordonnées au Luxembourg",
+    franceSection: "Coordonnées en France",
     phone: "+352 691 398 401",
     francePhone: "+33 6 32 15 52 35",
     email: "contact@ecmoveauto.com",
     address: "10A, rue du Puits, L-2355 Luxembourg, Luxembourg",
+    franceAddress: "59 rue de Ponthieu, Office 326, 75008 Paris, France",
+    franceAddress: "59 rue de Ponthieu, Bureau 326, 75008 Paris, France",
     quote: "Demander un devis",
     hoursTitle: "Disponibilité",
     hours:
@@ -59,7 +64,10 @@ const translations = {
     phoneLabel: "Phone – Luxembourg",
     francePhoneLabel: "Phone – France",
     emailLabel: "Email",
-    addressLabel: "Registered office",
+    addressLabel: "Registered office – Luxembourg",
+    franceAddressLabel: "Address in France",
+    luxembourgSection: "Contact details in Luxembourg",
+    franceSection: "Contact details in France",
     phone: "+352 691 398 401",
     francePhone: "+33 6 32 15 52 35",
     email: "contact@ecmoveauto.com",
@@ -89,11 +97,15 @@ const translations = {
     phoneLabel: "Telefon – Luxemburg",
     francePhoneLabel: "Telefon – Frankreich",
     emailLabel: "E-Mail",
-    addressLabel: "Firmensitz",
+    addressLabel: "Firmensitz – Luxemburg",
+    franceAddressLabel: "Anschrift in Frankreich",
+    luxembourgSection: "Kontaktdaten in Luxemburg",
+    franceSection: "Kontaktdaten in Frankreich",
     phone: "+352 691 398 401",
     francePhone: "+33 6 32 15 52 35",
     email: "contact@ecmoveauto.com",
     address: "10A, rue du Puits, L-2355 Luxembourg, Luxemburg",
+    franceAddress: "59 rue de Ponthieu, Büro 326, 75008 Paris, Frankreich",
     quote: "Angebot anfordern",
     hoursTitle: "Verfügbarkeit",
     hours:
@@ -119,11 +131,15 @@ const translations = {
     phoneLabel: "Telefon – Lëtzebuerg",
     francePhoneLabel: "Telefon – Frankräich",
     emailLabel: "E-Mail",
-    addressLabel: "Sëtz vun der Gesellschaft",
+    addressLabel: "Gesellschaftssëtz – Lëtzebuerg",
+    franceAddressLabel: "Adress a Frankräich",
+    luxembourgSection: "Kontaktdaten zu Lëtzebuerg",
+    franceSection: "Kontaktdaten a Frankräich",
     phone: "+352 691 398 401",
     francePhone: "+33 6 32 15 52 35",
     email: "contact@ecmoveauto.com",
     address: "10A, rue du Puits, L-2355 Luxembourg, Lëtzebuerg",
+    franceAddress: "59 rue de Ponthieu, Bureau 326, 75008 Paris, Frankräich",
     quote: "En Devis ufroen",
     hoursTitle: "Disponibilitéit",
     hours:
@@ -221,30 +237,21 @@ export default function ContactPage() {
       </section>
 
       <section className="contact-information">
-        <div className="contact-card contact-card-country">
-          <span>01</span>
-          <p className="contact-country-label">🇱🇺 Luxembourg</p>
-          <h2>{t.phoneLabel}</h2>
-          <a href="tel:+352691398401">{t.phone}</a>
+        <div className="contact-location-group">
+          <h2 className="contact-location-title">🇱🇺 {t.luxembourgSection}</h2>
+          <div className="contact-location-cards">
+            <div className="contact-card"><span>01</span><h3>{t.phoneLabel}</h3><a href="tel:+352691398401">{t.phone}</a></div>
+            <div className="contact-card"><span>02</span><h3>{t.emailLabel}</h3><a href={`mailto:${t.email}`}>{t.email}</a></div>
+            <div className="contact-card"><span>03</span><h3>{t.addressLabel}</h3><p>{t.address}</p></div>
+          </div>
         </div>
-
-        <div className="contact-card contact-card-country contact-card-france">
-          <span>02</span>
-          <p className="contact-country-label">🇫🇷 France</p>
-          <h2>{t.francePhoneLabel}</h2>
-          <a href="tel:+33632155235">{t.francePhone}</a>
-        </div>
-
-        <div className="contact-card contact-card-general">
-          <span>03</span>
-          <h2>{t.emailLabel}</h2>
-          <a href={`mailto:${t.email}`}>{t.email}</a>
-        </div>
-
-        <div className="contact-card contact-card-general">
-          <span>04</span>
-          <h2>{t.addressLabel}</h2>
-          <p>{t.address}</p>
+        <div className="contact-location-group contact-location-group-france">
+          <h2 className="contact-location-title">🇫🇷 {t.franceSection}</h2>
+          <div className="contact-location-cards">
+            <div className="contact-card"><span>05</span><h3>{t.francePhoneLabel}</h3><a href="tel:+33632155235">{t.francePhone}</a></div>
+            <div className="contact-card"><span>06</span><h3>{t.emailLabel}</h3><a href={`mailto:${t.email}`}>{t.email}</a></div>
+            <div className="contact-card"><span>07</span><h3>{t.franceAddressLabel}</h3><p>{t.franceAddress}</p></div>
+          </div>
         </div>
       </section>
 
