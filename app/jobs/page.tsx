@@ -6,7 +6,9 @@ import { FormEvent, useState } from "react";
 import FooterPhones from "@/components/FooterPhones";
 
 export default function JobsPage() {
+  const [language, setLanguage] = useState<"FR" | "EN" | "DE" | "LB">("FR");
   const [sending, setSending] = useState(false);
+  const tr = (fr: string, en: string, de: string, lb: string) => ({FR:fr,EN:en,DE:de,LB:lb}[language]);
   const [sent, setSent] = useState(false);
   const [error, setError] = useState("");
 
@@ -56,20 +58,23 @@ export default function JobsPage() {
           </Link>
         </div>
         <nav aria-label="Navigation principale">
-          <Link href="/">Accueil</Link>
-          <Link href="/services">Services</Link>
-          <Link href="/jobs" aria-current="page">Emploi</Link>
-          <Link href="/contact">Contact</Link>
+          <Link href="/">{tr("Accueil","Home","Startseite","Accueil")}</Link>
+          <Link href="/services">{tr("Services","Services","Leistungen","Servicer")}</Link>
+          <Link href="/jobs" aria-current="page">{tr("Emploi","Careers","Karriere","Aarbecht")}</Link>
+          <Link href="/contact">{tr("Contact","Contact","Kontakt","Kontakt")}</Link>
         </nav>
         <div className="language-selector">
-          <Link href="/devis" className="button button-primary">Demander un devis</Link>
+          <select value={language} onChange={(event) => setLanguage(event.target.value as "FR" | "EN" | "DE" | "LB")} aria-label="Choisir la langue">
+            <option value="FR">🇫🇷 Français</option><option value="EN">🇬🇧 English</option><option value="DE">🇩🇪 Deutsch</option><option value="LB">🇱🇺 Lëtzebuergesch</option>
+          </select>
+          <Link href="/devis" className="button button-primary">{tr("Demander un devis","Request a quote","Angebot anfordern","En Devis ufroen")}</Link>
         </div>
       </header>
 
       <section className="jobs-hero">
         <div className="jobs-hero-content">
-          <p className="eyebrow">REJOIGNEZ EC MOVE AUTO</p>
-          <h1>Faites avancer votre parcours avec nous.</h1>
+          <p className="eyebrow">{tr("REJOIGNEZ EC MOVE AUTO","JOIN EC MOVE AUTO","WERDEN SIE TEIL VON EC MOVE AUTO","GITT DEEL VUN EC MOVE AUTO")}</p>
+          <h1>{tr("Faites avancer votre parcours avec nous.","Move your career forward with us.","Gestalten Sie Ihren beruflichen Weg mit uns.","Entwéckelt Äre beruffleche Wee mat eis.")}</h1>
           <p>
             Vous êtes intéressé(e) par le convoyage automobile et les métiers
             qui accompagnent la mobilité des véhicules ? Présentez-nous votre
@@ -77,7 +82,7 @@ export default function JobsPage() {
             besoins et les missions à venir.
           </p>
           <a href="#candidature" className="button button-primary">
-            Déposer ma candidature
+            {tr("Déposer ma candidature","Submit an application","Bewerbung einreichen","Bewerbung schécken")}
           </a>
         </div>
         <div className="jobs-hero-panel">
@@ -89,13 +94,13 @@ export default function JobsPage() {
 
       <section className="jobs-values">
         <div className="section-title">
-          <p>LES PROFILS QUI NOUS INTÉRESSENT</p>
-          <h2>Construisons les prochaines missions ensemble.</h2>
+          <p>{tr("LES PROFILS QUI NOUS INTÉRESSENT","WHO WE ARE LOOKING FOR","WEN WIR SUCHEN","D’PROFILLER DÉI EIS INTERESSÉIEREN")}</p>
+          <h2>{tr("Construisons les prochaines missions ensemble.","Let’s prepare for the next assignments together.","Gestalten wir gemeinsam die nächsten Aufträge.","Loosst eis déi nächst Missiounen zesumme virbereeden.")}</h2>
         </div>
         <div className="jobs-profile-grid">
           <article className="jobs-profile-card">
             <span>01</span>
-            <h2>Convoyage automobile</h2>
+            <h2>{tr("Convoyage automobile","Vehicle delivery","Fahrzeugüberführung","Autoconvoyage")}</h2>
             <p>
               Vous avez une expérience de conduite sérieuse, le sens des
               responsabilités et le goût du travail soigné.
@@ -103,7 +108,7 @@ export default function JobsPage() {
           </article>
           <article className="jobs-profile-card">
             <span>02</span>
-            <h2>Opérations & logistique</h2>
+            <h2>{tr("Opérations & logistique","Operations & logistics","Betrieb & Logistik","Operatiounen & Logistik")}</h2>
             <p>
               Vous savez organiser, coordonner et suivre des missions avec
               méthode, fiabilité et réactivité.
@@ -111,7 +116,7 @@ export default function JobsPage() {
           </article>
           <article className="jobs-profile-card">
             <span>03</span>
-            <h2>Partenariats & services</h2>
+            <h2>{tr("Partenariats & services","Partnerships & services","Partnerschaften & Dienstleistungen","Partnerschaften & Servicer")}</h2>
             <p>
               Vous souhaitez proposer une collaboration ou apporter une
               compétence utile à notre activité.
@@ -127,8 +132,8 @@ export default function JobsPage() {
 
       <section id="candidature" className="jobs-form-section">
         <div className="jobs-form-intro">
-          <p className="eyebrow">CANDIDATURE SPONTANÉE</p>
-          <h2>Présentez-vous.</h2>
+          <p className="eyebrow">{tr("CANDIDATURE SPONTANÉE","UNSOLICITED APPLICATION","INITIATIVBEWERBUNG","SPONTAN BEWERBUNG")}</p>
+          <h2>{tr("Présentez-vous.","Tell us about yourself.","Stellen Sie sich vor.","Stellt Iech vir.")}</h2>
           <p>
             Renseignez les informations ci-dessous. Vous pouvez joindre votre
             CV au format PDF, DOC ou DOCX. Votre candidature sera transmise à
@@ -155,28 +160,28 @@ export default function JobsPage() {
                 className="button button-secondary"
                 onClick={() => setSent(false)}
               >
-                Envoyer une autre candidature
+                {tr("Envoyer une autre candidature","Send another application","Weitere Bewerbung senden","Eng weider Bewerbung schécken")}
               </button>
             </div>
           ) : (
             <form className="jobs-form" onSubmit={handleSubmit}>
               <div className="form-grid">
                 <label>
-                  Nom et prénom *
+                  {tr("Nom et prénom *","Full name *","Vor- und Nachname *","Vir- a Familljennumm *")}
                   <input name="nom" type="text" autoComplete="name" required maxLength={120} />
                 </label>
                 <label>
-                  Adresse e-mail *
+                  {tr("Adresse e-mail *","Email address *","E-Mail-Adresse *","E-Mail-Adress *")}
                   <input name="email" type="email" autoComplete="email" required maxLength={254} />
                 </label>
                 <label>
-                  Téléphone
+                  {tr("Téléphone","Phone","Telefon","Telefon")}
                   <input name="telephone" type="tel" autoComplete="tel" maxLength={40} />
                 </label>
                 <label>
-                  Domaine souhaité
-                  <select name="domaine" defaultValue="Convoyage automobile">
-                    <option>Convoyage automobile</option>
+                  {tr("Domaine souhaité","Preferred area","Gewünschter Bereich","Gewënschte Beräich")}
+                  <select name="domaine" defaultValue="{tr("Convoyage automobile","Vehicle delivery","Fahrzeugüberführung","Autoconvoyage")}">
+                    <option>{tr("Convoyage automobile","Vehicle delivery","Fahrzeugüberführung","Autoconvoyage")}</option>
                     <option>Opérations et logistique</option>
                     <option>Partenariat / prestation</option>
                     <option>Autre / candidature libre</option>
@@ -185,7 +190,7 @@ export default function JobsPage() {
               </div>
 
               <label className="jobs-full-width">
-                Votre présentation *
+                {tr("Votre présentation *","Your introduction *","Ihre Vorstellung *","Är Presentatioun *")}
                 <textarea
                   name="message"
                   rows={6}
@@ -197,7 +202,7 @@ export default function JobsPage() {
               </label>
 
               <label className="jobs-file-field">
-                CV (facultatif, PDF, DOC ou DOCX — 5 Mo maximum)
+                {tr("CV (facultatif, PDF, DOC ou DOCX — 5 Mo maximum)","CV (optional, PDF, DOC or DOCX — max 5 MB)","Lebenslauf (optional, PDF, DOC oder DOCX — max. 5 MB)","CV (optional, PDF, DOC oder DOCX — max. 5 MB)")}
                 <input name="cv" type="file" accept=".pdf,.doc,.docx,application/pdf,application/msword,application/vnd.openxmlformats-officedocument.wordprocessingml.document" />
               </label>
 
@@ -223,7 +228,7 @@ export default function JobsPage() {
               {error && <p className="form-error" role="alert">{error}</p>}
 
               <button type="submit" className="button button-primary" disabled={sending}>
-                {sending ? "Envoi en cours..." : "Envoyer ma candidature"}
+                {sending ? "Envoi en cours..." : "{tr("Envoyer ma candidature","Send my application","Bewerbung senden","Bewerbung schécken")}"}
               </button>
               <p className="jobs-form-footnote">Les champs marqués d'un * sont obligatoires.</p>
             </form>
@@ -234,7 +239,7 @@ export default function JobsPage() {
       <footer id="contact">
         <div>
           <strong>EC MOVE AUTO</strong>
-          <p>Convoyage automobile professionnel au Luxembourg et en Europe.</p>
+          <p>{tr("Convoyage automobile","Vehicle delivery","Fahrzeugüberführung","Autoconvoyage")} professionnel au Luxembourg et en Europe.</p>
           <FooterPhones />
         </div>
         <div className="footer-links">
