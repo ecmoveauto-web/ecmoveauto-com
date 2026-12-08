@@ -83,8 +83,8 @@ export default function JobsPage() {
         </div>
         <div className="jobs-hero-panel">
           <span className="jobs-panel-number">EC</span>
-          <p>MOVE WITH CONFIDENCE</p>
-          <strong>Le professionnalisme au cœur de chaque trajet.</strong>
+          <p>{tr("AVANCEZ EN CONFIANCE","MOVE WITH CONFIDENCE","MIT VERTRAUEN UNTERWEGS","ME MAT VERTRAUE WEIDER")}</p>
+          <strong>{tr("Le professionnalisme au cœur de chaque trajet.","Professionalism at the heart of every journey.","Professionalität im Mittelpunkt jeder Fahrt.","Professionalismus am Häerz vun all Fahrt.")}</strong>
         </div>
       </section>
 
