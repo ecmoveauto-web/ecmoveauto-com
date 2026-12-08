@@ -1191,12 +1191,47 @@ footer a:hover {
     clamp(20px, 8vw, 110px);
 
   display: grid;
-
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 20px;
-
   background: var(--background);
+}
+
+.contact-card-country {
+  position: relative;
+  border-top: 2px solid var(--gold);
+}
+
+.contact-card-france {
+  border-left: 1px solid rgba(201, 164, 106, 0.5);
+}
+
+.contact-country-label {
+  margin: 18px 0 -30px;
+  color: var(--gold-light);
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+}
+
+.contact-card-general {
+  border-left: 1px solid var(--border);
+}
+
+@media (max-width: 1100px) {
+  .contact-information {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 620px) {
+  .contact-information {
+    grid-template-columns: 1fr;
+  }
+
+  .contact-card-france,
+  .contact-card-general {
+    border-left: 1px solid var(--border);
+  }
 }
 
 .contact-card {
