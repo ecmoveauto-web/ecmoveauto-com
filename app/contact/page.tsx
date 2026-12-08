@@ -26,10 +26,12 @@ const translations = {
     title: "Parlons de votre prochaine mission.",
     intro:
       "Une question, une demande de convoyage ou un besoin spécifique ? EC MOVE AUTO est à votre écoute.",
-    phoneLabel: "Téléphone",
+    phoneLabel: "Téléphone – Luxembourg",
+    francePhoneLabel: "Téléphone – France",
     emailLabel: "E-mail",
     addressLabel: "Siège social",
     phone: "+352 691 398 401",
+    francePhone: "+33 6 32 15 52 35",
     email: "contact@ecmoveauto.com",
     address: "10A, rue du Puits, L-2355 Luxembourg, Luxembourg",
     quote: "Demander un devis",
@@ -54,10 +56,12 @@ const translations = {
     title: "Let's talk about your next mission.",
     intro:
       "A question, a vehicle delivery request or a specific requirement? EC MOVE AUTO is here to help.",
-    phoneLabel: "Phone",
+    phoneLabel: "Phone – Luxembourg",
+    francePhoneLabel: "Phone – France",
     emailLabel: "Email",
     addressLabel: "Registered office",
     phone: "+352 691 398 401",
+    francePhone: "+33 6 32 15 52 35",
     email: "contact@ecmoveauto.com",
     address: "10A, rue du Puits, L-2355 Luxembourg, Luxembourg",
     quote: "Request a quote",
@@ -82,10 +86,12 @@ const translations = {
     title: "Sprechen wir über Ihren nächsten Auftrag.",
     intro:
       "Eine Frage, eine Fahrzeugüberführung oder ein besonderer Bedarf? EC MOVE AUTO ist für Sie da.",
-    phoneLabel: "Telefon",
+    phoneLabel: "Telefon – Luxemburg",
+    francePhoneLabel: "Telefon – Frankreich",
     emailLabel: "E-Mail",
     addressLabel: "Firmensitz",
     phone: "+352 691 398 401",
+    francePhone: "+33 6 32 15 52 35",
     email: "contact@ecmoveauto.com",
     address: "10A, rue du Puits, L-2355 Luxembourg, Luxemburg",
     quote: "Angebot anfordern",
@@ -110,10 +116,12 @@ const translations = {
     title: "Schwätze mir iwwer Är nächst Missioun.",
     intro:
       "Eng Fro, en Autoconvoyage oder e spezielle Besoin? EC MOVE AUTO ass fir Iech do.",
-    phoneLabel: "Telefon",
+    phoneLabel: "Telefon – Lëtzebuerg",
+    francePhoneLabel: "Telefon – Frankräich",
     emailLabel: "E-Mail",
     addressLabel: "Sëtz vun der Gesellschaft",
     phone: "+352 691 398 401",
+    francePhone: "+33 6 32 15 52 35",
     email: "contact@ecmoveauto.com",
     address: "10A, rue du Puits, L-2355 Luxembourg, Lëtzebuerg",
     quote: "En Devis ufroen",
@@ -213,20 +221,28 @@ export default function ContactPage() {
       </section>
 
       <section className="contact-information">
-        <div className="contact-card">
+        <div className="contact-card contact-card-country">
           <span>01</span>
+          <p className="contact-country-label">🇱🇺 Luxembourg</p>
           <h2>{t.phoneLabel}</h2>
           <a href="tel:+352691398401">{t.phone}</a>
         </div>
 
-        <div className="contact-card">
+        <div className="contact-card contact-card-country contact-card-france">
           <span>02</span>
+          <p className="contact-country-label">🇫🇷 France</p>
+          <h2>{t.francePhoneLabel}</h2>
+          <a href="tel:+33632155235">{t.francePhone}</a>
+        </div>
+
+        <div className="contact-card contact-card-general">
+          <span>03</span>
           <h2>{t.emailLabel}</h2>
           <a href={`mailto:${t.email}`}>{t.email}</a>
         </div>
 
-        <div className="contact-card">
-          <span>03</span>
+        <div className="contact-card contact-card-general">
+          <span>04</span>
           <h2>{t.addressLabel}</h2>
           <p>{t.address}</p>
         </div>
