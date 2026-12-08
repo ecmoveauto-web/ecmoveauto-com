@@ -71,6 +71,7 @@ const translations = {
     francePhone: "+33 6 32 15 52 35",
     email: "contact@ecmoveauto.com",
     address: "10A, rue du Puits, L-2355 Luxembourg, Luxembourg",
+    franceAddress: "59 rue de Ponthieu, Office 326, 75008 Paris, France",
     quote: "Request a quote",
     hoursTitle: "Availability",
     hours:
