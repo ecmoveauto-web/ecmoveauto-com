@@ -37,7 +37,6 @@ const translations = {
     francePhone: "+33 6 32 15 52 35",
     email: "contact@ecmoveauto.com",
     address: "10A, rue du Puits, L-2355 Luxembourg, Luxembourg",
-    franceAddress: "59 rue de Ponthieu, Office 326, 75008 Paris, France",
     franceAddress: "59 rue de Ponthieu, Bureau 326, 75008 Paris, France",
     quote: "Demander un devis",
     hoursTitle: "Disponibilité",
@@ -248,9 +247,9 @@ export default function ContactPage() {
         <div className="contact-location-group contact-location-group-france">
           <h2 className="contact-location-title">🇫🇷 {t.franceSection}</h2>
           <div className="contact-location-cards">
-            <div className="contact-card"><span>05</span><h3>{t.francePhoneLabel}</h3><a href="tel:+33632155235">{t.francePhone}</a></div>
-            <div className="contact-card"><span>06</span><h3>{t.emailLabel}</h3><a href={`mailto:${t.email}`}>{t.email}</a></div>
-            <div className="contact-card"><span>07</span><h3>{t.franceAddressLabel}</h3><p>{t.franceAddress}</p></div>
+            <div className="contact-card"><span>04</span><h3>{t.francePhoneLabel}</h3><a href="tel:+33632155235">{t.francePhone}</a></div>
+            <div className="contact-card"><span>05</span><h3>{t.emailLabel}</h3><a href={`mailto:${t.email}`}>{t.email}</a></div>
+            <div className="contact-card"><span>06</span><h3>{t.franceAddressLabel}</h3><p>{t.franceAddress}</p></div>
           </div>
         </div>
       </section>
