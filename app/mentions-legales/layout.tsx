@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Mentions légales | EC MOVE AUTO",
+  title: { absolute: "Mentions légales | EC MOVE AUTO" },
   description: "Consultez les informations légales relatives à l'éditeur et à l'hébergement du site EC MOVE AUTO, société établie au Luxembourg.",
   alternates: { canonical: "/mentions-legales" },
   openGraph: {
