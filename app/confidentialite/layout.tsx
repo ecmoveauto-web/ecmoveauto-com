@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import type { ReactNode } from "react";
 
 const pageUrl = "https://www.ecmoveauto.com/confidentialite";
 
@@ -21,3 +22,11 @@ export const metadata: Metadata = {
       "Consultez la politique de confidentialité d'EC MOVE AUTO : informations sur les données personnelles collectées, leur utilisation, leur conservation et vos droits.",
   },
 };
+
+export default function ConfidentialiteLayout({
+  children,
+}: Readonly<{
+  children: ReactNode;
+}>) {
+  return <>{children}</>;
+}
