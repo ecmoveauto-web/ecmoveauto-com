@@ -184,7 +184,7 @@ export default function DevisPage() {
               <label>{t.name}<input type="text" name="nom" autoComplete="name" minLength={2} maxLength={120} required placeholder={t.namePlaceholder} /></label>
               <label>{t.company}<input type="text" name="societe" autoComplete="organization" maxLength={160} placeholder={t.companyPlaceholder} /></label>
               <label>{t.email}<input type="email" name="email" autoComplete="email" maxLength={254} required placeholder={t.emailPlaceholder} /></label>
-              <label>{t.phone}<input type="tel" name="telephone" autoComplete="tel" minLength={7} maxLength={25} pattern="[+0-9().\\s-]{7,25}" required placeholder={t.phonePlaceholder} /></label>
+              <label>{t.phone}<input type="tel" name="telephone" autoComplete="tel" minLength={7} maxLength={25} pattern="[+0-9(). -]{7,25}" required placeholder={t.phonePlaceholder} /></label>
             </div>
 
             <div className="form-section-title"><span>02</span><h2>{t.mission}</h2></div>
