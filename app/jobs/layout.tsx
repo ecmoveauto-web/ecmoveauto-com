@@ -13,3 +13,7 @@ export const metadata: Metadata = {
   },
   twitter: { card: "summary_large_image", title: "Jobs | EC MOVE AUTO", description: "Candidatures spontanées pour de futures missions de convoyage automobile." },
 };
+
+export default function RouteLayout({ children }: Readonly<{ children: React.ReactNode }>) {
+  return <>{children}</>;
+}
