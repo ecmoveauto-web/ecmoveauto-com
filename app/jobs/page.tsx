@@ -27,7 +27,7 @@ export default function JobsPage() {
       const result = await response.json();
 
       if (!response.ok) {
-        throw new Error(result.error || "Impossible d'envoyer votre candidature.");
+        throw new Error(tr("Impossible d'envoyer votre candidature. Réessayez.","We couldn't send your application. Please try again.","Ihre Bewerbung konnte nicht gesendet werden. Bitte versuchen Sie es erneut.","Är Bewerbung konnt net geschéckt ginn. Probéiert w.e.g. nach eng Kéier."));
       }
 
       form.reset();
@@ -36,7 +36,7 @@ export default function JobsPage() {
       setError(
         err instanceof Error
           ? err.message
-          : "Une erreur est survenue. Veuillez réessayer."
+          : tr("Une erreur est survenue. Veuillez réessayer.","Something went wrong. Please try again.","Ein Fehler ist aufgetreten. Bitte versuchen Sie es erneut.","Et ass e Feeler opgetrueden. Probéiert w.e.g. nach eng Kéier.")
       );
     } finally {
       setSending(false);
