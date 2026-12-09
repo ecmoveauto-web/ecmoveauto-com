@@ -197,10 +197,10 @@ export default function JobsPage() {
                 <input type="checkbox" name="consentement" required />
                 <span>
                   {tr(
-                    "J'accepte que les informations et documents transmis soient utilisés par EC MOVE AUTO pour examiner ma candidature. J'ai pris connaissance de la",
-                    "I agree that the information and documents I provide may be used by EC MOVE AUTO to review my application. I have read the",
-                    "Ich bin damit einverstanden, dass die übermittelten Informationen und Unterlagen von EC MOVE AUTO zur Prüfung meiner Bewerbung verwendet werden. Ich habe die",
-                    "Ech sinn domat averstanen, datt déi iwwermëttelt Informatiounen an Dokumenter vun EC MOVE AUTO fir d'Préiwe vu menger Bewerbung benotzt ginn. Ech hunn d"
+                    "J'accepte l'utilisation des informations et documents transmis pour l'examen de ma candidature et confirme avoir lu la politique suivante :",
+                    "I agree that the information and documents I provide may be used to review my application and confirm that I have read the following policy:",
+                    "Ich bin damit einverstanden, dass meine Angaben und Unterlagen zur Prüfung meiner Bewerbung verwendet werden, und bestätige, dass ich die folgende Erklärung gelesen habe:",
+                    "Ech sinn domat averstanen, datt meng Informatiounen an Dokumenter fir d'Préiwe vu menger Bewerbung benotzt ginn, an ech bestätegen, datt ech déi folgend Erklärung gelies hunn:"
                   )}{" "}
                   <Link href="/confidentialite">{tr("Politique de confidentialité","Privacy Policy","Datenschutzerklärung","Dateschutzpolitik")}</Link>.
                 </span>
