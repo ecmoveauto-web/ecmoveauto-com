@@ -13,3 +13,7 @@ export const metadata: Metadata = {
   },
   twitter: { card: "summary_large_image", title: "Devis de convoyage | EC MOVE AUTO", description: "Demandez un devis de convoyage automobile." },
 };
+
+export default function RouteLayout({ children }: Readonly<{ children: React.ReactNode }>) {
+  return <>{children}</>;
+}
