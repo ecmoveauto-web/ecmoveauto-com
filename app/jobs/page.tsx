@@ -196,10 +196,13 @@ export default function JobsPage() {
               <label className="checkbox-label">
                 <input type="checkbox" name="consentement" required />
                 <span>
-                  J'accepte que les informations et documents transmis soient
-                  utilisés par EC MOVE AUTO pour examiner ma candidature. J'ai
-                  pris connaissance de la{" "}
-                  <Link href="/confidentialite">politique de confidentialité</Link>.
+                  {tr(
+                    "J'accepte que les informations et documents transmis soient utilisés par EC MOVE AUTO pour examiner ma candidature. J'ai pris connaissance de la",
+                    "I agree that the information and documents I provide may be used by EC MOVE AUTO to review my application. I have read the",
+                    "Ich bin damit einverstanden, dass die übermittelten Informationen und Unterlagen von EC MOVE AUTO zur Prüfung meiner Bewerbung verwendet werden. Ich habe die",
+                    "Ech sinn domat averstanen, datt déi iwwermëttelt Informatiounen an Dokumenter vun EC MOVE AUTO fir d'Préiwe vu menger Bewerbung benotzt ginn. Ech hunn d"
+                  )}{" "}
+                  <Link href="/confidentialite">{tr("Politique de confidentialité","Privacy Policy","Datenschutzerklärung","Dateschutzpolitik")}</Link>.
                 </span>
               </label>
 
@@ -215,9 +218,9 @@ export default function JobsPage() {
               {error && <p className="form-error" role="alert">{error}</p>}
 
               <button type="submit" className="button button-primary" disabled={sending}>
-                {sending ? "Envoi en cours..." : tr("Envoyer ma candidature","Send my application","Bewerbung senden","Bewerbung schécken")}
+                {sending ? tr("Envoi en cours...","Sending...","Wird gesendet...","Gëtt geschéckt...") : tr("Envoyer ma candidature","Send my application","Bewerbung senden","Bewerbung schécken")}
               </button>
-              <p className="jobs-form-footnote">Les champs marqués d'un * sont obligatoires.</p>
+              <p className="jobs-form-footnote">{tr("Les champs marqués d'un * sont obligatoires.","Fields marked with * are required.","Mit * gekennzeichnete Felder sind Pflichtfelder.","Felder mat engem * si obligatoresch.")}</p>
             </form>
           )}
         </div>
@@ -230,11 +233,11 @@ export default function JobsPage() {
           <FooterPhones />
         </div>
         <div className="footer-links">
-          <Link href="/jobs">Jobs / Candidature</Link>
-          <Link href="/contact">Contact</Link>
-          <Link href="/mentions-legales">Mentions légales</Link>
-          <Link href="/confidentialite">Confidentialité</Link>
-          <Link href="/cgv">CGV</Link>
+          <Link href="/jobs">{tr("Jobs / Candidature","Jobs / Apply","Jobs / Bewerbung","Jobs / Bewerbung")}</Link>
+          <Link href="/contact">{tr("Contact","Contact","Kontakt","Kontakt")}</Link>
+          <Link href="/mentions-legales">{tr("Mentions légales","Legal notice","Impressum","Informatiounen iwwer d'Gesetz")}</Link>
+          <Link href="/confidentialite">{tr("Confidentialité","Privacy","Datenschutz","Dateschutz")}</Link>
+          <Link href="/cgv">{tr("CGV","Terms","AGB","Verkafsbedingungen")}</Link>
           <Link href="/faq">FAQ</Link>
         </div>
         <p className="footer-rights">© {new Date().getFullYear()} EC MOVE AUTO. Tous droits réservés.</p>
