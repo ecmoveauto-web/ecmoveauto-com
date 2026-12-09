@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Services de convoyage | EC MOVE AUTO",
+  title: { absolute: "Services de convoyage | EC MOVE AUTO" },
   description: "Découvrez les services de convoyage automobile d'EC MOVE AUTO pour particuliers et professionnels au Luxembourg et en Europe.",
   alternates: { canonical: "/services" },
   openGraph: {
