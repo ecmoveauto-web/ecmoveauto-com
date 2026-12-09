@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Jobs | Candidatures EC MOVE AUTO",
+  title: { absolute: "Jobs | Candidatures EC MOVE AUTO" },
   description: "Rejoignez EC MOVE AUTO : présentez votre profil pour de futures missions de convoyage automobile au Luxembourg.",
   alternates: { canonical: "/jobs" },
   openGraph: {
