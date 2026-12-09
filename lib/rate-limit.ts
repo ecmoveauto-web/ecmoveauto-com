@@ -9,8 +9,8 @@ type RateLimitResult =
 
 /**
  * Shared fixed-window limiter using Upstash Redis REST.
- * In local development only, falls back to a process-local map.
- * Production/preview requests fail closed if the shared store is not configured.
+ * In development and explicitly opted-in previews, falls back to a process-local map.
+ * Production fails closed if the shared store is not configured.
  */
 export async function checkRateLimit(
   request: Request,
