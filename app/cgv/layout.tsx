@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Conditions de vente | EC MOVE AUTO",
+  title: { absolute: "Conditions de vente | EC MOVE AUTO" },
   description: "Consultez les conditions générales de vente applicables aux demandes et prestations de convoyage automobile proposées par EC MOVE AUTO.",
   alternates: { canonical: "/cgv" },
   openGraph: {
