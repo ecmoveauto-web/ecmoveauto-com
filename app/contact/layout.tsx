@@ -13,3 +13,7 @@ export const metadata: Metadata = {
   },
   twitter: { card: "summary_large_image", title: "Contact | EC MOVE AUTO", description: "Contactez EC MOVE AUTO au Luxembourg et en France." },
 };
+
+export default function RouteLayout({ children }: Readonly<{ children: React.ReactNode }>) {
+  return <>{children}</>;
+}
