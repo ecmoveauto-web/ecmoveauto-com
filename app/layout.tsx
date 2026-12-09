@@ -12,6 +12,9 @@ const siteUrl = "https://www.ecmoveauto.com";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
+  alternates: {
+    canonical: "https://www.ecmoveauto.com/",
+  },
   title: {
     default: "EC MOVE AUTO | Convoyage automobile premium au Luxembourg",
     template: "%s | EC MOVE AUTO"
