@@ -61,7 +61,7 @@ export async function checkRateLimit(
     }
   }
 
-  if (process.env.NODE_ENV === "production") {
+  if (process.env.NODE_ENV === "production" && process.env.RATE_LIMIT_ALLOW_IN_MEMORY_PREVIEW !== "true") {
     return { allowed: false, unavailable: true };
   }
 
