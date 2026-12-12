@@ -3,7 +3,7 @@ import type { MetadataRoute } from "next";
 const baseUrl = "https://www.ecmoveauto.com";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const staticRoutes = ["", "/services", "/contact", "/devis", "/faq", "/mentions-legales", "/confidentialite", "/cgv"];
+  const staticRoutes = ["", "/services", "/contact", "/devis", "/jobs", "/faq", "/mentions-legales", "/confidentialite", "/cgv"];
   const serviceRoutes = [
     "/prestations/convoyage-automobile-luxembourg",
     "/prestations/convoyage-vehicules-encheres",
